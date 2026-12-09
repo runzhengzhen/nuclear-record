@@ -1,0 +1,116 @@
+{
+  "audit_date": "2026-12-09",
+  "scope": "snapshotted accessible local histories; not account-wide cloud completeness",
+  "session_files": 1039,
+  "source_bytes_at_capture": 18925346707,
+  "session_records": 1190916,
+  "session_file_statuses_before_original_byte_retry": {
+    "parsed": 1038,
+    "parsed_with_errors": 1
+  },
+  "normalization_rejections": 3,
+  "original_byte_records_recovered": 3,
+  "unresolved_record_errors": 0,
+  "failed_files": 0,
+  "internal_review_files": 510,
+  "visible_role_entries": {
+    "user_after_within_file_text_dedup": 3290,
+    "assistant": 37211,
+    "tool_or_compaction": 294906,
+    "note": "Machine record counts, including automated contexts; not unique human-authored turns. Retry records listed separately."
+  },
+  "files_changed_after_capture": 6,
+  "indexed_threads_without_discovered_rollout": 4,
+  "alternate_message_store": {
+    "projection_threads_at_transaction": 1043,
+    "visible_message_rows": 41633,
+    "visible_message_parse_errors": 0,
+    "threads_without_final_discovered_rollout": 4,
+    "visible_messages_in_those_threads": 66,
+    "note": "Overlaps session logs; do not add as independent conversation totals."
+  },
+  "other_assistant_files": 31,
+  "other_assistant_records": 7222,
+  "other_assistant_parse_errors": 0,
+  "other_assistant_memory_files": 84,
+  "nuclear_record_prompt_history": {
+    "prompts": 83,
+    "threads": 11,
+    "missing_complete_transcripts": 11
+  },
+  "terminal_prompt_history_records": 1624,
+  "saved_chat_export_records": 12,
+  "saved_chat_export_message_entries": 413,
+  "additional_export_files": 8,
+  "additional_export_distinct_file_hashes": 7,
+  "wechat_snapshot_databases": 3,
+  "wechat_message_rows": 40374,
+  "wechat_decode_errors": 0,
+  "wechat_prior_index_rows": 6390,
+  "wechat_retained_snapshots": {
+    "database_status_counts": {
+      "encrypted_or_unverified_copy_not_opened": 116,
+      "dataless_not_available_locally": 3,
+      "scanned_message_tables": 46,
+      "no_message_tables": 8,
+      "byte_duplicate": 38
+    },
+    "rows_read_with_snapshot_overlap": 824396,
+    "deduplicated_message_versions": 65191,
+    "decode_or_query_errors": 0,
+    "note": "Byte-identical databases skipped; message versions deduplicated by conversation table, server id (or timestamp), type and content hash. Overlapping snapshots and edited variants are not unique conversations. Image/audio/video metadata does not mean attachment content reviewed."
+  },
+  "attachment_references_indexed": 226,
+  "indexed_attachment_paths_unavailable": 175,
+  "attachment_content_review_complete": false,
+  "cloud_history_access_complete": false,
+  "new_topics": [
+    {
+      "topic": "real-text-pilot-coding",
+      "target": "handbook/research-methods.md"
+    },
+    {
+      "topic": "historical-transit-isochrone-failure",
+      "target": "handbook/topic-methods.md"
+    },
+    {
+      "topic": "figure-placeholders-and-source-files",
+      "target": "handbook/writing-and-review.md"
+    },
+    {
+      "topic": "writing-style-and-transitions",
+      "target": "handbook/writing-and-review.md"
+    },
+    {
+      "topic": "coverage-and-completion-reporting",
+      "target": "handbook/history-recovery.md"
+    },
+    {
+      "topic": "nine-category-definitions-and-included-content",
+      "target": "handbook/topic-methods.md; toolkit/assets/exhibition-theme-definitions.json; standards/approved-preferences.md"
+    },
+    {
+      "topic": "editorial-proposal-and-review-platform",
+      "target": "handbook/collaboration-playbook.md"
+    }
+  ],
+  "private_audit_artifact_sha256": {
+    "inventory.local.json": "e0b362552890527bf134d2ef82c6a14b08824647d77cb20eab920ca78b1f01b2",
+    "coverage.local.json": "d403bbb5a41999857eb43879bbbf4c19e1ba77006e2a7c79849abe1f1c88e638",
+    "parse-recovery.local.json": "bacd4fc698b1076d1316ff18094411e201686515b2394a51c52b88653f72f8cd",
+    "projection-coverage.local.json": "129c4dc7126a580e5b5a91fda626852f28f46f1b25e4f213fc680377f708fbb4",
+    "wechat-raw-coverage.local.json": "66f0d61ae44ac53b61d4e00c3ae4cd466e01df54cdf763a164852e94d1221e2e",
+    "wechat-retained-coverage.local.json": "53a2df294afaf89f7d91deda4d201d38067e7bcd4bc175b1dcc2bdcfd6fd303b",
+    "other-assistant-coverage.local.json": "42989cb198e11dade05a4a60e638c8c76f566392fa20a19338744e3b24a3a77e",
+    "confirmed-additions.local.json": "fd8bc41ad7802f70361d2c4fa784097ae230d6d090eccd736b1cd25c46d80ebb"
+  },
+  "not_published": [
+    "raw conversations",
+    "personal titles and paths",
+    "private attachments",
+    "real datasets",
+    "article drafts",
+    "brand masters",
+    "credentials"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "scope": "historical_exhibition_theme_scheme_2026-12-05",
+  "note": "Historical definitions and included content only; no project records or statistical results. Reassess applicability for a new study.",
+  "categories": [
+    {
+      "name": "通史与历史专题",
+      "definition": "以历史演变或特定历史议题为内容的展览。",
+      "includes": "地方通史、断代史、制度史、机构史。"
+    },
+    {
+      "name": "遗址与考古",
+      "definition": "阐释考古遗存、发现及研究成果的展览。",
+      "includes": "遗址展示、发掘成果、考古学史。"
+    },
+    {
+      "name": "文物与艺术",
+      "definition": "展示器物、艺术作品及其文化内涵的展览。",
+      "includes": "书画、陶瓷、青铜器、工艺、表演艺术。"
+    },
+    {
+      "name": "民族与民俗",
+      "definition": "展示民族文化和传统生活习俗的展览。",
+      "includes": "民族传统、民俗、节庆、礼仪、生活方式。"
+    },
+    {
+      "name": "丝路与文化交流",
+      "definition": "讲述跨地域往来与文化互动的展览。",
+      "includes": "陆海丝路、海贸、迁徙、文化交流。"
+    },
+    {
+      "name": "革命与战争",
+      "definition": "讲述革命活动、战争及军事发展的展览。",
+      "includes": "革命史、抗战史、军史、国防。"
+    },
+    {
+      "name": "人物与文学",
+      "definition": "呈现人物生平、贡献或文学发展的展览。",
+      "includes": "人物生平、群像纪念、文学史与创作。"
+    },
+    {
+      "name": "自然与科技",
+      "definition": "阐释自然现象、生命演化或科学技术的展览。",
+      "includes": "地质、古生物、生态、发明、文保技术。"
+    },
+    {
+      "name": "经济发展与建设",
+      "definition": "呈现经济、产业发展及生产建设的展览。",
+      "includes": "改革开放、工业、金融及重大工程建设。"
+    }
+  ]
+}

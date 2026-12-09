@@ -46,8 +46,12 @@
       "sha256": "c5110f5aff89de8a8e2f8e4bec6701a37c8a119d2c5edfe0b1b8c733dcc5a606"
     },
     {
+      "path": "docs/history-coverage.json",
+      "sha256": "5bfc006d3941b0df7db33d0307b53439a31f36e5bb7af076c4cb1cfc0471939e"
+    },
+    {
       "path": "docs/history-review.md",
-      "sha256": "aacbd8c1ca3ebee771fd18580801c85cc1be602054b7f658bf2caf453e45dbfa"
+      "sha256": "0a0095c11a999c5cf00919e9f196717929e0dbac10abdb4fd1e8147ea08c74a5"
     },
     {
       "path": "docs/palette-evidence.json",
@@ -83,7 +87,7 @@
     },
     {
       "path": "handbook/collaboration-playbook.md",
-      "sha256": "6ecbb2e5551f48bc613fc5d88b2300c259de615755b50c0af97b26fd391f7ed4"
+      "sha256": "7f967cfe9d6eca89c6b25230729a1d7e00b55b6872075e316392e2a50a9036d9"
     },
     {
       "path": "handbook/data-and-evidence.md",
@@ -102,6 +106,10 @@
       "sha256": "ea2800d637fc98eb2dbc135cf504a3410c591ac0e0a5ba78e1a0be456afd1ee1"
     },
     {
+      "path": "handbook/history-recovery.md",
+      "sha256": "96f9475fce486cf283c7576d631f85b3067b337c5c29a563abf2d6bc29361632"
+    },
+    {
       "path": "handbook/illustrator-and-mcp.md",
       "sha256": "5e4068b1b387b7c7c63be49c28bb03a3a3ba5f25da5c5d2f196bdd9636086f2e"
     },
@@ -115,7 +123,7 @@
     },
     {
       "path": "handbook/research-methods.md",
-      "sha256": "d2888fe5c4e52c0db2831a5a456f2bfc023492507993d1f7363d39fdaa8692ce"
+      "sha256": "06f0fdf2ec98414c75d24c30668f5410c426222602fde7b7d20521991636ba61"
     },
     {
       "path": "handbook/source-index.md",
@@ -123,7 +131,7 @@
     },
     {
       "path": "handbook/topic-methods.md",
-      "sha256": "641029596fea457e6e295f4449dd0ae8565cba9b83bc7331f336d8c0f8de4ae6"
+      "sha256": "d7807bae4bf4da79f11cc53edd5e8206b06b54e6c036ccd7315aab4fb8e0d3c6"
     },
     {
       "path": "handbook/versions-and-delivery.md",
@@ -131,7 +139,7 @@
     },
     {
       "path": "handbook/writing-and-review.md",
-      "sha256": "87f4ffc5754081d3703473ae81e5a8181982704b017e8332b51adcb545b085b8"
+      "sha256": "fba35ff5185e0e43fcc0e1c5c9f519731ffb2df56aa99269e2df1ba949efa250"
     },
     {
       "path": "nr.py",
@@ -151,7 +159,7 @@
     },
     {
       "path": "skills/nuclear-record-workflow/SKILL.md",
-      "sha256": "911eda0072624b8815dc888e6143d2a1304187fe43d970fc16989fd6c5d79682"
+      "sha256": "28f811927c13cb4807916be951b415f69666890be59ca9aaad315f98db2dade8"
     },
     {
       "path": "skills/nuclear-record-workflow/agents/openai.yaml",
@@ -163,7 +171,7 @@
     },
     {
       "path": "standards/approved-preferences.md",
-      "sha256": "e21ad23da9292458efec320eb85ec7fc6629f249eeeed2d7377592b104c1da7c"
+      "sha256": "dfe76ecc5bb857fbc9d2eb2595dc67228c0b50fa3671e9f4f3fda8a0446a6a50"
     },
     {
       "path": "standards/color-and-layout.md",
@@ -240,6 +248,10 @@
     {
       "path": "toolkit/assets/chart-job.example.json",
       "sha256": "6364fd66526f03746e34e0a3dc7365417c1e14f471ffe5950e81d5933591c80a"
+    },
+    {
+      "path": "toolkit/assets/exhibition-theme-definitions.json",
+      "sha256": "542fb93272a0e79f148f0cea390c1948cb2c697cc9914d3cec408f13c47cfe5c"
     },
     {
       "path": "toolkit/assets/observations.example.csv",

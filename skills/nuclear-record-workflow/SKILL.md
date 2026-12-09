@@ -20,6 +20,7 @@ description: 核真录项目的助手接口：按当前稿与本轮目标复用�
 - Illustrator 或 MCP：[实际接口与预检](../../handbook/illustrator-and-mcp.md)。
 - 挑图、归档、交付与暂停：[版本与交接](../../handbook/versions-and-delivery.md)、[交付检查](../../handbook/delivery.md)、[接力模板](../../handbook/handoff-template.md)。
 - 查以前的要求或实现：[决定沿革](../../handbook/decision-history.md)、[方法案例](../../handbook/cases.md)、[代码入口](../../handbook/code-recipes.md)。
+- 查聊天遗漏或恢复旧决定：[历史复查方法](../../handbook/history-recovery.md)，分别记录正文、附件和无法访问的来源。
 
 ## 实际执行
 
