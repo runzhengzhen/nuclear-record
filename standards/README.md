@@ -6,6 +6,7 @@
 |---|---|
 | 字体、层级、Logo、水印、画板与图内文字 | [视觉规范](visual-standard.md) |
 | 已确认数量色阶、类别色和适用范围 | [定稿偏好](approved-preferences.md) |
+| 历次参考色卡、实际配色及历史版本图集 | [历史色卡库](palette-library.md) |
 | 怎样调色、挪布局并核对未误改数据 | [调色与布局](color-and-layout.md) |
 | 人名、机构、日期、数字与文字表达 | [编辑规范](editorial-style.md) |
 

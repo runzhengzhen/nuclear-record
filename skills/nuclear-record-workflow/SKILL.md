@@ -16,6 +16,7 @@ description: 核真录项目的助手接口：按当前稿与本轮目标复用�
 - 接入旧工作簿或本地资料：[本地边界](../../handbook/research-materials.md)。
 - 写稿、批注和轻量协作：[写稿与审阅](../../handbook/writing-and-review.md)、[文字编辑](../../standards/editorial-style.md)。
 - 正式图、字体、Logo 与配色：[视觉规范](../../standards/visual-standard.md)、[确认偏好](../../standards/approved-preferences.md)、[调色与布局](../../standards/color-and-layout.md)。
+- 查找或选择以往色卡：[历史色卡库](../../standards/palette-library.md)，区分用户参考、指定方案和历史实现，不仅查询两组数量色阶。
 - Illustrator 或 MCP：[实际接口与预检](../../handbook/illustrator-and-mcp.md)。
 - 挑图、归档、交付与暂停：[版本与交接](../../handbook/versions-and-delivery.md)、[交付检查](../../handbook/delivery.md)、[接力模板](../../handbook/handoff-template.md)。
 - 查以前的要求或实现：[决定沿革](../../handbook/decision-history.md)、[方法案例](../../handbook/cases.md)、[代码入口](../../handbook/code-recipes.md)。

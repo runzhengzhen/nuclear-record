@@ -22,6 +22,7 @@ def build(output):
         shutil.copytree(ROOT / folder, output / name)
         for path in (output / name).glob("*.md"):
             text = path.read_text().replace("../handbook/", "../references/")
+            text = text.replace("../toolkit/assets/", "../assets/")
             path.write_text(text)
     for name in ["scripts", "assets"]:
         shutil.copytree(ROOT / "toolkit" / name, output / name,

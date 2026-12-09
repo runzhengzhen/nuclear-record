@@ -1,0 +1,124 @@
+{
+  "review_date": "2026-12-09",
+  "sources": [
+    {
+      "id": "reference-dunhuang",
+      "kind": "recovered_reference_image",
+      "label": "2026-11-13 用户提供的敦煌壁画风配色卡；从既有会话工具返回图像恢复。原图署名：小蒙的代码美学。",
+      "source_sha256": "50d9c683fc2ef35772d164dffc9f33339a1deb385deb9bef5adee31cebc6da3f"
+    },
+    {
+      "id": "reference-pastel-six",
+      "kind": "recovered_user_image",
+      "label": "2026-11-13 用户明确指定的六色参考图；图上标注 Microbiome 及 DOI 10.1186/s40168-026-02356-2。",
+      "source_sha256": "dd387b7e5c977c90f72466e30c3ad091cdc5f911050c958cd46a11c4ee3fed3c"
+    },
+    {
+      "id": "reference-six-implementation",
+      "kind": "recovered_script_from_session",
+      "label": "2026-11-13 revise_palette_borders.py：指定六色与独立浅灰的实际应用。",
+      "source_sha256": "385c48057ae9c20a8fb6963a997654674d56af8629e7a6f86adcc33c4c930fe7",
+      "lines": [
+        8,
+        8
+      ]
+    },
+    {
+      "id": "native-cmyk-pair",
+      "kind": "historical_script",
+      "label": "2026-10-24 render.jsx 的成熟样图原始蓝粉颜色。",
+      "source_sha256": "a7dee6a3d71dbee1ba0a6bd46c26ed41929b430e5c06685ae16d2042c33f04ba",
+      "lines": [
+        8,
+        8
+      ]
+    },
+    {
+      "id": "november-redesign",
+      "kind": "recovered_script_from_session",
+      "label": "2026-11-13 build_redesign.py 的历史执行输入；只恢复到私有复查目录，未重跑。",
+      "source_sha256": "78966927a636d0d4c68649c7da07f1cb5fbfee600af5702f172153ff7858b9a3"
+    },
+    {
+      "id": "november-publication",
+      "kind": "recovered_script_from_session",
+      "label": "2026-11-13 refine_for_publication.py 的历史执行输入；未重跑。",
+      "source_sha256": "152b9913bbdbdd9cedce07f8461c8000d510182f6230954882f5ced229a6e7d4",
+      "lines": [
+        23,
+        23
+      ]
+    },
+    {
+      "id": "confirmed-count-palettes",
+      "kind": "published_palette",
+      "label": "2026-11-19 双组数量色阶及原制作核对记录；用户明确按每个分段项数选择深浅。",
+      "source_sha256": "bc45437244d6bbfdd689d1eb2ea89d7e2946c70fcb75664f270494d755c01361"
+    },
+    {
+      "id": "script-build_visuals",
+      "kind": "historical_script",
+      "label": "build_visuals.py 中的原配色常量；未重跑旧分析。",
+      "source_sha256": "b9067021b1b168ed6bc4b211b06b595917825cccac4c2189f2b6ef96e74a3d1d"
+    },
+    {
+      "id": "script-build_second_order_current",
+      "kind": "historical_script",
+      "label": "build_second_order_current.py 中的原配色常量；未重跑旧分析。",
+      "source_sha256": "759f9f467dfdcfa6be6e4f8360b6aafbc2808f70c215a15fab5785b426c7555d"
+    },
+    {
+      "id": "script-render_chart16_pil",
+      "kind": "historical_script",
+      "label": "render_chart16_pil.py 中的原配色常量；未重跑旧分析。",
+      "source_sha256": "0687dba2d4d7a153ee6ebbd093296d6aa2161a6729fbbe3211cda76fa19bf3c0"
+    },
+    {
+      "id": "script-build_term_penetration",
+      "kind": "historical_script",
+      "label": "build_term_penetration.py 中的原配色常量；未重跑旧分析。",
+      "source_sha256": "59671aef4640e77d7adccb6577969b8d17ef6fc82f6a942d92169c008c19ec52"
+    },
+    {
+      "id": "script-render_frequency_pil",
+      "kind": "historical_script",
+      "label": "render_frequency_pil.py 中的原配色常量；未重跑旧分析。",
+      "source_sha256": "4e637550ddfd1e116cdad27f3db11987656a1f65388dd4487cd203170c7c7a3e"
+    },
+    {
+      "id": "script-build_term_lifespan_quadrant",
+      "kind": "historical_script",
+      "label": "build_term_lifespan_quadrant.py 中的原配色常量；未重跑旧分析。",
+      "source_sha256": "3a87c01a3afdbe942966109d344dc2c58fe951309c7ebeef3bf5acf0898cd446"
+    },
+    {
+      "id": "script-render_chart55_pil",
+      "kind": "historical_script",
+      "label": "render_chart55_pil.py 中的原配色常量；未重跑旧分析。",
+      "source_sha256": "1fc9c2d01808af2b5a686aa48897935c1db835349ba65130b4313ee5793bf945"
+    },
+    {
+      "id": "script-build_vocab_structure",
+      "kind": "historical_script",
+      "label": "build_vocab_structure.py 中的原配色常量；未重跑旧分析。",
+      "source_sha256": "89628fd4149755c087ebd15ce83aee4a5d8a4d091787e577e9ee8cbc143c0058"
+    },
+    {
+      "id": "script-build_complexity_visual",
+      "kind": "historical_script",
+      "label": "build_complexity_visual.py 中的原配色常量；未重跑旧分析。",
+      "source_sha256": "728926321ac2aab82dd3e6f5d759a368be0b6970887d4d6763ac0cf02d505d8d"
+    },
+    {
+      "id": "scatter-december",
+      "kind": "historical_script",
+      "label": "2026-12-04 散点精修版 build_layout.py；用户要求保持此前配色风格，具体色值来自实现。",
+      "source_sha256": "05c7e370402ab53df5ea756c4790abbb5b74597fc05b7ed2cf1557a7bc47641e",
+      "lines": [
+        5,
+        5
+      ]
+    }
+  ],
+  "privacy": "只发布色彩参数及证据哈希；原图、原聊天、含真实数据的整套脚本只留本地。"
+}

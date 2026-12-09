@@ -23,7 +23,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "9729ecdd7e17165732b7cd620113bceed0b68c9d1740a42200c2eeffad123450"
+      "sha256": "7602d62c7b6245a4166facb5dc8241a4386c5f79c459ec166cf4b3d55b187f52"
     },
     {
       "path": "TOOLING.md",
@@ -47,7 +47,11 @@
     },
     {
       "path": "docs/history-review.md",
-      "sha256": "c4402ac3e3e5ec9eac9d1773f09b46aac3d68605dcd02eb89ca159b878a67bff"
+      "sha256": "aacbd8c1ca3ebee771fd18580801c85cc1be602054b7f658bf2caf453e45dbfa"
+    },
+    {
+      "path": "docs/palette-evidence.json",
+      "sha256": "e6c567f5eb1f52696a0d541f5f190d73fd3d90b3a9f20ccb89693309c7ff9b9d"
     },
     {
       "path": "docs/project.md",
@@ -63,7 +67,7 @@
     },
     {
       "path": "docs/verification.md",
-      "sha256": "beede9caffa54fb5b7a59be6bdc8b04f20a5a4b90242a0948218eb35e73f3752"
+      "sha256": "60ffeecd0aa16bdab284706359b127e88e44d32d898c54073dcb6d7d024da729"
     },
     {
       "path": "handbook/README.md",
@@ -147,7 +151,7 @@
     },
     {
       "path": "skills/nuclear-record-workflow/SKILL.md",
-      "sha256": "08f31333f0a5877c8248c6bf72c09ef9d7a7835112914610e3a2e9b74312d838"
+      "sha256": "911eda0072624b8815dc888e6143d2a1304187fe43d970fc16989fd6c5d79682"
     },
     {
       "path": "skills/nuclear-record-workflow/agents/openai.yaml",
@@ -155,11 +159,11 @@
     },
     {
       "path": "standards/README.md",
-      "sha256": "ce86e8ddfb5ae78c293059c2d6f0d07e52281a26cc685e88c04ccfb3a0ccb935"
+      "sha256": "8625218fb52d48e59d5e4dd63a1fbe5bf43c44f94a541f365732088217257718"
     },
     {
       "path": "standards/approved-preferences.md",
-      "sha256": "345b2a26b20b69219168c676bd123d46faefcad65f517c8ef2e55af3cf736136"
+      "sha256": "e21ad23da9292458efec320eb85ec7fc6629f249eeeed2d7377592b104c1da7c"
     },
     {
       "path": "standards/color-and-layout.md",
@@ -170,8 +174,12 @@
       "sha256": "edae853ecda25a62636d9ca8dd5d6b3c8317f4bf51003db76c2a69f04dabb640"
     },
     {
+      "path": "standards/palette-library.md",
+      "sha256": "86b8f75017d9b33cc98af5b66774bde43af05f8549236a54c981f7b3269aee55"
+    },
+    {
       "path": "standards/visual-standard.md",
-      "sha256": "d347713f2fffc5a33963edeaae035ddd63fd09f6a01270a182554745ddf6c648"
+      "sha256": "0d52636933e8fe946cd1f966eed7d635a0798969730642d4e10a3b3ac2318da3"
     },
     {
       "path": "templates/brief.md",
@@ -240,6 +248,14 @@
     {
       "path": "toolkit/assets/observed-master-colors.json",
       "sha256": "bcb1466f0667b129e6eba827c2715bd7d6a5f6103bb1cd8f7e411b02c4db5317"
+    },
+    {
+      "path": "toolkit/assets/palette-atlas.svg",
+      "sha256": "d831dc14c0647020a3e27ebadd2d26cbd59f283fc32e9a4c90d717f9efbd0531"
+    },
+    {
+      "path": "toolkit/assets/palette-library.json",
+      "sha256": "c9c373c5756bef5f63aac7161f3dcac12b3c3f653c43fdd4ab74b29233659bcb"
     },
     {
       "path": "toolkit/assets/palettes.json",
@@ -315,7 +331,7 @@
     },
     {
       "path": "tools/build_skill_bundle.py",
-      "sha256": "447529d272cecc703f6549c4e62b2e1ba2d7edc0499db6d807f78eb6de1e022f"
+      "sha256": "93aa682e3341534eb8afc7124e569000f5814e867e181cfe366da4afca000354"
     },
     {
       "path": "tools/index_code.py",
