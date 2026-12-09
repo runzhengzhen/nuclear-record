@@ -21,7 +21,7 @@
 
 ## 标准表
 
-`assets/observations.example.csv` 是长表结构，`assets/sources.example.csv` 是来源索引。它们是虚构示例；真实项目可增加原始值、清洗规则、机构关系、估算状态等字段。`validate_dataset.py` 检查唯一键、来源引用、核验状态、有限数字与定位字段，不替代原页核验。
+`toolkit/assets/observations.example.csv` 是长表结构，`toolkit/assets/sources.example.csv` 是来源索引。它们是虚构示例；真实项目可增加原始值、清洗规则、机构关系、估算状态等字段。`validate_dataset.py` 检查唯一键、来源引用、核验状态、有限数字与定位字段，不替代原页核验。
 
 ## 改稿和复核
 

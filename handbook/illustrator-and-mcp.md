@@ -10,7 +10,7 @@
 
 ## 可复用自动化
 
-1. 新建独立作业目录。复制 `assets/chart-job.example.json`，将路径设为相对 job 文件或绝对路径。
+1. 新建独立作业目录。复制 `toolkit/assets/chart-job.example.json`，将路径设为相对 job 文件或绝对路径。
 2. 先用 `preflight_chart_job.py` 检查数据、SVG、规范/Logo 母版、样图、字体名、来源说明和输出路径。`allow_overwrite` 固定为 false；用新文件名修订。
 3. 检查 Illustrator 没有未保存文档。不要关闭、另存或修改用户预先打开的文档。核心 JSX 在发现作业输入已打开时拒绝继续。
 4. 用明确的 `ILLUSTRATOR_APP` 运行 runner。若不传，尝试 2022 标准安装路径；不存在即退出，不自选别的版本。

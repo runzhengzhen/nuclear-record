@@ -1,6 +1,6 @@
 interface:
   display_name: "核真录数据新闻"
-  short_description: "复用核真录合作经验、研究代码、写稿审阅与配色制图流程"
+  short_description: "核真录项目助手接口：研究、写作、制图、审阅与交接"
   default_prompt: "使用 $nuclear-record-workflow，按当前稿和本轮要求，复用核真录工作方法与代码推进这个任务。"
 policy:
   allow_implicit_invocation: true

@@ -1,23 +1,23 @@
 [
   {
     "topic": "publishing",
-    "path": "publishing/ocr_long_panel_tables.swift",
+    "path": "toolkit/history/publishing/ocr_long_panel_tables.swift",
     "original_sha256": "b7c0a0399e75bb29527c2bbca425a8fd2b1ac74eeec7c6c748d3961dad46f8f3",
     "public_sha256": "b7c0a0399e75bb29527c2bbca425a8fd2b1ac74eeec7c6c748d3961dad46f8f3",
     "status": "historical_requires_inputs_and_review"
   },
   {
     "topic": "publishing",
-    "path": "publishing/ocr_pdf.swift",
+    "path": "toolkit/history/publishing/ocr_pdf.swift",
     "original_sha256": "c3e61ef5158106722894a2a02977d61c6df9df9103acf314ff30e77906d374f6",
     "public_sha256": "c3e61ef5158106722894a2a02977d61c6df9df9103acf314ff30e77906d374f6",
     "status": "historical_requires_inputs_and_review"
   },
   {
     "topic": "document-review",
-    "path": "document-review/revision_helpers_excerpt.py",
+    "path": "toolkit/history/document-review/revision_helpers_excerpt.py",
     "original_sha256": "dc49027dfa5cb8b4973f61c82d4aaade39f35405ca4b6966c621add2a4abab86",
-    "public_sha256": "69e4a38c8daa048caa5772cc4b9e94acb90742661619755fe1752bedfe0a4af4",
+    "public_sha256": "98c40205ec4499b4e88e037e0aef0f5e841056efec4c490f04565021f4a215d9",
     "status": "historical_excerpt_requires_adapter",
     "transformation": "Exact helper functions only; caller state stub added; article and project-specific operations omitted",
     "source_date": "2026-12-06",
@@ -35,7 +35,7 @@
   },
   {
     "topic": "chart-helpers",
-    "path": "chart-helpers/color_helpers_excerpt.py",
+    "path": "toolkit/history/chart-helpers/color_helpers_excerpt.py",
     "original_sha256": "ab948c772f9be88dd4a1f1d34ff7b7085fbd0567ed65c19b64de3ca4bc1fb158",
     "public_sha256": "18ed7a63d9673f05ceae38848a0736441fb815167a714d6b813f22156e609d37",
     "status": "pure_historical_helper_excerpt",
@@ -43,5 +43,21 @@
       "rgb",
       "luminance"
     ]
+  },
+  {
+    "topic": "chart-helpers",
+    "path": "toolkit/history/chart-helpers/layout_helpers_excerpt.jsxinc",
+    "original_sha256": "f45a52fcbf0c1f1923b1558ec66801048216a86de87b3c2dd2d3004ad2913a82",
+    "public_sha256": "8b90a94b9cfe23ca64df0ad00ef948784add1ba2840ecf0f1322a38e27c90463",
+    "status": "historical_object_helper_excerpt",
+    "extracted_functions": [
+      "color",
+      "groupItems",
+      "jsonEncode",
+      "moveDown",
+      "setXY",
+      "signature"
+    ],
+    "note": "Exact self-contained original helper functions; no runLayout or project operations"
   }
 ]

@@ -4,7 +4,7 @@ reviewer comments, source URLs, file paths and automatic file writes omitted.
 Caller must supply ps (original paragraph list), rid (unused revision ID), stamp
 (UTC timestamp) and changes (list). Only use replace on plain w:r/w:t paragraphs;
 it removes unsupported inline objects, hyperlinks and comment anchors. Reanchor
-comments explicitly in a project adapter. See references/writing-and-review.md.
+comments explicitly in a project adapter. See handbook/writing-and-review.md in the project.
 No project files are read or written on import. Dependency: lxml.
 """
 from copy import deepcopy

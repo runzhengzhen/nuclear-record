@@ -36,13 +36,13 @@ def describe(path):
                 "move_delete_hint": r"\.unlink\(|\.rmdir\(|shutil\.(?:move|rmtree)|\.remove\(|\bmv\s|\brm\s",
                 "local_path_hint": r"/Users/|/Applications/|/opt/"}
     row["review_hints"] = [key for key, pattern in patterns.items() if re.search(pattern, source)]
-    row["status"] = "historical_requires_inputs_and_review" if row["path"].startswith("research-code/") else "maintained_core"
+    row["status"] = "historical_requires_inputs_and_review" if "/history/" in row["path"] else "maintained_core"
     return row
 
 
 def main():
     extensions = {".py", ".jsx", ".jsxinc", ".js", ".cjs", ".mjs", ".swift", ".sh", ".applescript"}
-    paths = sorted(p for folder in [ROOT / "research-code", ROOT / "skills/nuclear-record-workflow/scripts"]
+    paths = sorted(p for folder in [ROOT / "toolkit/history", ROOT / "toolkit/scripts", ROOT / "nuclear_record"]
                    for p in folder.rglob("*") if p.is_file() and p.suffix in extensions)
     rows = [describe(p) for p in paths]
     output = ROOT / "docs/code-index.json"

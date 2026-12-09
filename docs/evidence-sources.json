@@ -4,25 +4,25 @@
       "asset_basename": "核真录制图规范.ai",
       "sha256": "346ec6d4c0a2045bb8c570ce7bf8384c4e567837a0a72cad5d347112a65d02be",
       "redistributed": false,
-      "use": "local reference for workflow distillation"
+      "use": "local reference for project handbook and standards"
     },
     {
       "asset_basename": "核真录logo.ai",
       "sha256": "390a22911504b998b62e7e89f3d66c17236248159c302df8ac44a46487dc0bc2",
       "redistributed": false,
-      "use": "local reference for workflow distillation"
+      "use": "local reference for project handbook and standards"
     },
     {
       "asset_basename": "简单的数量图 样图.ai",
       "sha256": "883a47997f27d009594574890821874b546c5fb2d9b6313f7350320c75ca6529",
       "redistributed": false,
-      "use": "local reference for workflow distillation"
+      "use": "local reference for project handbook and standards"
     },
     {
       "asset_basename": "核真录编辑手册_1.docx",
       "sha256": "0e7d4f15d51acb2f6a581afd6c3187d26c5914e4cc9bd4960a3e7f79fddc296d",
       "redistributed": false,
-      "use": "local reference for workflow distillation"
+      "use": "local reference for project handbook and standards"
     }
   ],
   "historical_audit_sha256": "d3965e67b3d9161ce8884cf79ad26010f7d4084fb9ee5646b228d4d390263d2f",

@@ -12,7 +12,7 @@ except ImportError:
 @unittest.skipIf(E is None, "historical excerpt needs optional lxml")
 class HistoricalRevisionTests(unittest.TestCase):
     def test_plain_text_accept_reject_and_styles(self):
-        path = Path(__file__).resolve().parents[1] / "research-code/document-review/revision_helpers_excerpt.py"
+        path = Path(__file__).resolve().parents[1] / "toolkit/history/document-review/revision_helpers_excerpt.py"
         spec = importlib.util.spec_from_file_location("excerpt", path)
         m = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(m)

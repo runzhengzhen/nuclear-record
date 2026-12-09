@@ -1,19 +1,28 @@
-# 当前公开版本的验证范围
+# 当前项目的验证范围
 
-本版仅含工作方法、规范、通用代码和明确标记的虚构示例。不分发真实研究数据、工作簿导出、统计结果、逐项分类、来源台账、稿件或私人会话。
+本版以完整核真录项目组织：根目录命令行、工作手册、规范、工具、空白模板和可选 Skill 接口。真实数据和原件在仓库外。
 
-验证项目：
+已完成：
 
-- 核心 Python 十项离线行为测试，及一项 Word 摘录的纯文本段落修订测试。
-- Node Illustrator 纯辅助检查、Shell 语法与 Agent Skill 格式校验。
-- 公开文件清单及 SHA-256，保留源码公开哈希、Python 语法、维护文档相对链接。
-- 检查公开包不含真实项目数据目录、工作簿、数据索引、压缩历史材料或原稿。
+- 14 项 Python 行为测试：原有十项数据／图表／作业检查、一项 Word 纯文本修订恢复，以及三项本地工作区与交付保护测试。当前环境有 lxml，未跳过 Word 测试。
+- Node 检查：维护版 JSON 门槛、文档状态、画板和矢量 Logo 边界；历史布局摘录对纯移动不误报、对文字和条宽误改能报差异。没有运行 Illustrator。
+- 命令行虚构流程：在仓库外新建选题、查看状态、生成 SVG 草图、生成交付哈希清单、另存接力记录；真实原件未参与。
+- Shell runner 语法、源 Skill 及生成独立包的格式、项目与分发手册相对链接检查。
+- 公开文件白名单及 SHA-256、保留源码哈希、Python 语法和本机路径／常见凭据模式检查；打包仅从公开清单取文件。
 
-不代表已经验证：完整历史研究、真实数据重新计算、Word 原稿渲染、Swift 在实际输入上的 OCR、Illustrator 实机或 MCP 兼容性。原工程和真实数据留在本地，不通过公开历史版本分发。
+状态和限制：
+
+- `status` 只读用户维护的状态，不自动确认阶段。接力记录不改变用户确认状态，交付哈希只证明字节对应。
+- 没有重跑旧研究、全量采集或真实面板计算，没有重新渲染旧 Word、运行 Swift OCR、操作 Illustrator 或验证 MCP。
+- 字体、Logo、母版和真实数据由使用者提供；SVG 生成只完成数据层草图。
+- 原研究工程整套脚本含真实项目内容，留本地；仅通用函数和不含数据的 OCR 实现进入本项目。
 
 ```bash
 python3 -m unittest discover -s tests -v
 node tests/test_illustrator_helpers.cjs
-zsh -n skills/nuclear-record-workflow/scripts/run_illustrator_jsx.sh
+zsh -n toolkit/scripts/run_illustrator_jsx.sh
 python3 tools/verify_public_files.py
+python3 nr.py doctor
 ```
+
+Skill 独立包由 `tools/build_skill_bundle.py --output /outside/repo/nuclear-record-workflow` 生成。包内脚本与规范来自同一份项目源；完整工作区命令仍使用项目根目录 `nr.py`。

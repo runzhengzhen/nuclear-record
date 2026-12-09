@@ -9,7 +9,7 @@ from unittest.mock import patch
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
-SKILL = ROOT/'skills/nuclear-record-workflow'
+SKILL = ROOT/'toolkit'
 
 
 def module(name):

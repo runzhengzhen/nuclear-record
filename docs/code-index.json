@@ -2,7 +2,87 @@
   "method": "static parsing only; imports are not an installation manifest; hints are incomplete",
   "files": [
     {
-      "path": "research-code/chart-helpers/color_helpers_excerpt.py",
+      "path": "nuclear_record/__init__.py",
+      "sha256": "17513597b05baf81ab29a0a580b8cac9971a2551a6d516eed3c3be02767dcc07",
+      "language": ".py",
+      "imports": [],
+      "definitions": [],
+      "review_hints": [],
+      "status": "maintained_core"
+    },
+    {
+      "path": "nuclear_record/cli.py",
+      "sha256": "cd47a5e087fd85c38903f89f5240612f29d6380cc82140b250fc059459cf454b",
+      "language": ".py",
+      "imports": [
+        ".",
+        "argparse",
+        "json",
+        "shutil",
+        "subprocess",
+        "sys"
+      ],
+      "definitions": [
+        {
+          "name": "main",
+          "line": 16
+        }
+      ],
+      "review_hints": [
+        "process_hint"
+      ],
+      "status": "maintained_core"
+    },
+    {
+      "path": "nuclear_record/workspace.py",
+      "sha256": "53e66d75fec23bd53a939c0552f5e64ab6e5dc5be3dde4b1913f3d622e6ce4f8",
+      "language": ".py",
+      "imports": [
+        "datetime",
+        "hashlib",
+        "json",
+        "pathlib",
+        "shutil"
+      ],
+      "definitions": [
+        {
+          "name": "now",
+          "line": 18
+        },
+        {
+          "name": "outside_public_repository",
+          "line": 22
+        },
+        {
+          "name": "write_new",
+          "line": 29
+        },
+        {
+          "name": "initialize",
+          "line": 34
+        },
+        {
+          "name": "load",
+          "line": 74
+        },
+        {
+          "name": "handoff",
+          "line": 82
+        },
+        {
+          "name": "local_file",
+          "line": 96
+        },
+        {
+          "name": "delivery",
+          "line": 106
+        }
+      ],
+      "review_hints": [],
+      "status": "maintained_core"
+    },
+    {
+      "path": "toolkit/history/chart-helpers/color_helpers_excerpt.py",
       "sha256": "18ed7a63d9673f05ceae38848a0736441fb815167a714d6b813f22156e609d37",
       "language": ".py",
       "imports": [],
@@ -20,8 +100,46 @@
       "status": "historical_requires_inputs_and_review"
     },
     {
-      "path": "research-code/document-review/revision_helpers_excerpt.py",
-      "sha256": "69e4a38c8daa048caa5772cc4b9e94acb90742661619755fe1752bedfe0a4af4",
+      "path": "toolkit/history/chart-helpers/layout_helpers_excerpt.jsxinc",
+      "sha256": "8b90a94b9cfe23ca64df0ad00ef948784add1ba2840ecf0f1322a38e27c90463",
+      "language": ".jsxinc",
+      "imports": [],
+      "definitions": [
+        {
+          "name": "jsonEncode",
+          "line": 2
+        },
+        {
+          "name": "color",
+          "line": 3
+        },
+        {
+          "name": "signature",
+          "line": 4
+        },
+        {
+          "name": "walk",
+          "line": 4
+        },
+        {
+          "name": "moveDown",
+          "line": 5
+        },
+        {
+          "name": "setXY",
+          "line": 6
+        },
+        {
+          "name": "groupItems",
+          "line": 7
+        }
+      ],
+      "review_hints": [],
+      "status": "historical_requires_inputs_and_review"
+    },
+    {
+      "path": "toolkit/history/document-review/revision_helpers_excerpt.py",
+      "sha256": "98c40205ec4499b4e88e037e0aef0f5e841056efec4c490f04565021f4a215d9",
       "language": ".py",
       "imports": [
         "copy",
@@ -73,7 +191,7 @@
       "status": "historical_requires_inputs_and_review"
     },
     {
-      "path": "research-code/publishing/ocr_long_panel_tables.swift",
+      "path": "toolkit/history/publishing/ocr_long_panel_tables.swift",
       "sha256": "b7c0a0399e75bb29527c2bbca425a8fd2b1ac74eeec7c6c748d3961dad46f8f3",
       "language": ".swift",
       "imports": [
@@ -86,7 +204,7 @@
       "status": "historical_requires_inputs_and_review"
     },
     {
-      "path": "research-code/publishing/ocr_pdf.swift",
+      "path": "toolkit/history/publishing/ocr_pdf.swift",
       "sha256": "c3e61ef5158106722894a2a02977d61c6df9df9103acf314ff30e77906d374f6",
       "language": ".swift",
       "imports": [
@@ -100,7 +218,7 @@
       "status": "historical_requires_inputs_and_review"
     },
     {
-      "path": "skills/nuclear-record-workflow/scripts/build_chart.py",
+      "path": "toolkit/scripts/build_chart.py",
       "sha256": "5610b400969bb6aad039d72d0595d2358f397fc1f766c6397ecb6f5ab62fd37a",
       "language": ".py",
       "imports": [
@@ -128,7 +246,7 @@
       "status": "maintained_core"
     },
     {
-      "path": "skills/nuclear-record-workflow/scripts/collect_sources.py",
+      "path": "toolkit/scripts/collect_sources.py",
       "sha256": "9a9a70a93f78f7f11808307cf35994bedb555045b3bb48cfb6dbbafb99c3b496",
       "language": ".py",
       "imports": [
@@ -163,7 +281,7 @@
       "status": "maintained_core"
     },
     {
-      "path": "skills/nuclear-record-workflow/scripts/export_ai_to_png.jsx",
+      "path": "toolkit/scripts/export_ai_to_png.jsx",
       "sha256": "65f344bbd2be5ade4f7d813ca6ae79eddb9a912bec3968e8f5149c4ab4934580",
       "language": ".jsx",
       "imports": [],
@@ -174,7 +292,7 @@
       "status": "maintained_core"
     },
     {
-      "path": "skills/nuclear-record-workflow/scripts/import_svg_to_ai.jsx",
+      "path": "toolkit/scripts/import_svg_to_ai.jsx",
       "sha256": "d47bfa9d68a7b18cc4db8acc859ac95881b158a647fefdf427e068784d4bd906",
       "language": ".jsx",
       "imports": [],
@@ -185,7 +303,7 @@
       "status": "maintained_core"
     },
     {
-      "path": "skills/nuclear-record-workflow/scripts/init_project.py",
+      "path": "toolkit/scripts/init_project.py",
       "sha256": "f89b0688a5dfe59ab8b6074d20889b46ed0dfa6c9b49f4ee566c6b856e31d2cb",
       "language": ".py",
       "imports": [
@@ -205,7 +323,7 @@
       "status": "maintained_core"
     },
     {
-      "path": "skills/nuclear-record-workflow/scripts/job_helpers.jsxinc",
+      "path": "toolkit/scripts/job_helpers.jsxinc",
       "sha256": "f435283b22b3fe12067b096004b6abfef422e6489ae29be8e4442396072791a5",
       "language": ".jsxinc",
       "imports": [],
@@ -251,7 +369,7 @@
       "status": "maintained_core"
     },
     {
-      "path": "skills/nuclear-record-workflow/scripts/preflight_chart_job.py",
+      "path": "toolkit/scripts/preflight_chart_job.py",
       "sha256": "ebcb5eef21887460fab75e9f1118c0c47c5bf67e75d0042d2a63b645633ddf26",
       "language": ".py",
       "imports": [
@@ -274,7 +392,7 @@
       "status": "maintained_core"
     },
     {
-      "path": "skills/nuclear-record-workflow/scripts/run_illustrator_jsx.sh",
+      "path": "toolkit/scripts/run_illustrator_jsx.sh",
       "sha256": "dfbb0a226b809dfc2509243f1a9aecda1c753fd5cce689e8107420cb1bac99a5",
       "language": ".sh",
       "imports": [],
@@ -285,7 +403,7 @@
       "status": "maintained_core"
     },
     {
-      "path": "skills/nuclear-record-workflow/scripts/validate_dataset.py",
+      "path": "toolkit/scripts/validate_dataset.py",
       "sha256": "4a8cf0428cb630303bd4868fe0bf2fc1b02b4ef02d0655b98b373fe96438a52b",
       "language": ".py",
       "imports": [
