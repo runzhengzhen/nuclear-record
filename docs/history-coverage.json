@@ -119,5 +119,15 @@
     "recover_missing_early_records": false,
     "historical_review_status": "closed within documented accessible scope",
     "next": "Incremental updates from new work; review newly encountered historical material when relevant."
-  }
+  },
+  "supplementary_reviews": [
+    {
+      "date": "2026-12-09",
+      "topic": "fonts, original vector branding and watermark versions",
+      "evidence": "docs/visual-evidence.json",
+      "existing_records_only": true,
+      "deleted_history_recovery": false,
+      "new_illustrator_execution": false
+    }
+  ]
 }

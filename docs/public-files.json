@@ -23,7 +23,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "7602d62c7b6245a4166facb5dc8241a4386c5f79c459ec166cf4b3d55b187f52"
+      "sha256": "13de4e0b8b9a46d8bdefdcc628696ee8b6768dcbb243e3c005d1bccb11a55823"
     },
     {
       "path": "TOOLING.md",
@@ -35,11 +35,11 @@
     },
     {
       "path": "docs/code-index.json",
-      "sha256": "905474c02080d1dc36fa86da7291e6dcfb244ff50df5fe9f3e942af0d52fae8d"
+      "sha256": "544cba8f87d02a7a36ec4bb8b96c102d700f4eb6612621213c18818627648e42"
     },
     {
       "path": "docs/code-map.md",
-      "sha256": "219bbcf0071b3652d66dc7c1f0a425f636969b89812dd1c513f06a50d17573a4"
+      "sha256": "64758710c38110ce1576a5655e974ad969c39bbe889a9ec2489a73bfe75d143c"
     },
     {
       "path": "docs/evidence-sources.json",
@@ -47,11 +47,11 @@
     },
     {
       "path": "docs/history-coverage.json",
-      "sha256": "ba508e1a404231c83a8b0722fe84467837997777a2740300bac72a9f0899973d"
+      "sha256": "d724d7b68420c4600d4fd6d1935cdeee634b4f963ce90b826a588ef21ba83e53"
     },
     {
       "path": "docs/history-review.md",
-      "sha256": "7d6dbe8938d577ef878a38ee3c8177cbf9d18b9ab1a774e17f16a3d62ac3a995"
+      "sha256": "750e40bbc3f6d1100b1381f8418171098d3803bade66af3f00f8a0e3bc36c2ed"
     },
     {
       "path": "docs/palette-evidence.json",
@@ -67,11 +67,15 @@
     },
     {
       "path": "docs/source-catalog.json",
-      "sha256": "3a7b49ced478efc0f90b0d1601781a3d4258b89af8e72f7efdce996fcb2222ab"
+      "sha256": "06362f89119d49ea04d88094b259ac0d0b83161e6d6dc2221fe1e113763883d8"
     },
     {
       "path": "docs/verification.md",
-      "sha256": "60ffeecd0aa16bdab284706359b127e88e44d32d898c54073dcb6d7d024da729"
+      "sha256": "54e8653e1bb74f28d88b061a6aabc4cab000f834d34a959c2d5196b91c13cfbf"
+    },
+    {
+      "path": "docs/visual-evidence.json",
+      "sha256": "958d0620fbebab117514aceb703b87827dacdfe6992d7566461757e6d0ef4f00"
     },
     {
       "path": "handbook/README.md",
@@ -83,7 +87,7 @@
     },
     {
       "path": "handbook/code-recipes.md",
-      "sha256": "44ec26e630870b7ae30fa47cd26837ae35b596b3623249670ea82fd5ace6a3dc"
+      "sha256": "9d3bc90cbe383b4583c3f2d156bb28f9f1f0a88c60a280ac6b40c6b7dab22e3f"
     },
     {
       "path": "handbook/collaboration-playbook.md",
@@ -95,11 +99,11 @@
     },
     {
       "path": "handbook/decision-history.md",
-      "sha256": "a2519984b7facc07dd590123eb13c989401dcd1f75ebc319ce0c5e0088c9a346"
+      "sha256": "8b92a4aae41c61f3564bcc0eb3ec8781453ae40bee9d1a942892ab7c2cc787b2"
     },
     {
       "path": "handbook/delivery.md",
-      "sha256": "e48b62320b2b99e4ea6899ef9c398f581c65f40342940c52739832ee2a8e0236"
+      "sha256": "b9c77649e22ff72219cb26fcae28bfe91f4e0af4f435b067f1c5515388ce43d8"
     },
     {
       "path": "handbook/handoff-template.md",
@@ -111,7 +115,7 @@
     },
     {
       "path": "handbook/illustrator-and-mcp.md",
-      "sha256": "5e4068b1b387b7c7c63be49c28bb03a3a3ba5f25da5c5d2f196bdd9636086f2e"
+      "sha256": "0d078ec86546b4b41fecd8dcd509199620b4a320bd820cf25645483d71677e06"
     },
     {
       "path": "handbook/project-lifecycle.md",
@@ -167,7 +171,7 @@
     },
     {
       "path": "standards/README.md",
-      "sha256": "8625218fb52d48e59d5e4dd63a1fbe5bf43c44f94a541f365732088217257718"
+      "sha256": "a3da70ea5620f6ef922dcafde85407ae432c3a38dc7f882c486aa2c7b54ec715"
     },
     {
       "path": "standards/approved-preferences.md",
@@ -187,7 +191,7 @@
     },
     {
       "path": "standards/visual-standard.md",
-      "sha256": "0d52636933e8fe946cd1f966eed7d635a0798969730642d4e10a3b3ac2318da3"
+      "sha256": "312c17150371f5c2cd07aaede4448e0d84d716bb47ce5c794100f24f3a9297d7"
     },
     {
       "path": "templates/brief.md",
@@ -223,7 +227,7 @@
     },
     {
       "path": "tests/test_illustrator_helpers.cjs",
-      "sha256": "851aee18f19a0394075a468add98bd966c11b95f955e6b4ef26787ec605e4003"
+      "sha256": "86efbc3928a3257ddf059d4da8a5deba8fa8710c677d40815ca0699e00587110"
     },
     {
       "path": "tests/test_revision_excerpt.py",
@@ -248,6 +252,10 @@
     {
       "path": "toolkit/assets/chart-job.example.json",
       "sha256": "6364fd66526f03746e34e0a3dc7365417c1e14f471ffe5950e81d5933591c80a"
+    },
+    {
+      "path": "toolkit/assets/design-profiles.json",
+      "sha256": "a7aba68909efffed22de44462ea1e95ac72f13a08da9afa4a27895f09641009f"
     },
     {
       "path": "toolkit/assets/exhibition-theme-definitions.json",
@@ -283,7 +291,11 @@
     },
     {
       "path": "toolkit/history/README.md",
-      "sha256": "65a45c5c4b44b3c28c949414c50cf2008e71af4542e92e46774ac0a79ac822d7"
+      "sha256": "e164e9fb2920aa3a1164f17b4cde29d6f32b7065e57d73e05e0ecd95bb98403f"
+    },
+    {
+      "path": "toolkit/history/chart-helpers/branding_helpers_excerpt.jsxinc",
+      "sha256": "9b12dc71734e86519c1c66f81548f7e055ec89baaa3c4e10347988250e098d87"
     },
     {
       "path": "toolkit/history/chart-helpers/color_helpers_excerpt.py",

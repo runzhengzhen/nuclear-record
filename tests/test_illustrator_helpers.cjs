@@ -36,3 +36,21 @@ assert.notEqual(audit([bar,label]),prior,'bar geometry changes must be detected'
 bar.width = 42; label.contents = '意外改文';
 assert.notEqual(audit([bar,label]),prior,'text changes must be detected');
 console.log('Historical layout signature invariants passed; no Illustrator execution.');
+
+// The outline is a measurement copy: alignment must preserve the original text.
+const branding = {};
+vm.createContext(branding);
+vm.runInContext(fs.readFileSync(path.join(__dirname, '../toolkit/history/chart-helpers/branding_helpers_excerpt.jsxinc'), 'utf8'), branding);
+for (const [align, expectedX] of [['left',90], ['center',70], ['right',50]]) {
+  let removed = false, movement;
+  const text = {contents:'虚构文字', duplicate:()=>({createOutline:()=>({visibleBounds:[10,-20,50,-40],remove:()=>{removed=true;}})}), translate:(dx,dy)=>{assert.equal(removed,true); movement=[dx,dy];}};
+  branding.nrAlignEditableText(text,100,80,align);
+  assert.deepEqual(movement,[expectedX,-50]);
+  assert.equal(text.contents,'虚构文字');
+}
+let duplicateRemoved = false;
+const failedText = {duplicate:()=>({createOutline:()=>{throw Error('missing glyph');},remove:()=>{duplicateRemoved=true;}}),translate:()=>assert.fail('failed measurement must not move original')};
+assert.throws(()=>branding.nrAlignEditableText(failedText,100,80,'center'),/missing glyph/);
+assert.equal(duplicateRemoved,true);
+assert.throws(()=>branding.nrAlignEditableText(failedText,NaN,80,'left'),/finite/);
+console.log('Editable text alignment preserves originals and cleans measurement copies; no Illustrator execution.');

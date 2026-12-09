@@ -12,6 +12,7 @@
 | 导入母版与导出预览 | run_illustrator_jsx.sh、import_svg_to_ai.jsx、export_ai_to_png.jsx |
 | PDF／图像 OCR | 仓库 toolkit/history/publishing/ 下两个通用 Swift 脚本；需 macOS |
 | 颜色亮度计算 | 仓库 toolkit/history/chart-helpers/color_helpers_excerpt.py |
+| 保留可编辑文字的字形边界对齐 | 仓库 toolkit/history/chart-helpers/branding_helpers_excerpt.jsxinc；临时副本转曲量取边界，原文本只移动 |
 | 真实 Word 修订标记 | 仓库 toolkit/history/document-review/revision_helpers_excerpt.py；纯文本段落函数，不是通用改稿器 |
 
 仓库 `docs/code-map.md` 给出输入输出与限制。历史工作中的面板、编码、调色、布局和散点思路保留在方法手册；包含真实项目记录的原脚本只留本地。要复用时先从纯函数或通用算法提取，删掉真实输入、结果、路径和稿件，再以虚构数据验证，不能把整套旧脚本直接公开。

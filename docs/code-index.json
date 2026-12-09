@@ -82,6 +82,22 @@
       "status": "maintained_core"
     },
     {
+      "path": "toolkit/history/chart-helpers/branding_helpers_excerpt.jsxinc",
+      "sha256": "9b12dc71734e86519c1c66f81548f7e055ec89baaa3c4e10347988250e098d87",
+      "language": ".jsxinc",
+      "imports": [],
+      "definitions": [
+        {
+          "name": "nrAlignEditableText",
+          "line": 4
+        }
+      ],
+      "review_hints": [
+        "move_delete_hint"
+      ],
+      "status": "historical_requires_inputs_and_review"
+    },
+    {
       "path": "toolkit/history/chart-helpers/color_helpers_excerpt.py",
       "sha256": "18ed7a63d9673f05ceae38848a0736441fb815167a714d6b813f22156e609d37",
       "language": ".py",

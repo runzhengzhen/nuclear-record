@@ -1,0 +1,28 @@
+// Distilled from the 2026-12-05 chart text-alignment implementation.
+// No project data, text, paths or automatic execution. Apply only to a working copy.
+// x and centerY are in pt, top-left origin with positive y down.
+function nrAlignEditableText(textFrame, x, centerY, align) {
+    if (typeof x !== 'number' || !isFinite(x) ||
+        typeof centerY !== 'number' || !isFinite(centerY)) {
+        throw Error('finite text alignment coordinates required');
+    }
+    if (align !== 'left' && align !== 'center' && align !== 'right') {
+        throw Error('text alignment must be left, center or right');
+    }
+    var temporary = null, outline = null, dx, dy;
+    try {
+        temporary = textFrame.duplicate();
+        outline = temporary.createOutline();
+        var b = outline.visibleBounds;
+        var anchor = align === 'center' ? (b[0] + b[2]) / 2 :
+            (align === 'right' ? b[2] : b[0]);
+        dx = x - anchor;
+        dy = -centerY - (b[1] + b[3]) / 2;
+    } finally {
+        // createOutline consumes the temporary text object in Illustrator.
+        // Remove the outline on success, or the text duplicate if outlining failed.
+        if (outline) outline.remove();
+        else if (temporary) temporary.remove();
+    }
+    textFrame.translate(dx, dy);
+}

@@ -21,7 +21,7 @@ Python 3.10+，项目核心仅用标准库，无需先安装 Skill 或全部历�
 | 开新选题、继续旧任务 | [选题与接续](handbook/project-lifecycle.md)、[命令行](docs/cli.md) |
 | 采集、核验、编码与分析 | [资料和分析](handbook/research-methods.md)、[数据与来源](handbook/data-and-evidence.md) |
 | 写稿、落实批注、与同事协作 | [写稿与审阅](handbook/writing-and-review.md)、[协作方法](handbook/collaboration-playbook.md) |
-| 做正式图或改颜色、布局 | [规范入口](standards/README.md)、[Illustrator 与 MCP](handbook/illustrator-and-mcp.md) |
+| 做正式图或改颜色、布局 | [规范入口](standards/README.md)、[字体、Logo 与水印细则](standards/visual-standard.md)、[Illustrator 与 MCP](handbook/illustrator-and-mcp.md) |
 | 找以前提供或使用过的色卡 | [历史色卡库与色块预览](standards/palette-library.md)，含参考、指定方案与历史版本 |
 | 挑图、整理版本、打包或交接 | [成果与归档](handbook/versions-and-delivery.md)、[交付检查](handbook/delivery.md) |
 | 查曾经确定的要求 | [决定沿革](handbook/decision-history.md)、[方法案例](handbook/cases.md) |

@@ -5,5 +5,5 @@
 入口、输入输出与限制见 [代码地图](../../docs/code-map.md)。每次只读自己这次获准使用的本地输入，输出另存；不要上传自己的真实输入。
 
 - publishing：两个无内置项目记录的 macOS OCR 脚本。
-- chart-helpers：颜色转换与亮度函数，无作业数据。
+- chart-helpers：颜色转换、亮度、布局签名与保留可编辑文字的对齐函数，无作业数据。
 - document-review：八个 Word 修订辅助函数，限纯文本段落，不是通用 DOCX 改稿器。

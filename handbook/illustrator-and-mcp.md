@@ -20,4 +20,8 @@
 
 核心 JSX 接收受限 JSON：不执行配置中的表达式。图表 job 中禁止同一输入/输出路径，PNG 导出要求新文件。`expected_artboard_pt` 检查实际画板，避免 SVG 像素与 AI 点数换算造成尺寸误报。
 
+当前通用导入器从 `master_ai` 同一文档复制命名 Logo 和可选水印；`standard_ai` 目前只在预检中核对存在，不自动充当另一个复制来源。若两种对象来自不同原件，先在新的工作母版中复制组合并命名，不能填写两个路径就认为程序已自动合成。`watermark_group_name` 为空就不会加入水印；填写时导入器把所选组设为 5%，不会自动缩放、定位、裁切或检查父组叠乘。这个拼装结果仍要按本轮 [水印版本](../standards/visual-standard.md) 调整，不能冒充完整正式成品。
+
+历史 `create_chart.jsx` 中用于保留可编辑文字的对齐办法已提取为 `toolkit/history/chart-helpers/branding_helpers_excerpt.jsxinc`：临时副本转曲量取字形边界，再移动原文本。它不包含真实数据，也不自动运行；新作业先检查字体与当前稿。
+
 Windows 或其他自动化桥接可沿用相同 job 和验收要求，但本轮没有测试，不能报告已支持。本轮亦未在用户 Illustrator 内生成新成品；历史应用成功记录与本次纯代码测试分开。

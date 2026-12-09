@@ -59,5 +59,17 @@
       "signature"
     ],
     "note": "Exact self-contained original helper functions; no runLayout or project operations"
+  },
+  {
+    "topic": "chart-helpers",
+    "path": "toolkit/history/chart-helpers/branding_helpers_excerpt.jsxinc",
+    "original_sha256": "bcd888387eeef2c6a40a4b2d2f454d6a147b439242328a534c95cebf005ac92c",
+    "public_sha256": "9b12dc71734e86519c1c66f81548f7e055ec89baaa3c4e10347988250e098d87",
+    "status": "adapted_historical_helper_requires_application_review",
+    "source_date": "2026-12-05",
+    "extracted_functions": [
+      "nrAlignEditableText"
+    ],
+    "transformation": "Extracted temporary-outline measurement and original-text translation; removed real text, layout and file operations; added coordinate validation and cleanup on measurement failure."
   }
 ]

@@ -1,0 +1,138 @@
+{
+  "review_date": "2026-12-09",
+  "scope": "Targeted font, original vector branding, watermark and chart-standard follow-up on surviving records. Not a new all-history completeness claim.",
+  "reference_assets_and_implementation": [
+    {
+      "id": "standard-master",
+      "basename": "核真录制图规范.ai",
+      "sha256": "346ec6d4c0a2045bb8c570ce7bf8384c4e567837a0a72cad5d347112a65d02be",
+      "inspection": "PDF-compatible text and page extraction; rendered preview visually checked; no new native Illustrator run",
+      "redistributed": false
+    },
+    {
+      "id": "title-font-metadata",
+      "basename": "标题——汉仪魏碑简.ttf",
+      "sha256": "b4115c287258da1517452c9e86f54e53adfe9f7ab1565d733c5f2e0483b70c52",
+      "inspection": "Read name table IDs 1, 2, 4 and 6; HYh1gj maps to 汉仪魏碑简",
+      "redistributed": false
+    },
+    {
+      "id": "body-font-metadata",
+      "basename": "SourceHanSansSC-Normal.otf",
+      "sha256": "1ee89e1669362dee13851129c0a8a791a87521eb4148e5efbf5d26596738e25b",
+      "inspection": "Read name table; compared distinct Regular font PostScript name",
+      "redistributed": false
+    },
+    {
+      "id": "quantity-sample",
+      "basename": "简单的数量图 样图.ai",
+      "sha256": "883a47997f27d009594574890821874b546c5fb2d9b6313f7350320c75ca6529",
+      "inspection": "PDF font/text extraction and rendered preview visually checked",
+      "redistributed": false
+    },
+    {
+      "id": "proportion-sample",
+      "basename": "简单的比例图样图.ai",
+      "sha256": "4c67a958aa333c71d4f0a127077d8be425a3f7acf9df8ba58378b5f3de7cb9f6",
+      "inspection": "PDF font/text extraction and rendered preview visually checked",
+      "redistributed": false
+    },
+    {
+      "id": "native-asset-structure",
+      "basename": "asset_structure.txt",
+      "sha256": "9feb1efa57a2f3aa19ee3f0f204072585d7d756dc1b13484fcaa22e0072a1a89",
+      "inspection": "Read historical native object audit: three watermark groups at 5%, children 100%, complete lockup 23 direct children",
+      "redistributed": false
+    },
+    {
+      "id": "museum-render-20261024",
+      "basename": "render.jsx",
+      "sha256": "321b9af95975bb345d014845153a6d54984b0a25c66f4d4a0e7d055fe36aeee3",
+      "inspection": "Read implementation without execution; watermark width, position and opacity",
+      "redistributed": false
+    },
+    {
+      "id": "centered-layout-20261114",
+      "basename": "layout-common.jsx",
+      "sha256": "43ecc8d57cc86207abb9feb53a7a8d64b8020007caefe2f08e3f4089379cbe60",
+      "inspection": "Read implementation without execution; watermark clipping and complete header composition",
+      "redistributed": false
+    },
+    {
+      "id": "scatter-layout-20261204",
+      "basename": "build_layout.py",
+      "sha256": "05c7e370402ab53df5ea756c4790abbb5b74597fc05b7ed2cf1557a7bc47641e",
+      "inspection": "Read implementation without execution; opacity 1.2, resize 33, center and clip",
+      "redistributed": false
+    },
+    {
+      "id": "definitions-layout-20261205",
+      "basename": "build_chart.py",
+      "sha256": "573385eeb8d0da80916403570f1c386e8fb27350ca7bcba71f54e7fe89e49bc0",
+      "inspection": "Read implementation without execution; opacity 4, right-side clip",
+      "redistributed": false
+    },
+    {
+      "id": "editable-text-alignment",
+      "basename": "create_chart.jsx",
+      "sha256": "bcd888387eeef2c6a40a4b2d2f454d6a147b439242328a534c95cebf005ac92c",
+      "inspection": "Read implementation without execution; outline temporary duplicate, measure bounds, move original text",
+      "redistributed": false
+    },
+    {
+      "id": "standalone-logo",
+      "basename": "核真录logo.ai",
+      "sha256": "390a22911504b998b62e7e89f3d66c17236248159c302df8ac44a46487dc0bc2",
+      "inspection": "Rendered PDF-compatible preview visually checked: eye symbol alone; hidden content checked using historical native object audit.",
+      "redistributed": false
+    }
+  ],
+  "conversation_requirements": [
+    {
+      "id": "historical-font-request",
+      "date": "2026-10-14",
+      "role": "user",
+      "record_sha256": "7321a1ef00e34af12af2749faa191eea38702e97fa78b382e80a1553256366cd",
+      "distilled_requirement": "User requested a missing-font repair using 汉仪楷体简; internal font name not established by this request."
+    },
+    {
+      "id": "template-watermark-request",
+      "date": "2026-10-14",
+      "role": "user",
+      "record_sha256": "bdfa2178e739a40ebf94a0319063b05cdfb657c97db6dbdd51bca441d2319d63",
+      "distilled_requirement": "User required template format, fonts and watermark; later source-note requirements are scoped separately."
+    },
+    {
+      "id": "original-logo-request",
+      "date": "2026-08-19",
+      "role": "user",
+      "record_sha256": "7714bf4414ebe487f6320e0eff4feec500702b2f1819ca13bc4f9251ac3f3f54",
+      "distilled_requirement": "User required supplied original Logo, exact typography and mature work references."
+    },
+    {
+      "id": "centered-header-request",
+      "date": "2026-11-14",
+      "role": "user",
+      "record_sha256": "41c836c7118eab9ef499928458197d42f1ff5d09695d4308f1ca1259485a36c9",
+      "distilled_requirement": "User required centered title and Logo, optional enlargement and reduced excessive whitespace."
+    }
+  ],
+  "current_application_validation": {
+    "illustrator_launched": false,
+    "new_chart_rendered": false,
+    "reference_previews_checked": [
+      "standard-master",
+      "quantity-sample",
+      "proportion-sample",
+      "standalone-logo"
+    ],
+    "font_metadata_checked": true,
+    "historical_object_audits_reused": true
+  },
+  "corrections": [
+    "HYh1gj is 汉仪魏碑简; old assistant called it 汉仪楷体简 incorrectly.",
+    "Watermark 5% is the inspected master value; later scoped implementations used 1.2% and 4%.",
+    "SourceHanSansSC-Normal and SourceHanSansSC-Regular have different PostScript names."
+  ],
+  "raw_conversations_and_brand_assets_published": false
+}

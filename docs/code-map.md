@@ -32,6 +32,7 @@
 | [ocr_long_panel_tables.swift](../toolkit/history/publishing/ocr_long_panel_tables.swift) | 用户本地图像任务 JSON → 带位置和置信度的 OCR JSON | macOS Vision；跳过已有输出；状态仍为未逐项人工核验 |
 | [color_helpers_excerpt.py](../toolkit/history/chart-helpers/color_helpers_excerpt.py) | HEX 颜色 → RGB、相对亮度 | 原历史纯函数摘录，无路径、记录或自动写出 |
 | [layout_helpers_excerpt.jsxinc](../toolkit/history/chart-helpers/layout_helpers_excerpt.jsxinc) | Illustrator 对象集合 → 文字／样式／条宽签名与位置辅助 | 原历史函数摘录，不打开文档或读写文件；只检查部分不变量，仍需视觉验收 |
+| [branding_helpers_excerpt.jsxinc](../toolkit/history/chart-helpers/branding_helpers_excerpt.jsxinc) | 已有文本对象、目标锚点 → 原文本移动 | 从历史图表对齐实现提取；只转曲临时副本以测字形，保留原文字可编辑；须在工作副本中调用，不自动打开文档或输出 |
 | [revision_helpers_excerpt.py](../toolkit/history/document-review/revision_helpers_excerpt.py) | 调用者提供的纯文本 XML 段落、新文本与修订状态 → 内存修订标记 | lxml；不含稿件、原批注或 DOCX 文件；段内链接、图片、域和已有修订需要独立适配 |
 
 Word 摘录的调用者负责唯一 ID、时间、打包另存、批注重锚定、媒体和关系、接受／拒绝修订与渲染。详见 [写稿与审阅](../handbook/writing-and-review.md)。
