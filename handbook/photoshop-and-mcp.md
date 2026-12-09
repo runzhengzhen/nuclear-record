@@ -11,7 +11,68 @@
 - 标准 MCP 客户端以 stdio 启动服务，先 `listTools` 读取实际工具及参数，再执行被支持的诊断或任务。
 - 本地代码直接调用该已安装包的 `MacOSExecutor`，指定 Photoshop 应用路径后执行 JSX。当天留存的实际修图记录采用这条路径，并留下分层 PSD 和预览。
 
-两种通道分别记录。使用 MCP 包内执行器，不等于当次已经通过标准 MCP 服务成功调用。本项目本轮只读核对安装、适配代码与工作记录，没有新启动 Photoshop 或重新验收实际修图效果；当前会话工具列表没有 Photoshop 工具，也不能据此认定本机集成未安装。
+两种通道分别记录。使用 MCP 包内执行器，不等于当次已经通过标准 MCP 服务成功调用。最初整理只读核对安装、适配代码与工作记录；归并代码时进一步通过新桥接只读读取到 Photoshop `22.4.2` 和文档数，没有修改、保存或关闭文档。实际修图与完整工具能力未因此重新验收。会话内未直接展示 Photoshop 工具，也不能据此认定本机集成未安装。
+
+## 已并入的可复用代码
+
+当天适配代码已去除私人路径与作业素材，整理为 [photoshop_mcp.mjs](../toolkit/scripts/photoshop_mcp.mjs)。它包含标准 MCP 客户端、诊断、任意已公布工具调用及包内 `MacOSExecutor` 执行通道。没有捆绑第三方 `node_modules`；[依赖清单](../toolkit/assets/photoshop-runtime/package.json) 和 [锁文件](../toolkit/assets/photoshop-runtime/package-lock.json) 固定当天版本及依赖树，可在自己的本地运行目录安装。
+
+另保留 [只读 JSX 探测](../toolkit/scripts/photoshop_probe.jsx)，以及从当天局部图层合成脚本改写的 [通用合成 JSX](../toolkit/scripts/photoshop_compose.jsx)：复制底图、叠加本地 PNG／JPEG 图层、可选裁切，另存分层 PSD 与 PNG。原人物、修图坐标、脸部判断、私有照片和真实结果不公开。这是图层合成方法，不能声称自动完成人像修复或任意抠图。
+
+当天的内容识别填充也作为可选 `fill_regions` 保留，复制工作图层后按传入多边形填充；[纹理补片生成器](../toolkit/scripts/photoshop_patches.py) 保留原 Python 方法中的供体裁切、可选镜像、缩放、多边形蒙版、羽化和合成预览，修正蒙版不能让供体外透明区域变成黑块的边界。两者都是按输入选区工作的局部编辑，不包含人名、原图或人物判断逻辑。
+
+### 配置与安装
+
+需 Node.js 18+、macOS 和合法安装的 Photoshop。下面在公开仓库外准备配置和依赖；`npm ci` 会联网安装第三方包，不因读取本页自动执行。
+
+```bash
+mkdir -p /path/to/local-photoshop/photoshop-runtime
+cp toolkit/assets/photoshop-runtime/package*.json /path/to/local-photoshop/photoshop-runtime/
+npm ci --prefix /path/to/local-photoshop/photoshop-runtime
+cp toolkit/assets/photoshop-config.example.json /path/to/local-photoshop/config.json
+```
+
+编辑 [配置示例](../toolkit/assets/photoshop-config.example.json) 的真实 `install_dir`、`app_path`、`app_name` 和 `mcp_home`。配置路径相对配置文件解析；已有本机安装可直接填写其目录，无需重装。指定 `node_path` 时使用实际 Node 可执行文件，否则沿用当前进程 Node。
+
+```bash
+# 仅文件和版本检查；不导入第三方代码、不启动 Photoshop
+node toolkit/scripts/photoshop_mcp.mjs doctor --config /path/to/local-photoshop/config.json
+# 启动服务，列出当前工具和 schema；再按实际参数调用
+node toolkit/scripts/photoshop_mcp.mjs list --config /path/to/local-photoshop/config.json
+node toolkit/scripts/photoshop_mcp.mjs ping --config /path/to/local-photoshop/config.json
+node toolkit/scripts/photoshop_mcp.mjs call --config /path/to/local-photoshop/config.json --request /path/to/request.json
+# 明确使用包内原生执行器；probe 只读取应用版本和文档数
+node toolkit/scripts/photoshop_mcp.mjs probe --config /path/to/local-photoshop/config.json
+node toolkit/scripts/photoshop_mcp.mjs direct --config /path/to/local-photoshop/config.json --script /path/to/reviewed.jsx
+```
+
+[调用请求示例](../toolkit/assets/photoshop-ping.example.json) 只演示 `name` 和 `arguments` 格式。`call` 先检查工具确实已公布，但不替用户审查任意参数或证明调用只读。`direct` 只执行明确指定的本地 JSX，不自动回退到另一通道，也不沙箱化脚本。
+
+### 复用图层合成
+
+复制 [合成作业示例](../toolkit/assets/photoshop-compose.example.json) 到本地，填入自有底图、图层、名称、裁切及新输出路径，先创建输出目录。示例只有虚构文件名与坐标。`crop_px` 可删除或设为 null；指定时采用像素边界 `[left, top, right, bottom]`。
+
+```bash
+node toolkit/scripts/photoshop_mcp.mjs compose --config /path/to/local-photoshop/config.json --job /path/to/compose.json --check-only
+node toolkit/scripts/photoshop_mcp.mjs compose --config /path/to/local-photoshop/config.json --job /path/to/compose.json
+```
+
+作业路径相对作业 JSON 解析；底图可为 PNG／JPEG／PSD，叠加图层限单幅 PNG／JPEG。每个叠加图层保持 Photoshop 复制时的默认位置，不从虚构示例推断实际对齐、缩放或蒙版。输出须不存在，符号链接别名、重复输入、非法裁切会被拒绝；裁切是否超出实际画布由 JSX 再检查。脚本只关闭自己打开的输入，遇到输入在应用中有未保存修改则停止，新工作副本留在应用中。PSD 和 PNG 逐个保存，不保证原子输出；失败或超时先检查已有输出与工作副本，修订时换新文件名。
+
+内容识别填充可使用 [独立虚构示例](../toolkit/assets/photoshop-fill.example.json)，调用方式仍为 `compose --job`。填充在叠加图层与裁切之前，操作当前像素图层的副本；复杂 PSD 的文字、智能对象、锁定层等须先检查，不保证任意活动图层可直接填充。每个 `fill_regions` 项填写 `polygon_px`、`layer_name`、可选 `expand_px`／`feather_px`。这是会改图像内容的操作，不用于悄悄改动新闻证据。
+
+生成供体纹理补片另用 [补片示例](../toolkit/assets/photoshop-patches.example.json)，每个补片保留与底图等大的透明画布，方便传给 `compose`；仍须检查 Photoshop 中的实际图层位置。Pillow 依赖按需在本地环境安装，锁定的 [可选依赖](../toolkit/assets/photoshop-pillow-requirements.txt) 对应本轮测试环境，需 Python 3.10+。
+
+```bash
+python3 -m pip install -r toolkit/assets/photoshop-pillow-requirements.txt
+python3 toolkit/scripts/photoshop_patches.py --job /path/to/patches.json
+```
+
+补片输出拒绝覆盖，所有几何参数先检查再写文件；输出多张图仍非原子事务。保留原件，人工检查蒙版、色差和边缘，不能把补片合成成功当作像素未改变或新闻真实性检查。为了兼容本机 Photoshop 2021，JSX 返回普通字符串，由 Node 包装为 JSON；不依赖 ExtendScript 中不存在的原生 `JSON` 对象。
+
+标准 MCP 的 `call` 与任意 `direct` JSX 可能产生真实修改；合成专用保护不适用于任意第三方工具。桥接会清理 MCP 连接，不自动重试、不杀死 Photoshop。离线行为测试覆盖路径保护、MCP 错误／清理／分页、通道区分及虚构对象中的图层保留；实际应用验证另在 [验证记录](../templates/chart-review.md) 记录。Skill 包使用同源 `scripts/` 和 `assets/` 路径，本文命令的 `toolkit/` 前缀在独立包中去掉。
+
+标准 MCP 服务枚举在本轮实机检查中停在依赖加载，已中断，不算实机连接成功；当天实际使用且本轮只读复验成功的是包内执行器。CLI 对 MCP 通道采用独立工作进程，父进程按配置时限回收该工作进程及其 stdio 服务，覆盖第三方导入阻塞时普通计时器无法响应的情况。它不会终止 Photoshop；超时后应用动作仍可能已执行，先检查再决定下一步。
 
 ## 任务开始时
 

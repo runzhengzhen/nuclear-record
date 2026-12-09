@@ -16,6 +16,11 @@ class BundleTests(unittest.TestCase):
                 self.assertEqual((ROOT / "templates" / name).read_bytes(), (output / "templates" / name).read_bytes())
             for name in ("collaboration-workbook-schema.json", "historical-three-level-codebook.json"):
                 self.assertEqual((ROOT / "toolkit/assets" / name).read_bytes(), (output / "assets" / name).read_bytes())
+            for name in ("photoshop_mcp.mjs", "photoshop_probe.jsx", "photoshop_compose.jsx", "photoshop_patches.py"):
+                self.assertEqual((ROOT / "toolkit/scripts" / name).read_bytes(), (output / "scripts" / name).read_bytes())
+            for name in ("package.json", "package-lock.json"):
+                self.assertEqual((ROOT / "toolkit/assets/photoshop-runtime" / name).read_bytes(),
+                                 (output / "assets/photoshop-runtime" / name).read_bytes())
             guide = (output / "references/coding-and-collaboration.md").read_text()
             self.assertIn("../assets/historical-three-level-codebook.json", guide)
             self.assertIn("../templates/chart-review.md", guide)

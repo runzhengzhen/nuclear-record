@@ -23,10 +23,11 @@ def build(output):
         for path in (output / name).glob("*.md"):
             text = path.read_text().replace("../handbook/", "../references/")
             text = text.replace("../toolkit/assets/", "../assets/")
+            text = text.replace("../toolkit/scripts/", "../scripts/")
             path.write_text(text)
     for name in ["scripts", "assets"]:
         shutil.copytree(ROOT / "toolkit" / name, output / name,
-                        ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
+                        ignore=shutil.ignore_patterns("__pycache__", "*.pyc", "node_modules"))
     shutil.copytree(ROOT / "templates", output / "templates")
     return output
 

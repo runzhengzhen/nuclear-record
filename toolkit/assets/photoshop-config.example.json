@@ -1,0 +1,8 @@
+{
+  "install_dir": "./photoshop-runtime",
+  "app_path": "/Applications/Adobe Photoshop 2021/Adobe Photoshop 2021.app",
+  "app_name": "Adobe Photoshop 2021",
+  "mcp_home": "./photoshop-runtime/data",
+  "connect_timeout_ms": 15000,
+  "tool_timeout_ms": 90000
+}

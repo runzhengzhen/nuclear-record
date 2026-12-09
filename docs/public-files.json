@@ -3,7 +3,7 @@
   "files": [
     {
       "path": ".gitignore",
-      "sha256": "cbccaa511dd8d38eef725466aa29794fedb1ac9abb782ec33f0f2eecfebe2627"
+      "sha256": "7e52716ad1044c408c7b9596d49f4697ed1b39cc60c5d4d44c50730b910c105f"
     },
     {
       "path": "AGENTS.md",
@@ -19,7 +19,7 @@
     },
     {
       "path": "NOTICE",
-      "sha256": "a2d0f931cbf5f8f7b37160bc6daad819a8bec24d19c9bf1a07d8846374916478"
+      "sha256": "6f2ff3c8377ab3ce5d00234d96f1b40c710bc86d00b747ac9f10158e01f61304"
     },
     {
       "path": "README.md",
@@ -35,11 +35,11 @@
     },
     {
       "path": "docs/code-index.json",
-      "sha256": "4923ef7c651fc6d8efe3d31eadbf90ee4b62d9a78cdc3706fb65edabc50f03be"
+      "sha256": "bde4ae91776f6ab67409d967d1985e0b7ddaa66dda260f66cdcd4a4b43855b71"
     },
     {
       "path": "docs/code-map.md",
-      "sha256": "64758710c38110ce1576a5655e974ad969c39bbe889a9ec2489a73bfe75d143c"
+      "sha256": "a08eb2ac506d810cb52b2b776708b0ef6bf3f10c70948bf995d13b81b129d8b3"
     },
     {
       "path": "docs/evidence-sources.json",
@@ -67,15 +67,15 @@
     },
     {
       "path": "docs/requirements-map.md",
-      "sha256": "fb1856755ace5d30cf4ba5a19543794980945bd24a5e0b7875b6eb7dbdc20315"
+      "sha256": "bb6d07a8ed9c0b811026f455d934e944f28e9d19d4e88db7b16dfd826f1e573b"
     },
     {
       "path": "docs/source-catalog.json",
-      "sha256": "06362f89119d49ea04d88094b259ac0d0b83161e6d6dc2221fe1e113763883d8"
+      "sha256": "7d4a654acb10d9368d8b1100b8c7bd2a68d91fe3370cf664b57c6825cfc7116c"
     },
     {
       "path": "docs/verification.md",
-      "sha256": "703efdbc2f621ae42069264bfcf4757ef3096c5bc461500dff16432d630f73bf"
+      "sha256": "147e84f25625cb1f5d85f6669679eab279ea4cb61adc0b2200592fee22a94a59"
     },
     {
       "path": "docs/visual-evidence.json",
@@ -127,7 +127,7 @@
     },
     {
       "path": "handbook/photoshop-and-mcp.md",
-      "sha256": "b5e1a9a76bdbc25db0cf08ad5f3dcee98b13a683edb2e647401caafe167393fa"
+      "sha256": "dc8b460b8a02c674fb98487b46c119f3c8e1a7a989795ce5db8d75c0638079c9"
     },
     {
       "path": "handbook/project-lifecycle.md",
@@ -175,7 +175,7 @@
     },
     {
       "path": "skills/nuclear-record-workflow/SKILL.md",
-      "sha256": "4c03f0bec0350910fd7ed7987eeabe45e0238f52f3786887b80e0dd002b7d931"
+      "sha256": "843226e09946e2ef84f9e03d750785296819db9eb39bc9e704016ad1ccc408fc"
     },
     {
       "path": "skills/nuclear-record-workflow/agents/openai.yaml",
@@ -251,7 +251,7 @@
     },
     {
       "path": "tests/test_bundle.py",
-      "sha256": "c4b3e84af1be250935818e006ba7a70a3451a644fcc4d343948b598e2a2233b7"
+      "sha256": "2a6fdeb82717e057a1124e0c7af1598d4526ae2127e735a7742152e0105a2843"
     },
     {
       "path": "tests/test_core.py",
@@ -260,6 +260,14 @@
     {
       "path": "tests/test_illustrator_helpers.cjs",
       "sha256": "86efbc3928a3257ddf059d4da8a5deba8fa8710c677d40815ca0699e00587110"
+    },
+    {
+      "path": "tests/test_photoshop_bridge.mjs",
+      "sha256": "255c3855bd4f5daaa5a1edd61a687c82e121e3d80af4fa2e35116cfdd5439cb6"
+    },
+    {
+      "path": "tests/test_photoshop_patches.py",
+      "sha256": "f82c8409e73615f4d68c14aec8482db0b24a30dfba86b2e264bb0d2bf559c265"
     },
     {
       "path": "tests/test_revision_excerpt.py",
@@ -271,7 +279,7 @@
     },
     {
       "path": "toolkit/README.md",
-      "sha256": "e1e1acfb92ceda8213e04501a94981c31d77ad7bb33eb7e256a1fb7eef53b175"
+      "sha256": "f54ad7a4350e3abdf9bf854cc3c1159be0d139502bafcbf12b844d7a997c543a"
     },
     {
       "path": "toolkit/assets/category-reference-colors.json",
@@ -320,6 +328,38 @@
     {
       "path": "toolkit/assets/palettes.json",
       "sha256": "bc45437244d6bbfdd689d1eb2ea89d7e2946c70fcb75664f270494d755c01361"
+    },
+    {
+      "path": "toolkit/assets/photoshop-compose.example.json",
+      "sha256": "021323013a6edf4691b928fdc07db3a776ead4ee7a8de4b77d040231c21dc80c"
+    },
+    {
+      "path": "toolkit/assets/photoshop-config.example.json",
+      "sha256": "9442490401549e09a56b687960b8e5741b1dc50fa7688b20c4f3238cd75a561f"
+    },
+    {
+      "path": "toolkit/assets/photoshop-fill.example.json",
+      "sha256": "55813d4f63575ee9bd92fd0cbf749ac8e39a5e038d66af520c665fce4d1530ee"
+    },
+    {
+      "path": "toolkit/assets/photoshop-patches.example.json",
+      "sha256": "7ca2a371333d068f8b71d0a9e0e892b7e2c0592e7f051ee9c30806d4ce456136"
+    },
+    {
+      "path": "toolkit/assets/photoshop-pillow-requirements.txt",
+      "sha256": "ae3337e5ae362bf1fad83355272ff595b58aae13d7a7ac67617f6f3161fa0c07"
+    },
+    {
+      "path": "toolkit/assets/photoshop-ping.example.json",
+      "sha256": "ed5fd10b6b9f91dc0260388458e53738b5bf70f5dc8e745cc1deab22fe29013c"
+    },
+    {
+      "path": "toolkit/assets/photoshop-runtime/package-lock.json",
+      "sha256": "bfe6d2a501bf5b63a20bc701025815dde796e096a99c6b8a55a5c4056da83ccd"
+    },
+    {
+      "path": "toolkit/assets/photoshop-runtime/package.json",
+      "sha256": "9eec35dfa3b696ae7a658fbf19f7bbc72f5677d1b8f0aa3abb06827e2b5113c4"
     },
     {
       "path": "toolkit/assets/sources-to-fetch.example.json",
@@ -382,6 +422,22 @@
       "sha256": "f435283b22b3fe12067b096004b6abfef422e6489ae29be8e4442396072791a5"
     },
     {
+      "path": "toolkit/scripts/photoshop_compose.jsx",
+      "sha256": "f6c0b5b94a0a82ac1399b80405fbc86394fd2067172b398eeb487eb17803e0b4"
+    },
+    {
+      "path": "toolkit/scripts/photoshop_mcp.mjs",
+      "sha256": "8d7a52ff7ddeed19f20710e3d4940c5ffff8576467f5f148530a6d532e4b10db"
+    },
+    {
+      "path": "toolkit/scripts/photoshop_patches.py",
+      "sha256": "48ea5f9cbccd2ff0c5985879f41b3ad0d18f80fb0c10ffe47a45b374f1a99c84"
+    },
+    {
+      "path": "toolkit/scripts/photoshop_probe.jsx",
+      "sha256": "46932f73eb1f6b837023155159906fb55545e513122917a9d1386ae06b91a784"
+    },
+    {
       "path": "toolkit/scripts/preflight_chart_job.py",
       "sha256": "ebcb5eef21887460fab75e9f1118c0c47c5bf67e75d0042d2a63b645633ddf26"
     },
@@ -395,7 +451,7 @@
     },
     {
       "path": "tools/build_skill_bundle.py",
-      "sha256": "31f75ff27405d3ac4e1a21b0443204e45401d4be61d14f1230e73ac6cd6b97e1"
+      "sha256": "e47b84ad04fc5aa6206ded3d4d4350a6bf15e5d3a3b686b59e41f3bcb785693b"
     },
     {
       "path": "tools/index_code.py",

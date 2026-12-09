@@ -386,6 +386,125 @@
       "status": "maintained_core"
     },
     {
+      "path": "toolkit/scripts/photoshop_compose.jsx",
+      "sha256": "f6c0b5b94a0a82ac1399b80405fbc86394fd2067172b398eeb487eb17803e0b4",
+      "language": ".jsx",
+      "imports": [],
+      "definitions": [
+        {
+          "name": "getInput",
+          "line": 11
+        }
+      ],
+      "review_hints": [
+        "write_hint"
+      ],
+      "status": "maintained_core"
+    },
+    {
+      "path": "toolkit/scripts/photoshop_mcp.mjs",
+      "sha256": "8d7a52ff7ddeed19f20710e3d4940c5ffff8576467f5f148530a6d532e4b10db",
+      "language": ".mjs",
+      "imports": [],
+      "definitions": [
+        {
+          "name": "json",
+          "line": 13
+        },
+        {
+          "name": "integer",
+          "line": 14
+        },
+        {
+          "name": "regularFile",
+          "line": 21
+        },
+        {
+          "name": "loadConfig",
+          "line": 27
+        },
+        {
+          "name": "unusedOutput",
+          "line": 55
+        },
+        {
+          "name": "loadComposeJob",
+          "line": 66
+        },
+        {
+          "name": "sdk",
+          "line": 122
+        },
+        {
+          "name": "deadline",
+          "line": 131
+        },
+        {
+          "name": "superviseNode",
+          "line": 142
+        },
+        {
+          "name": "stop",
+          "line": 149
+        },
+        {
+          "name": "runOperation",
+          "line": 170
+        },
+        {
+          "name": "main",
+          "line": 241
+        }
+      ],
+      "review_hints": [
+        "process_hint"
+      ],
+      "status": "maintained_core"
+    },
+    {
+      "path": "toolkit/scripts/photoshop_patches.py",
+      "sha256": "48ea5f9cbccd2ff0c5985879f41b3ad0d18f80fb0c10ffe47a45b374f1a99c84",
+      "language": ".py",
+      "imports": [
+        "PIL",
+        "argparse",
+        "json",
+        "math",
+        "pathlib"
+      ],
+      "definitions": [
+        {
+          "name": "box",
+          "line": 14
+        },
+        {
+          "name": "make_patch",
+          "line": 22
+        },
+        {
+          "name": "output_path",
+          "line": 50
+        },
+        {
+          "name": "build",
+          "line": 60
+        }
+      ],
+      "review_hints": [
+        "write_hint"
+      ],
+      "status": "maintained_core"
+    },
+    {
+      "path": "toolkit/scripts/photoshop_probe.jsx",
+      "sha256": "46932f73eb1f6b837023155159906fb55545e513122917a9d1386ae06b91a784",
+      "language": ".jsx",
+      "imports": [],
+      "definitions": [],
+      "review_hints": [],
+      "status": "maintained_core"
+    },
+    {
       "path": "toolkit/scripts/preflight_chart_job.py",
       "sha256": "ebcb5eef21887460fab75e9f1118c0c47c5bf67e75d0042d2a63b645633ddf26",
       "language": ".py",

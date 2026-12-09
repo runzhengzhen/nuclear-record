@@ -24,6 +24,21 @@
 
 项目命令和模板见 [命令行](cli.md)，Skill 仅作为可选助手接口。不因需要一个工具就安装所有历史依赖。
 
+## Photoshop MCP 与分层合成
+
+从当天实际本机接入代码整理而来，安装及调用见 [Photoshop 手册](../handbook/photoshop-and-mcp.md)。Node.js 18+，包内原生通道需 macOS Photoshop；原应用和第三方包不随项目分发。
+
+| 代码／资源 | 输入 → 输出 | 关键限制 |
+|---|---|---|
+| [photoshop_mcp.mjs](../toolkit/scripts/photoshop_mcp.mjs) | 本地配置＋命令／请求／JSX → 带实际通道的 JSON | doctor 不启动应用；MCP 先发现工具，失败关闭连接；原生执行器不冒充标准 MCP，不自动重试 |
+| [photoshop_probe.jsx](../toolkit/scripts/photoshop_probe.jsx) | Photoshop 应用 → 版本与文档数 | 只读，不新建、保存或关闭文档 |
+| [photoshop_compose.jsx](../toolkit/scripts/photoshop_compose.jsx) | 本地底图、叠加图层、可选裁切 → 新 PSD 与 PNG | 通过 compose 命令注入已预检作业；复制底图，不覆盖，保留用户已有文档；不自动抠图或重建姿态 |
+| [photoshop_patches.py](../toolkit/scripts/photoshop_patches.py) | 自有图像、供体区域、目标区域、蒙版、镜像与羽化 → 透明 PNG 补片及预览 | Pillow 可选依赖；原件只读、不覆盖输出；真实坐标不内置 |
+| [配置](../toolkit/assets/photoshop-config.example.json)、[调用](../toolkit/assets/photoshop-ping.example.json)、[合成作业](../toolkit/assets/photoshop-compose.example.json) | 空泛用结构与虚构文件名 | 全部真实素材与路径在本地配置 |
+| [运行依赖清单](../toolkit/assets/photoshop-runtime/package.json)、[锁文件](../toolkit/assets/photoshop-runtime/package-lock.json) | 复制到本地运行目录后 npm ci | 固定当天 photoshop-mcp 1.7.38 及依赖树；安装会联网，无捆绑 node_modules |
+
+内容识别填充与补片示例分别见 [填充作业](../toolkit/assets/photoshop-fill.example.json)、[纹理补片作业](../toolkit/assets/photoshop-patches.example.json)；填充与叠加在独立工作副本上执行，图像含义与结果需目视核对。
+
 ## 历史通用实现
 
 | 文件 | 输入 → 输出 | 环境与限制 |

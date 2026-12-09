@@ -5,3 +5,5 @@ MIT 许可适用于有权发布的原创代码与新编方法说明。
 
 公开内容限工作方法、规范参数、通用代码及明确标记的虚构示例。真实项目数据、工作簿及导出、统计结果、逐项分类、来源台账、完整稿件和私人聊天不随仓库分发。
 toolkit/history 仅保留不含真实项目记录的通用 OCR 和函数摘录，不包含原研究工程全量脚本。
+
+Photoshop 接入桥与合成脚本由本机调用代码参数化整理；第三方依赖 @alisaitteke/photoshop-mcp（https://github.com/alisaitteke/photoshop-mcp）使用其自身 MIT 许可，相关 SDK 与间接依赖各自许可继续适用。仓库只附依赖清单和锁文件，不复制其实现或 node_modules，不授予 Adobe Photoshop 的使用许可。

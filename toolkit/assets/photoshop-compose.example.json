@@ -1,0 +1,12 @@
+{
+  "example_notice": "Fictional filenames and crop coordinates only; supply your own local images.",
+  "base_image": "./input/base.png",
+  "document_name": "Nuclear Record working copy",
+  "patches": [
+    {"file": "./input/overlay.png", "layer_name": "Local overlay"}
+  ],
+  "fill_regions": [],
+  "crop_px": [0, 0, 800, 600],
+  "output_psd": "./output/composite-v1.psd",
+  "output_png": "./output/composite-v1.png"
+}

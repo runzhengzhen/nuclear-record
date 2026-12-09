@@ -71,5 +71,51 @@
       "nrAlignEditableText"
     ],
     "transformation": "Extracted temporary-outline measurement and original-text translation; removed real text, layout and file operations; added coordinate validation and cleanup on measurement failure."
+  },
+  {
+    "topic": "photoshop",
+    "path": "toolkit/scripts/photoshop_mcp.mjs",
+    "original_sha256s": [
+      "a78b68dc1ce015f4fc12a273e2aede3da380638ba7c157a93aaad1980ba566fa",
+      "5d2d7a3328b03dc1be297df16a510664480ed01c79898b1ab076591263100764"
+    ],
+    "public_sha256": "8d7a52ff7ddeed19f20710e3d4940c5ffff8576467f5f148530a6d532e4b10db",
+    "status": "adapted_maintained_core",
+    "source_date": "2026-12-09",
+    "transformation": "Parameterized MCP client, diagnostics and native executor; no task paths, auto retry or hardcoded app location"
+  },
+  {
+    "topic": "photoshop",
+    "path": "toolkit/scripts/photoshop_probe.jsx",
+    "original_sha256s": [
+      "b5779cab3cd1a197f773caba6428d82dd0649ce6424ae1c429fa28a90412be33"
+    ],
+    "public_sha256": "46932f73eb1f6b837023155159906fb55545e513122917a9d1386ae06b91a784",
+    "status": "adapted_maintained_core",
+    "source_date": "2026-12-09",
+    "transformation": "Read-only app/version probe; return plain string for Photoshop 2021 ExtendScript without native JSON"
+  },
+  {
+    "topic": "photoshop",
+    "path": "toolkit/scripts/photoshop_compose.jsx",
+    "original_sha256s": [
+      "707bc67ddb9e6334df67bda2d34ac912107829eb4dfe069d1516fef5fc2cf6d9",
+      "e968d97f5c83711216e8f66660b5abe001043dcd3d0bb81ebfbc41046a63e9cf"
+    ],
+    "public_sha256": "f6c0b5b94a0a82ac1399b80405fbc86394fd2067172b398eeb487eb17803e0b4",
+    "status": "adapted_maintained_core",
+    "source_date": "2026-12-09",
+    "transformation": "Parameterize content-aware fill regions and local image layers, crop and new PSD/PNG outputs; remove personal content and coordinates; add input/output preservation checks"
+  },
+  {
+    "topic": "photoshop",
+    "path": "toolkit/scripts/photoshop_patches.py",
+    "original_sha256s": [
+      "2953b0b535fa840cbf42e5b3c11915cdeca2671c6d91fc936e57040c697f94c6"
+    ],
+    "public_sha256": "48ea5f9cbccd2ff0c5985879f41b3ad0d18f80fb0c10ffe47a45b374f1a99c84",
+    "status": "adapted_maintained_core",
+    "source_date": "2026-12-09",
+    "transformation": "Parameterize donor/target/mask/mirror/feather, preserve alpha, validate geometry and refuse existing outputs; omit all personal image content and coordinates"
   }
 ]
