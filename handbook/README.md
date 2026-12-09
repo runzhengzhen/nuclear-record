@@ -11,5 +11,6 @@
 7. [成果与归档](versions-and-delivery.md)：图集、版本、兼容路径、原件和交接。
 8. [决定沿革](decision-history.md)、[方法案例](cases.md)：要求从何而来、适用于哪里。
 9. [编码表与协作结构](coding-and-collaboration.md)：历史三级编码、六表简版、面板缺口、逐图和批注记录模板。
+10. [Photoshop 与 MCP](photoshop-and-mcp.md)：已使用的本机集成、实际调用通道，以及修图、合成和分层 PSD 的复用方式。
 
 具体资料只从用户本轮指定的本地输入读取，见 [本地资料边界](research-materials.md)。需复用通用代码时读 [代码入口](code-recipes.md) 和项目 `docs/code-map.md`。

@@ -23,7 +23,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "fe22132d918346c109c5d43eda38d4856dea4f9ce3cf6868380e693fabe61097"
+      "sha256": "0153b5064ca9b74696d95c18340bf6d3d2a77ad5ed7c311cd9effcaf96789714"
     },
     {
       "path": "TOOLING.md",
@@ -67,7 +67,7 @@
     },
     {
       "path": "docs/requirements-map.md",
-      "sha256": "8d7942d7b2159c2710aed901ed41542ce11bd0a71304f988001c5dea9ab06bb0"
+      "sha256": "fb1856755ace5d30cf4ba5a19543794980945bd24a5e0b7875b6eb7dbdc20315"
     },
     {
       "path": "docs/source-catalog.json",
@@ -75,7 +75,7 @@
     },
     {
       "path": "docs/verification.md",
-      "sha256": "94de7b04bec20eb888c8b7a4a6bbdff94e183af88487d04f125ce4f2d5b68ac9"
+      "sha256": "703efdbc2f621ae42069264bfcf4757ef3096c5bc461500dff16432d630f73bf"
     },
     {
       "path": "docs/visual-evidence.json",
@@ -83,7 +83,7 @@
     },
     {
       "path": "handbook/README.md",
-      "sha256": "2be59279d6fe3b0b499f34cee8ce9972f7d59846a6e92b7c6a338638093f9eaa"
+      "sha256": "b215636f2f2b6c057f6fdcb516e14092396be3b8cd443d8005788cdce8af6ff1"
     },
     {
       "path": "handbook/cases.md",
@@ -123,7 +123,11 @@
     },
     {
       "path": "handbook/illustrator-and-mcp.md",
-      "sha256": "a750fc3232af8bf7c9ea36cfe9c2f16d1e46b3ea49e615b7b6c10104e9c4ded9"
+      "sha256": "a2e77ca7b422ae4bc700cffe3732084d86753f4284d703bef60b15df8dcb9ab6"
+    },
+    {
+      "path": "handbook/photoshop-and-mcp.md",
+      "sha256": "b5e1a9a76bdbc25db0cf08ad5f3dcee98b13a683edb2e647401caafe167393fa"
     },
     {
       "path": "handbook/project-lifecycle.md",
@@ -171,7 +175,7 @@
     },
     {
       "path": "skills/nuclear-record-workflow/SKILL.md",
-      "sha256": "2da8653bb9635c57f6ffffe57474826672b357452aac4f7ddab5ffa7d890974a"
+      "sha256": "4c03f0bec0350910fd7ed7987eeabe45e0238f52f3786887b80e0dd002b7d931"
     },
     {
       "path": "skills/nuclear-record-workflow/agents/openai.yaml",

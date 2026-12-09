@@ -1,5 +1,7 @@
 # Illustrator、MCP 与脚本
 
+本页说明 Illustrator 通道；图片处理、合成和分层 PSD 可使用本机已有的 [Photoshop MCP 集成](photoshop-and-mcp.md)。按任务选工具，共用核真录视觉规范。
+
 ## 历史实际路径
 
 机场制作记录确认 `osascript → Adobe Illustrator 2022 → ExtendScript`。后续文博机器运行过 Illustrator 2020 / 24.3.0。它们不是同一个安装版本，不能硬称本机总有 2022。
