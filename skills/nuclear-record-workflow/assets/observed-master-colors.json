@@ -1,0 +1,1317 @@
+[
+  {
+    "asset_basename": "核真录制图规范.ai",
+    "swatch_inventory": [
+      {
+        "color": [
+          "GrayColor",
+          100
+        ],
+        "observed_objects": 65
+      },
+      {
+        "color": [
+          "RGBColor",
+          155,
+          155,
+          155
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          141,
+          141,
+          141
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          218,
+          218,
+          218
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          238,
+          238,
+          238
+        ],
+        "observed_objects": 2
+      },
+      {
+        "color": [
+          "RGBColor",
+          254,
+          254,
+          254
+        ],
+        "observed_objects": 11
+      },
+      {
+        "color": [
+          "RGBColor",
+          253,
+          253,
+          253
+        ],
+        "observed_objects": 5
+      },
+      {
+        "color": [
+          "RGBColor",
+          158,
+          158,
+          158
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          125,
+          125,
+          125
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          94,
+          94,
+          94
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          142,
+          142,
+          142
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          206,
+          206,
+          206
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          190,
+          190,
+          190
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          174,
+          174,
+          174
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          110,
+          110,
+          110
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          78,
+          78,
+          78
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          62,
+          62,
+          62
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          46,
+          46,
+          46
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          30,
+          30,
+          30
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          14,
+          14,
+          14
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          222,
+          222,
+          222
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          253,
+          228,
+          197
+        ],
+        "observed_objects": 2
+      },
+      {
+        "color": [
+          "RGBColor",
+          130,
+          204,
+          210
+        ],
+        "observed_objects": 2
+      },
+      {
+        "color": [
+          "RGBColor",
+          199,
+          231,
+          232
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          235,
+          243,
+          206
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          213,
+          233,
+          206
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          254,
+          243,
+          203
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          228,
+          203,
+          223
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          249,
+          207,
+          195
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          207,
+          205,
+          229
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          242,
+          153,
+          136
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          138,
+          154,
+          205
+        ],
+        "observed_objects": 6
+      },
+      {
+        "color": [
+          "RGBColor",
+          135,
+          171,
+          219
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          0,
+          104,
+          183
+        ],
+        "observed_objects": 2
+      },
+      {
+        "color": [
+          "RGBColor",
+          246,
+          183,
+          129
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          250,
+          205,
+          137
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          214,
+          229,
+          150
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          166,
+          210,
+          150
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          253,
+          231,
+          146
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          204,
+          145,
+          189
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          0,
+          66,
+          142
+        ],
+        "observed_objects": 2
+      },
+      {
+        "color": [
+          "RGBColor",
+          142,
+          1,
+          112
+        ],
+        "observed_objects": 2
+      },
+      {
+        "color": [
+          "RGBColor",
+          165,
+          134,
+          189
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          236,
+          109,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          229,
+          0,
+          44
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          0,
+          158,
+          167
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          0,
+          116,
+          122
+        ],
+        "observed_objects": 2
+      },
+      {
+        "color": [
+          "RGBColor",
+          1,
+          77,
+          161
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          229,
+          196,
+          1
+        ],
+        "observed_objects": 2
+      },
+      {
+        "color": [
+          "RGBColor",
+          243,
+          150,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          119,
+          147,
+          3
+        ],
+        "observed_objects": 3
+      },
+      {
+        "color": [
+          "RGBColor",
+          21,
+          168,
+          58
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          253,
+          216,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          249,
+          189,
+          1
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          168,
+          205,
+          4
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          162,
+          1,
+          129
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          78,
+          21,
+          125
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          197,
+          1,
+          38
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          204,
+          95,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          0,
+          137,
+          145
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          0,
+          90,
+          158
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          15,
+          146,
+          51
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          209,
+          129,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          216,
+          164,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          146,
+          179,
+          5
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          78,
+          21,
+          124
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          118,
+          0,
+          92
+        ],
+        "observed_objects": 2
+      },
+      {
+        "color": [
+          "RGBColor",
+          2,
+          73,
+          132
+        ],
+        "observed_objects": 2
+      },
+      {
+        "color": [
+          "RGBColor",
+          163,
+          0,
+          24
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          8,
+          122,
+          39
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          167,
+          75,
+          1
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          172,
+          107,
+          1
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          185,
+          143,
+          1
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          0,
+          52,
+          117
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          200,
+          169,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "RGBColor",
+          64,
+          7,
+          106
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "GrayColor",
+          0
+        ],
+        "observed_objects": 6
+      }
+    ],
+    "note": "Observed object colors, not a semantically named brand palette; preserve original color spaces."
+  },
+  {
+    "asset_basename": "简单的数量图 样图.ai",
+    "swatch_inventory": [
+      {
+        "color": [
+          "CMYKColor",
+          1.5625,
+          14.84375,
+          25,
+          0
+        ],
+        "observed_objects": 2
+      },
+      {
+        "color": [
+          "CMYKColor",
+          0,
+          0,
+          0,
+          0
+        ],
+        "observed_objects": 4
+      },
+      {
+        "color": [
+          "CMYKColor",
+          51.5625,
+          5.46875,
+          22.265625,
+          0
+        ],
+        "observed_objects": 2
+      },
+      {
+        "color": [
+          "CMYKColor",
+          26.5625,
+          1.5625,
+          12.109375,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          12.109375,
+          1.171875,
+          26.171875,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          21.484375,
+          1.953125,
+          25.390625,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          2.34375,
+          6.25,
+          26.171875,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          12.5,
+          25,
+          3.515625,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          2.734375,
+          25.78125,
+          20.3125,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          22.265625,
+          19.53125,
+          2.34375,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          5.46875,
+          51.5625,
+          40.234375,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          51.953125,
+          37.890625,
+          5.078125,
+          0
+        ],
+        "observed_objects": 6
+      },
+      {
+        "color": [
+          "CMYKColor",
+          51.953125,
+          27.34375,
+          3.90625,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          87.109375,
+          57.8125,
+          5.46875,
+          0
+        ],
+        "observed_objects": 2
+      },
+      {
+        "color": [
+          "CMYKColor",
+          4.6875,
+          36.71875,
+          50.390625,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          3.90625,
+          25.78125,
+          50,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          23.046875,
+          3.515625,
+          51.171875,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          41.796875,
+          4.6875,
+          50.78125,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          4.6875,
+          11.71875,
+          50.390625,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          25,
+          51.5625,
+          6.25,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          98.4375,
+          82.03125,
+          18.359375,
+          0
+        ],
+        "observed_objects": 2
+      },
+      {
+        "color": [
+          "CMYKColor",
+          57.421875,
+          100,
+          30.46875,
+          0
+        ],
+        "observed_objects": 2
+      },
+      {
+        "color": [
+          "CMYKColor",
+          42.96875,
+          52.34375,
+          4.296875,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          7.8125,
+          69.921875,
+          97.65625,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          10.9375,
+          98.4375,
+          82.8125,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          77.34375,
+          22.265625,
+          37.5,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          86.71875,
+          47.265625,
+          52.734375,
+          1.171875
+        ],
+        "observed_objects": 2
+      },
+      {
+        "color": [
+          "CMYKColor",
+          94.140625,
+          74.609375,
+          8.59375,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          17.1875,
+          24.21875,
+          92.1875,
+          0
+        ],
+        "observed_objects": 2
+      },
+      {
+        "color": [
+          "CMYKColor",
+          5.46875,
+          51.5625,
+          93.359375,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          61.71875,
+          33.984375,
+          100,
+          0
+        ],
+        "observed_objects": 3
+      },
+      {
+        "color": [
+          "CMYKColor",
+          76.953125,
+          10.546875,
+          98.828125,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          6.640625,
+          17.96875,
+          88.28125,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          6.25,
+          32.421875,
+          90.625,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          43.75,
+          5.46875,
+          97.265625,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          47.65625,
+          100,
+          14.0625,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          86.328125,
+          100,
+          27.34375,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          28.90625,
+          100,
+          92.578125,
+          0.390625
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          25.390625,
+          73.4375,
+          100,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          81.640625,
+          35.15625,
+          44.53125,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          91.40625,
+          66.40625,
+          16.796875,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          81.25,
+          26.171875,
+          100,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          23.4375,
+          57.8125,
+          100,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          21.484375,
+          39.84375,
+          95.703125,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          51.5625,
+          17.96875,
+          100,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          86.328125,
+          100,
+          28.515625,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          66.796875,
+          100,
+          45.703125,
+          7.03125
+        ],
+        "observed_objects": 2
+      },
+      {
+        "color": [
+          "CMYKColor",
+          96.484375,
+          77.734375,
+          29.296875,
+          0.390625
+        ],
+        "observed_objects": 2
+      },
+      {
+        "color": [
+          "CMYKColor",
+          41.796875,
+          100,
+          100,
+          9.375
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          85.15625,
+          41.40625,
+          100,
+          3.515625
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          41.40625,
+          80.078125,
+          100,
+          5.859375
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          40.625,
+          64.0625,
+          100,
+          2.34375
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          35.9375,
+          46.484375,
+          100,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          100,
+          91.40625,
+          39.453125,
+          1.171875
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          29.6875,
+          34.375,
+          98.046875,
+          0
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          91.40625,
+          100,
+          52.34375,
+          4.296875
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "GrayColor",
+          100
+        ],
+        "observed_objects": 37
+      },
+      {
+        "color": [
+          "CMYKColor",
+          4.1931789368391,
+          43.5767143964767,
+          18.1490793824196,
+          0
+        ],
+        "observed_objects": 4
+      },
+      {
+        "color": [
+          "CMYKColor",
+          87.5120162963867,
+          69.2561209201813,
+          25.8060574531555,
+          0
+        ],
+        "observed_objects": 4
+      },
+      {
+        "color": [
+          "CMYKColor",
+          73.4375,
+          66.796875,
+          63.671875,
+          22.65625
+        ],
+        "observed_objects": 1
+      },
+      {
+        "color": [
+          "CMYKColor",
+          3.90625,
+          3.515625,
+          3.90625,
+          0
+        ],
+        "observed_objects": 3
+      },
+      {
+        "color": [
+          "GrayColor",
+          0
+        ],
+        "observed_objects": 6
+      }
+    ],
+    "note": "Observed object colors, not a semantically named brand palette; preserve original color spaces."
+  }
+]

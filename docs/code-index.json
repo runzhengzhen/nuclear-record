@@ -1,0 +1,315 @@
+{
+  "method": "static parsing only; imports are not an installation manifest; hints are incomplete",
+  "files": [
+    {
+      "path": "research-code/chart-helpers/color_helpers_excerpt.py",
+      "sha256": "18ed7a63d9673f05ceae38848a0736441fb815167a714d6b813f22156e609d37",
+      "language": ".py",
+      "imports": [],
+      "definitions": [
+        {
+          "name": "rgb",
+          "line": 3
+        },
+        {
+          "name": "luminance",
+          "line": 6
+        }
+      ],
+      "review_hints": [],
+      "status": "historical_requires_inputs_and_review"
+    },
+    {
+      "path": "research-code/document-review/revision_helpers_excerpt.py",
+      "sha256": "69e4a38c8daa048caa5772cc4b9e94acb90742661619755fe1752bedfe0a4af4",
+      "language": ".py",
+      "imports": [
+        "copy",
+        "difflib",
+        "lxml"
+      ],
+      "definitions": [
+        {
+          "name": "node",
+          "line": 24
+        },
+        {
+          "name": "text",
+          "line": 29
+        },
+        {
+          "name": "revision",
+          "line": 31
+        },
+        {
+          "name": "run",
+          "line": 35
+        },
+        {
+          "name": "default_props",
+          "line": 42
+        },
+        {
+          "name": "replace",
+          "line": 49
+        },
+        {
+          "name": "delete_paragraph",
+          "line": 73
+        },
+        {
+          "name": "serial",
+          "line": 89
+        },
+        {
+          "name": "addold",
+          "line": 58
+        }
+      ],
+      "review_hints": [
+        "network_hint",
+        "move_delete_hint"
+      ],
+      "status": "historical_requires_inputs_and_review"
+    },
+    {
+      "path": "research-code/publishing/ocr_long_panel_tables.swift",
+      "sha256": "b7c0a0399e75bb29527c2bbca425a8fd2b1ac74eeec7c6c748d3961dad46f8f3",
+      "language": ".swift",
+      "imports": [
+        "AppKit",
+        "Foundation",
+        "Vision"
+      ],
+      "definitions": [],
+      "review_hints": [],
+      "status": "historical_requires_inputs_and_review"
+    },
+    {
+      "path": "research-code/publishing/ocr_pdf.swift",
+      "sha256": "c3e61ef5158106722894a2a02977d61c6df9df9103acf314ff30e77906d374f6",
+      "language": ".swift",
+      "imports": [
+        "AppKit",
+        "Foundation",
+        "PDFKit",
+        "Vision"
+      ],
+      "definitions": [],
+      "review_hints": [],
+      "status": "historical_requires_inputs_and_review"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/scripts/build_chart.py",
+      "sha256": "5610b400969bb6aad039d72d0595d2358f397fc1f766c6397ecb6f5ab62fd37a",
+      "language": ".py",
+      "imports": [
+        "argparse",
+        "csv",
+        "json",
+        "math",
+        "pathlib",
+        "textwrap",
+        "xml.sax.saxutils"
+      ],
+      "definitions": [
+        {
+          "name": "build",
+          "line": 12
+        },
+        {
+          "name": "main",
+          "line": 49
+        }
+      ],
+      "review_hints": [
+        "network_hint"
+      ],
+      "status": "maintained_core"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/scripts/collect_sources.py",
+      "sha256": "9a9a70a93f78f7f11808307cf35994bedb555045b3bb48cfb6dbbafb99c3b496",
+      "language": ".py",
+      "imports": [
+        "argparse",
+        "datetime",
+        "hashlib",
+        "json",
+        "pathlib",
+        "re",
+        "time",
+        "urllib.parse",
+        "urllib.request"
+      ],
+      "definitions": [
+        {
+          "name": "validate_url",
+          "line": 14
+        },
+        {
+          "name": "collect",
+          "line": 23
+        },
+        {
+          "name": "main",
+          "line": 71
+        }
+      ],
+      "review_hints": [
+        "network_hint",
+        "write_hint"
+      ],
+      "status": "maintained_core"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/scripts/export_ai_to_png.jsx",
+      "sha256": "65f344bbd2be5ade4f7d813ca6ae79eddb9a912bec3968e8f5149c4ab4934580",
+      "language": ".jsx",
+      "imports": [],
+      "definitions": [],
+      "review_hints": [
+        "write_hint"
+      ],
+      "status": "maintained_core"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/scripts/import_svg_to_ai.jsx",
+      "sha256": "d47bfa9d68a7b18cc4db8acc859ac95881b158a647fefdf427e068784d4bd906",
+      "language": ".jsx",
+      "imports": [],
+      "definitions": [],
+      "review_hints": [
+        "write_hint"
+      ],
+      "status": "maintained_core"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/scripts/init_project.py",
+      "sha256": "f89b0688a5dfe59ab8b6074d20889b46ed0dfa6c9b49f4ee566c6b856e31d2cb",
+      "language": ".py",
+      "imports": [
+        "argparse",
+        "pathlib",
+        "shutil"
+      ],
+      "definitions": [
+        {
+          "name": "initialize",
+          "line": 8
+        }
+      ],
+      "review_hints": [
+        "write_hint"
+      ],
+      "status": "maintained_core"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/scripts/job_helpers.jsxinc",
+      "sha256": "f435283b22b3fe12067b096004b6abfef422e6489ae29be8e4442396072791a5",
+      "language": ".jsxinc",
+      "imports": [],
+      "definitions": [
+        {
+          "name": "nrFail",
+          "line": 2
+        },
+        {
+          "name": "nrReadJob",
+          "line": 3
+        },
+        {
+          "name": "nrFile",
+          "line": 14
+        },
+        {
+          "name": "nrOpenAlready",
+          "line": 18
+        },
+        {
+          "name": "nrSavedDocuments",
+          "line": 24
+        },
+        {
+          "name": "nrFont",
+          "line": 27
+        },
+        {
+          "name": "nrNamed",
+          "line": 30
+        },
+        {
+          "name": "check",
+          "line": 37
+        },
+        {
+          "name": "nrBoard",
+          "line": 43
+        }
+      ],
+      "review_hints": [],
+      "status": "maintained_core"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/scripts/preflight_chart_job.py",
+      "sha256": "ebcb5eef21887460fab75e9f1118c0c47c5bf67e75d0042d2a63b645633ddf26",
+      "language": ".py",
+      "imports": [
+        "argparse",
+        "json",
+        "math",
+        "pathlib"
+      ],
+      "definitions": [
+        {
+          "name": "validate",
+          "line": 9
+        },
+        {
+          "name": "path",
+          "line": 15
+        }
+      ],
+      "review_hints": [],
+      "status": "maintained_core"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/scripts/run_illustrator_jsx.sh",
+      "sha256": "dfbb0a226b809dfc2509243f1a9aecda1c753fd5cce689e8107420cb1bac99a5",
+      "language": ".sh",
+      "imports": [],
+      "definitions": [],
+      "review_hints": [
+        "local_path_hint"
+      ],
+      "status": "maintained_core"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/scripts/validate_dataset.py",
+      "sha256": "4a8cf0428cb630303bd4868fe0bf2fc1b02b4ef02d0655b98b373fe96438a52b",
+      "language": ".py",
+      "imports": [
+        "argparse",
+        "csv",
+        "decimal",
+        "pathlib"
+      ],
+      "definitions": [
+        {
+          "name": "read_csv",
+          "line": 9
+        },
+        {
+          "name": "validate",
+          "line": 18
+        },
+        {
+          "name": "main",
+          "line": 59
+        }
+      ],
+      "review_hints": [],
+      "status": "maintained_core"
+    }
+  ]
+}

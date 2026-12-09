@@ -1,0 +1,3 @@
+id,metric,value,unit,year,population,source_id,locator,status,note
+EXAMPLE-01,虚构数量,2,项,2026,虚构甲馆,EXAMPLE,虚构表1,verified,仅测试结构不是真实数据
+EXAMPLE-02,虚构数量,,项,2026,虚构乙馆,EXAMPLE,,missing,缺失不补零

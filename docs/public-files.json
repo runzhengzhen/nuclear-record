@@ -1,0 +1,221 @@
+{
+  "scope": "methods,standards,generic_code,fictional_examples_only",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "cbccaa511dd8d38eef725466aa29794fedb1ac9abb782ec33f0f2eecfebe2627"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a709b52ced0a8d105ef0149fab63450aa7bdd271cb3736f31f507bdf6ada22e1"
+    },
+    {
+      "path": "NOTICE",
+      "sha256": "6f23bb15eaa0849feaf73218e5acfd99e0f20e7d6ae06693f946bd3cbc924a00"
+    },
+    {
+      "path": "README.md",
+      "sha256": "db9e68ff70ebbe12a13184be7f866ceb36736c619e2c8593c2e0a3eb23d3fd3e"
+    },
+    {
+      "path": "docs/code-index.json",
+      "sha256": "b197117780220cb117bdcfad580e32f36c94d4a36c6f2860daf1edb7fae83ae7"
+    },
+    {
+      "path": "docs/code-map.md",
+      "sha256": "60495cd5f4e8838a24cded506ca6de42c3fd0caf5f16f0857917841968ed728c"
+    },
+    {
+      "path": "docs/evidence-sources.json",
+      "sha256": "eea8c705cb2604f9ea6b14bcfdfe54e39159293955f1a722685ca469771352c6"
+    },
+    {
+      "path": "docs/publication-scope.md",
+      "sha256": "ef1debc3d2855bc2176a367a53d36de5138bc9c6aeca2abd87ed694d6bd3f44a"
+    },
+    {
+      "path": "docs/source-catalog.json",
+      "sha256": "efa2e30ce4c6b567949f55579f9e71690dff64e4ff7a455972b8004c27df35bb"
+    },
+    {
+      "path": "docs/verification.md",
+      "sha256": "d55ed8bc9a77b175021955c437cc2da410e602c6c7cb9286daf56f10d01447bc"
+    },
+    {
+      "path": "research-code/README.md",
+      "sha256": "ade54bd514c866b910dc104bf82bbae8f19b5e781696a063c373c85cc2164d0f"
+    },
+    {
+      "path": "research-code/chart-helpers/color_helpers_excerpt.py",
+      "sha256": "18ed7a63d9673f05ceae38848a0736441fb815167a714d6b813f22156e609d37"
+    },
+    {
+      "path": "research-code/document-review/revision_helpers_excerpt.py",
+      "sha256": "69e4a38c8daa048caa5772cc4b9e94acb90742661619755fe1752bedfe0a4af4"
+    },
+    {
+      "path": "research-code/publishing/ocr_long_panel_tables.swift",
+      "sha256": "b7c0a0399e75bb29527c2bbca425a8fd2b1ac74eeec7c6c748d3961dad46f8f3"
+    },
+    {
+      "path": "research-code/publishing/ocr_pdf.swift",
+      "sha256": "c3e61ef5158106722894a2a02977d61c6df9df9103acf314ff30e77906d374f6"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/SKILL.md",
+      "sha256": "8acda7ac102e27cd02db44065b81870e0ffdb8c893ae00ae7fb0df977aee3396"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/agents/openai.yaml",
+      "sha256": "ad1686782d7be8bae1e437adfbb019b302746e4b5e941191c787568ed8b3a73d"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/assets/category-reference-colors.json",
+      "sha256": "8287144129fef929e7c3d20f4aeda2c538094d6662234097af56d92100642d96"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/assets/chart-data.example.csv",
+      "sha256": "9bf776f32ff06b97cbdd73148060dd99c1f8f4300ab8a8aa34df730a5d49df52"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/assets/chart-job.example.json",
+      "sha256": "6364fd66526f03746e34e0a3dc7365417c1e14f471ffe5950e81d5933591c80a"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/assets/observations.example.csv",
+      "sha256": "e8fa86b1c0b062add3e9cc20d1aefb8df4ed8648ca2a4a22548a83427b766b17"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/assets/observed-master-colors.json",
+      "sha256": "bcb1466f0667b129e6eba827c2715bd7d6a5f6103bb1cd8f7e411b02c4db5317"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/assets/palettes.json",
+      "sha256": "bc45437244d6bbfdd689d1eb2ea89d7e2946c70fcb75664f270494d755c01361"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/assets/sources-to-fetch.example.json",
+      "sha256": "6a283ccfabaf9aeca290519f2572f5ffaad8f83e04c1abeb1c711edf7ed671be"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/assets/sources.example.csv",
+      "sha256": "ae1aa5d911740a98ac2150f9dec998688bf9a6646d0274325e6b3bbc45f2b721"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/references/approved-preferences.md",
+      "sha256": "a134e4b76a479cfa54288136f423e0bc91c2998546eaba80c85b9d835bc141b5"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/references/code-recipes.md",
+      "sha256": "58e4ca6687524f8498cca4cad7066748f069cd776ab0127a5e85f692eef3b06d"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/references/collaboration-playbook.md",
+      "sha256": "6ecbb2e5551f48bc613fc5d88b2300c259de615755b50c0af97b26fd391f7ed4"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/references/color-and-layout.md",
+      "sha256": "11a6180d062dede9c2b394793cb2e6302809020958fd719974a811241481736e"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/references/data-and-evidence.md",
+      "sha256": "d0776f875d9885c0a69cd2e6db7057d6a96077627e563ea5c16a14836d1d83d7"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/references/decision-history.md",
+      "sha256": "bba6b2317c166680970f65b78004c08a6c4c8897ab59c1507dddd8dfae0a3bc1"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/references/delivery.md",
+      "sha256": "e48b62320b2b99e4ea6899ef9c398f581c65f40342940c52739832ee2a8e0236"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/references/editorial-style.md",
+      "sha256": "9d4979ec538d6615efa691b4fef8be1395b0b66c89f39ae162ffcb970f4cfcbb"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/references/handoff-template.md",
+      "sha256": "ea2800d637fc98eb2dbc135cf504a3410c591ac0e0a5ba78e1a0be456afd1ee1"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/references/illustrator-and-mcp.md",
+      "sha256": "ffa745bc422d6bc8f9e13ceb3f97b07008b6f724068161f081806f86a5a7e074"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/references/research-materials.md",
+      "sha256": "8667a1ad7aac2ddb13de86d69990a05f57c3d940e3113c05493487aa4bc7b844"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/references/source-index.md",
+      "sha256": "b5449c8b12f5571cc3d0a80d3170a3e48d34d7c0a9ffb6a5e5348a1970cfd021"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/references/topic-methods.md",
+      "sha256": "641029596fea457e6e295f4449dd0ae8565cba9b83bc7331f336d8c0f8de4ae6"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/references/visual-standard.md",
+      "sha256": "4959934ee6e7b0016d4a5dc796ffb07eaf087bb8b2e6b66df9fe83697dc974c9"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/references/writing-and-review.md",
+      "sha256": "2ffa87975488c61822be3689e4e86ae1c875b43264e3f65a669e8060f64eb7cf"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/scripts/build_chart.py",
+      "sha256": "5610b400969bb6aad039d72d0595d2358f397fc1f766c6397ecb6f5ab62fd37a"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/scripts/collect_sources.py",
+      "sha256": "9a9a70a93f78f7f11808307cf35994bedb555045b3bb48cfb6dbbafb99c3b496"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/scripts/export_ai_to_png.jsx",
+      "sha256": "65f344bbd2be5ade4f7d813ca6ae79eddb9a912bec3968e8f5149c4ab4934580"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/scripts/import_svg_to_ai.jsx",
+      "sha256": "d47bfa9d68a7b18cc4db8acc859ac95881b158a647fefdf427e068784d4bd906"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/scripts/init_project.py",
+      "sha256": "f89b0688a5dfe59ab8b6074d20889b46ed0dfa6c9b49f4ee566c6b856e31d2cb"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/scripts/job_helpers.jsxinc",
+      "sha256": "f435283b22b3fe12067b096004b6abfef422e6489ae29be8e4442396072791a5"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/scripts/preflight_chart_job.py",
+      "sha256": "ebcb5eef21887460fab75e9f1118c0c47c5bf67e75d0042d2a63b645633ddf26"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/scripts/run_illustrator_jsx.sh",
+      "sha256": "dfbb0a226b809dfc2509243f1a9aecda1c753fd5cce689e8107420cb1bac99a5"
+    },
+    {
+      "path": "skills/nuclear-record-workflow/scripts/validate_dataset.py",
+      "sha256": "4a8cf0428cb630303bd4868fe0bf2fc1b02b4ef02d0655b98b373fe96438a52b"
+    },
+    {
+      "path": "tests/test_core.py",
+      "sha256": "64c5de429d5fe1fc483c90d083e4c3d36601654806294e0afd17fe48c1158576"
+    },
+    {
+      "path": "tests/test_illustrator_helpers.cjs",
+      "sha256": "e4c70a187b6bdc87c4a3f87cdbebc735d2771ec06ff6cd4352d0c3454a678778"
+    },
+    {
+      "path": "tests/test_revision_excerpt.py",
+      "sha256": "031cc59b081a6636d88b46f16a7be8b1d1489a1d926f500a2bc7135601e6d7e1"
+    },
+    {
+      "path": "tools/index_code.py",
+      "sha256": "af77fc8c67daf571f5a04da2182bf932f52aac9e2766fad418855c58e686248c"
+    },
+    {
+      "path": "tools/verify_public_files.py",
+      "sha256": "8bdc4ce624bbd0799c4ba15141aec64d6267907b50a53da093934f5d88332a87"
+    }
+  ]
+}

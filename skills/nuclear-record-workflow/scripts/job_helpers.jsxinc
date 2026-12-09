@@ -1,0 +1,46 @@
+// ExtendScript ES3 helpers. Reject executable configuration syntax.
+function nrFail(s) { throw new Error("Nuclear Record: " + s); }
+function nrReadJob() {
+    if (typeof NUCLEAR_RECORD_JOB_FILE === "undefined") nrFail("explicit job path required");
+    var f = new File(NUCLEAR_RECORD_JOB_FILE);
+    f.encoding = "UTF-8";
+    if (!f.open("r")) nrFail("cannot read job");
+    var text = f.read(); f.close();
+    if (typeof JSON !== "undefined" && JSON.parse) return JSON.parse(text);
+    // JSON2-style grammar gate before ES3 evaluation; strings are stripped first.
+    if (!/^[\],:{}\s]*$/.test(text.replace(/\\(?:["\\\/bfnrt]|u[0-9a-fA-F]{4})/g,"@").replace(/"[^"\\\n\r]*"|true|false|null|-?\d+(?:\.\d*)?(?:[eE][+\-]?\d+)?/g,"]").replace(/(?:^|:|,)(?:\s*\[)+/g,""))) nrFail("invalid JSON");
+    return eval("(" + text + ")");
+}
+function nrFile(p) {
+    if (typeof p !== "string" || !p.length) nrFail("missing path");
+    return p.charAt(0) === "/" ? new File(p) : new File(new File(NUCLEAR_RECORD_JOB_FILE).parent.fsName + "/" + p);
+}
+function nrOpenAlready(f) {
+    for (var i=0;i<app.documents.length;i++) {
+        try { if (app.documents[i].fullName.fsName === f.fsName) return true; } catch(e) {}
+    }
+    return false;
+}
+function nrSavedDocuments() {
+    for (var i=0;i<app.documents.length;i++) if (!app.documents[i].saved) nrFail("save your open documents first");
+}
+function nrFont(name) {
+    try { return app.textFonts.getByName(name); } catch(e) { nrFail("font unavailable: " + name); }
+}
+function nrNamed(doc, name) {
+    var found = null;
+    for(var i=0;i<doc.pageItems.length;i++) if(doc.pageItems[i].name === name) {
+        if(found) nrFail("ambiguous object name: " + name);
+        found=doc.pageItems[i];
+    }
+    if(!found || found.typename !== "GroupItem") nrFail("named vector group required: " + name);
+    function check(item) {
+        if(item.typename === "RasterItem" || item.typename === "PlacedItem" || item.typename === "TextFrame") nrFail("logo/watermark must be original vector paths");
+        if(item.typename === "GroupItem") for(var j=0;j<item.pageItems.length;j++) check(item.pageItems[j]);
+    }
+    check(found); return found;
+}
+function nrBoard(doc, expected) {
+    var a=doc.artboards[0].artboardRect;
+    if(!expected || Math.abs(a[2]-a[0]-expected.width)>.5 || Math.abs(a[1]-a[3]-expected.height)>.5) nrFail("actual artboard differs from expected_artboard_pt");
+}

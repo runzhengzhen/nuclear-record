@@ -1,0 +1,22 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+*.local.*
+local-assets/
+my-news-project/
+
+# Real project data and local recovery archives must not be published.
+research-materials/
+local-data/
+private-backups/
+*.xlsx
+*.xls
+*.sqlite
+*.jsonl
+*.jsonl.zst
+*.zip
+*.pdf
+*.docx
