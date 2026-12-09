@@ -14,6 +14,7 @@ description: 核真录项目的助手接口：按当前稿与本轮目标复用�
 - 新选题、接续和范围判断：[项目生命周期](../../handbook/project-lifecycle.md)、[协作过程](../../handbook/collaboration-playbook.md)。
 - 采集、核验、面板和编码：[研究方法](../../handbook/research-methods.md)、[数据与来源](../../handbook/data-and-evidence.md)；具体选题再读 [口径](../../handbook/topic-methods.md)。
 - 接入旧工作簿或本地资料：[本地边界](../../handbook/research-materials.md)。
+- 三级编码、六表协作简版、逐图及批注记录：[可填写结构与模板](../../handbook/coding-and-collaboration.md)。
 - 写稿、批注和轻量协作：[写稿与审阅](../../handbook/writing-and-review.md)、[文字编辑](../../standards/editorial-style.md)。
 - 正式图、字体、Logo 与配色：[视觉规范](../../standards/visual-standard.md)、[确认偏好](../../standards/approved-preferences.md)、[调色与布局](../../standards/color-and-layout.md)。
 - 查找或选择以往色卡：[历史色卡库](../../standards/palette-library.md)，区分用户参考、指定方案和历史实现，不仅查询两组数量色阶。

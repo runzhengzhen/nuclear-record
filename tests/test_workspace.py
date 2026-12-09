@@ -1,3 +1,4 @@
+import csv
 import hashlib
 import json
 from pathlib import Path
@@ -15,6 +16,22 @@ class WorkspaceTests(unittest.TestCase):
 
     def tearDown(self):
         self.temp.cleanup()
+
+    def test_new_workspace_has_empty_review_and_collaboration_tables(self):
+        schema = json.loads((workspace.REPO / "toolkit/assets/collaboration-workbook-schema.json").read_text())
+        folder = self.root / "03_数据与分析/协作简版_空表"
+        self.assertEqual(len(list(folder.glob("*.csv"))), 6)
+        for sheet in schema["sheets"]:
+            with (folder / (sheet["name"] + ".csv")).open(encoding="utf-8-sig", newline="") as stream:
+                self.assertEqual(list(csv.reader(stream)), [sheet["columns"]])
+        for source, target in (
+            ("project-coding.csv", "03_数据与分析/逐项目编码.csv"),
+            ("panel-coverage.csv", "03_数据与分析/面板可比性与缺口.csv"),
+            ("chart-review.md", "04_图表制作/逐图作业与审阅.md"),
+            ("comment-resolution.csv", "05_审阅与交付/批注落实.csv"),
+        ):
+            self.assertEqual((self.root / target).read_bytes(), (workspace.REPO / "templates" / source).read_bytes())
+        self.assertTrue(all(v["status"] == "待开始" for v in json.loads((self.root / ".nr/project.json").read_text())["stages"].values()))
 
     def test_new_never_overwrites_and_rejects_public_repository(self):
         source = self.root / "03_数据与分析/original.csv"

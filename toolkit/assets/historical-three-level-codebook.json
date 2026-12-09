@@ -1,0 +1,313 @@
+{
+  "schema_version": 1,
+  "scheme_version": "historical-three-level-2026-10",
+  "status": "historical_scheme_not_current_default_or_validated_classifier",
+  "provenance": "Only generic definitions, keyword hints and output hierarchy extracted from surviving historical source; no project assignments or positive examples.",
+  "limitations": [
+    "terms are historical keyword hints, not sufficient classification rules",
+    "Original keyword fallback is not retained; insufficient evidence remains pending review",
+    "Hierarchy follows persisted output and THEMES, not inconsistent per-rule theme fields",
+    "Historical axial condition/action/result strings do not establish causal relations",
+    "The later nine-category scheme is a separate version; recalculate linked outputs when changing scheme"
+  ],
+  "hierarchy_corrections": [
+    {
+      "code": "权力制度与身份",
+      "unused_rule_theme": "权力制度与身份",
+      "output_theme": "社会组织与国家形成"
+    },
+    {
+      "code": "生产生活与技术",
+      "unused_rule_theme": "生产生活与技术",
+      "output_theme": "生产技术与生活世界"
+    }
+  ],
+  "entries": [
+    {
+      "code": "聚落空间与国家形成",
+      "definition": "从城址、聚落、建筑、围墙、宫殿、仓储等空间遗存解释组织规模和国家形成。",
+      "terms": [
+        "聚落",
+        "都邑",
+        "都城",
+        "城址",
+        "城墙",
+        "围墙",
+        "宫殿",
+        "建筑群",
+        "台基",
+        "仓",
+        "府库",
+        "布局",
+        "城市"
+      ],
+      "second_order_theme": "社会组织与国家形成",
+      "aggregate_dimension": "社会结构"
+    },
+    {
+      "code": "权力制度与身份",
+      "definition": "从墓葬、王陵、官署、治理、礼制和等级差异解释权力结构与身份秩序。",
+      "terms": [
+        "墓",
+        "陵",
+        "墓葬",
+        "墓地",
+        "墓志",
+        "王",
+        "帝",
+        "贵族",
+        "官署",
+        "郡治",
+        "治理",
+        "国家",
+        "礼制",
+        "等级",
+        "祭祀"
+      ],
+      "second_order_theme": "社会组织与国家形成",
+      "aggregate_dimension": "社会结构"
+    },
+    {
+      "code": "生产生活与技术",
+      "definition": "从粮食、农业、作坊、窑址、工艺、房址和生活器物解释生产方式与日常生活。",
+      "terms": [
+        "粮",
+        "稻",
+        "农业",
+        "农作",
+        "作坊",
+        "窑",
+        "制瓷",
+        "工艺",
+        "生产",
+        "手工业",
+        "房址",
+        "生活",
+        "服饰",
+        "饮食",
+        "酿酒",
+        "石器",
+        "骨角器"
+      ],
+      "second_order_theme": "生产技术与生活世界",
+      "aggregate_dimension": "社会结构"
+    },
+    {
+      "code": "水利交通与贸易",
+      "definition": "从水网、港口、码头、船、运河、道路和贸易遗存解释区域流动与物资交换。",
+      "terms": [
+        "水利",
+        "水网",
+        "港",
+        "码头",
+        "沉船",
+        "船",
+        "运河",
+        "交通",
+        "贸易",
+        "丝路",
+        "海上",
+        "道路",
+        "航运"
+      ],
+      "second_order_theme": "流动交流与多元共生",
+      "aggregate_dimension": "空间关系"
+    },
+    {
+      "code": "迁徙交流与多民族",
+      "definition": "从迁徙、族群接触、边疆、高原、外来物和文化融合解释跨区域互动。",
+      "terms": [
+        "迁徙",
+        "民族",
+        "戎",
+        "吐谷浑",
+        "交流",
+        "融合",
+        "跨区域",
+        "南岛",
+        "佛教",
+        "多语种",
+        "边疆",
+        "高原",
+        "外来",
+        "中外"
+      ],
+      "second_order_theme": "流动交流与多元共生",
+      "aggregate_dimension": "空间关系"
+    },
+    {
+      "code": "信仰礼仪与宗教",
+      "definition": "从祭祀、宗教、寺院、石窟、礼器和葬制解释信仰系统与仪式实践。",
+      "terms": [
+        "祭祀",
+        "宗教",
+        "佛",
+        "寺",
+        "石窟",
+        "礼器",
+        "葬制",
+        "仪式",
+        "信仰",
+        "神"
+      ],
+      "second_order_theme": "信仰、身份与记忆",
+      "aggregate_dimension": "公共历史"
+    },
+    {
+      "code": "生态环境与自然史",
+      "definition": "从动物、植物、化石、旧石器、海洋和环境材料解释人与自然的关系和自然史。",
+      "terms": [
+        "动物",
+        "植物",
+        "化石",
+        "旧石器",
+        "人类",
+        "自然",
+        "环境",
+        "海洋",
+        "恐龙",
+        "贝丘",
+        "生态"
+      ],
+      "second_order_theme": "历史认识与方法",
+      "aggregate_dimension": "历史认识"
+    },
+    {
+      "code": "技术方法与历史判断",
+      "definition": "从测年、DNA、遥感、勘探、多学科保护、首次发现和确认等方法，看历史判断怎样形成、改变和站稳。",
+      "terms": [
+        "DNA",
+        "测年",
+        "地磁",
+        "测氡",
+        "勘探",
+        "遥感",
+        "科技",
+        "多学科",
+        "保护",
+        "同步",
+        "首次",
+        "确认",
+        "否定",
+        "填补",
+        "揭示",
+        "完整",
+        "修正"
+      ],
+      "second_order_theme": "历史认识与方法",
+      "aggregate_dimension": "历史认识"
+    },
+    {
+      "code": "文明起源与长时段叙事",
+      "definition": "以文明、通史、一万年、五千年、长江和黄河等框架，把项目编入长时段国家和文明叙事。",
+      "terms": [
+        "文明",
+        "中华五千年",
+        "一万年",
+        "通史",
+        "起源",
+        "长江",
+        "黄河",
+        "中国",
+        "良渚",
+        "中华"
+      ],
+      "second_order_theme": "文明叙事与公共展陈",
+      "aggregate_dimension": "公共历史"
+    },
+    {
+      "code": "革命记忆与国家记忆",
+      "definition": "以革命、抗战、战争、烈士和国家人物为核心组织公共记忆。",
+      "terms": [
+        "革命",
+        "抗战",
+        "战争",
+        "烈士",
+        "红军",
+        "军队",
+        "毛泽东",
+        "邓小平",
+        "解放"
+      ],
+      "second_order_theme": "信仰、身份与记忆",
+      "aggregate_dimension": "公共历史"
+    },
+    {
+      "code": "艺术审美与物质文化",
+      "definition": "以书画、青铜、服饰、玉器、陶瓷、戏曲和艺术展品组织物质文化与审美经验。",
+      "terms": [
+        "艺术",
+        "书画",
+        "青铜",
+        "服饰",
+        "玉",
+        "瓷",
+        "皮影",
+        "戏曲",
+        "器物",
+        "工艺美术"
+      ],
+      "second_order_theme": "信仰、身份与记忆",
+      "aggregate_dimension": "公共历史"
+    },
+    {
+      "code": "展陈公共化与地方身份",
+      "definition": "从基本陈列、地方通史、区域名称和博物馆展陈，看专业知识怎样转成地方身份和公共记忆。",
+      "terms": [
+        "博物馆",
+        "基本陈列",
+        "历史陈列",
+        "地方",
+        "通史",
+        "陈列",
+        "展览",
+        "文化展",
+        "遗址博物馆"
+      ],
+      "second_order_theme": "文明叙事与公共展陈",
+      "aggregate_dimension": "公共历史"
+    }
+  ],
+  "second_order_themes": {
+    "社会组织与国家形成": [
+      "聚落空间与国家形成",
+      "权力制度与身份"
+    ],
+    "生产技术与生活世界": [
+      "生产生活与技术"
+    ],
+    "流动交流与多元共生": [
+      "水利交通与贸易",
+      "迁徙交流与多民族"
+    ],
+    "信仰、身份与记忆": [
+      "信仰礼仪与宗教",
+      "革命记忆与国家记忆",
+      "艺术审美与物质文化"
+    ],
+    "文明叙事与公共展陈": [
+      "文明起源与长时段叙事",
+      "展陈公共化与地方身份"
+    ],
+    "历史认识与方法": [
+      "生态环境与自然史",
+      "技术方法与历史判断"
+    ]
+  },
+  "aggregate_dimensions": {
+    "社会结构": [
+      "社会组织与国家形成",
+      "生产技术与生活世界"
+    ],
+    "空间关系": [
+      "流动交流与多元共生"
+    ],
+    "公共历史": [
+      "信仰、身份与记忆",
+      "文明叙事与公共展陈"
+    ],
+    "历史认识": [
+      "历史认识与方法"
+    ]
+  }
+}

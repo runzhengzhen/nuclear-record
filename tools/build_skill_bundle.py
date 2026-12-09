@@ -27,6 +27,7 @@ def build(output):
     for name in ["scripts", "assets"]:
         shutil.copytree(ROOT / "toolkit" / name, output / name,
                         ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
+    shutil.copytree(ROOT / "templates", output / "templates")
     return output
 
 

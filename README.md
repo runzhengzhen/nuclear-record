@@ -24,7 +24,8 @@ Python 3.10+，项目核心仅用标准库，无需先安装 Skill 或全部历�
 | 做正式图或改颜色、布局 | [规范入口](standards/README.md)、[字体、Logo 与水印细则](standards/visual-standard.md)、[Illustrator 与 MCP](handbook/illustrator-and-mcp.md) |
 | 找以前提供或使用过的色卡 | [历史色卡库与色块预览](standards/palette-library.md)，含参考、指定方案与历史版本 |
 | 挑图、整理版本、打包或交接 | [成果与归档](handbook/versions-and-delivery.md)、[交付检查](handbook/delivery.md) |
-| 查曾经确定的要求 | [决定沿革](handbook/decision-history.md)、[方法案例](handbook/cases.md) |
+| 查曾经确定的要求 | [要求去向对照](docs/requirements-map.md)、[决定沿革](handbook/decision-history.md)、[方法案例](handbook/cases.md) |
+| 直接用编码、六表协作和审阅结构 | [结构说明与空模板](handbook/coding-and-collaboration.md) |
 | 找可运行的工具和代码 | [代码地图](docs/code-map.md)、[toolkit](toolkit/README.md) |
 | 让助手调用项目 | [Skill 接口](skills/nuclear-record-workflow/SKILL.md) |
 

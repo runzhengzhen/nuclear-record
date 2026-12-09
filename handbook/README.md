@@ -10,5 +10,6 @@
 6. [Illustrator 与 MCP](illustrator-and-mcp.md)：实际接口、资产、应用状态与导入导出。
 7. [成果与归档](versions-and-delivery.md)：图集、版本、兼容路径、原件和交接。
 8. [决定沿革](decision-history.md)、[方法案例](cases.md)：要求从何而来、适用于哪里。
+9. [编码表与协作结构](coding-and-collaboration.md)：历史三级编码、六表简版、面板缺口、逐图和批注记录模板。
 
 具体资料只从用户本轮指定的本地输入读取，见 [本地资料边界](research-materials.md)。需复用通用代码时读 [代码入口](code-recipes.md) 和项目 `docs/code-map.md`。

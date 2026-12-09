@@ -23,7 +23,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "13de4e0b8b9a46d8bdefdcc628696ee8b6768dcbb243e3c005d1bccb11a55823"
+      "sha256": "fe22132d918346c109c5d43eda38d4856dea4f9ce3cf6868380e693fabe61097"
     },
     {
       "path": "TOOLING.md",
@@ -31,11 +31,11 @@
     },
     {
       "path": "docs/cli.md",
-      "sha256": "8603b826a373132430dacb5e4169ae323f0525a862dfd16bb58117617e74c8ac"
+      "sha256": "545db040e0db3a04bf46379778ed75a1306006dbc0bc51e89a362db44ffff4e7"
     },
     {
       "path": "docs/code-index.json",
-      "sha256": "544cba8f87d02a7a36ec4bb8b96c102d700f4eb6612621213c18818627648e42"
+      "sha256": "4923ef7c651fc6d8efe3d31eadbf90ee4b62d9a78cdc3706fb65edabc50f03be"
     },
     {
       "path": "docs/code-map.md",
@@ -51,7 +51,7 @@
     },
     {
       "path": "docs/history-review.md",
-      "sha256": "750e40bbc3f6d1100b1381f8418171098d3803bade66af3f00f8a0e3bc36c2ed"
+      "sha256": "da0ed8c2d82266c6bec2031ad0ad61763f7c7623845cef0b918a7fb623c51a8b"
     },
     {
       "path": "docs/palette-evidence.json",
@@ -66,12 +66,16 @@
       "sha256": "ef1debc3d2855bc2176a367a53d36de5138bc9c6aeca2abd87ed694d6bd3f44a"
     },
     {
+      "path": "docs/requirements-map.md",
+      "sha256": "8d7942d7b2159c2710aed901ed41542ce11bd0a71304f988001c5dea9ab06bb0"
+    },
+    {
       "path": "docs/source-catalog.json",
       "sha256": "06362f89119d49ea04d88094b259ac0d0b83161e6d6dc2221fe1e113763883d8"
     },
     {
       "path": "docs/verification.md",
-      "sha256": "54e8653e1bb74f28d88b061a6aabc4cab000f834d34a959c2d5196b91c13cfbf"
+      "sha256": "94de7b04bec20eb888c8b7a4a6bbdff94e183af88487d04f125ce4f2d5b68ac9"
     },
     {
       "path": "docs/visual-evidence.json",
@@ -79,7 +83,7 @@
     },
     {
       "path": "handbook/README.md",
-      "sha256": "8697ef2e469e74bafd35c3f3915149478872708ace85c8bd2ce5358b6edf68b3"
+      "sha256": "2be59279d6fe3b0b499f34cee8ce9972f7d59846a6e92b7c6a338638093f9eaa"
     },
     {
       "path": "handbook/cases.md",
@@ -88,6 +92,10 @@
     {
       "path": "handbook/code-recipes.md",
       "sha256": "9d3bc90cbe383b4583c3f2d156bb28f9f1f0a88c60a280ac6b40c6b7dab22e3f"
+    },
+    {
+      "path": "handbook/coding-and-collaboration.md",
+      "sha256": "7c959de45c9e46b88c8572a3a767c90b00fc130153c80a0e19aca709e1884f5f"
     },
     {
       "path": "handbook/collaboration-playbook.md",
@@ -115,7 +123,7 @@
     },
     {
       "path": "handbook/illustrator-and-mcp.md",
-      "sha256": "0d078ec86546b4b41fecd8dcd509199620b4a320bd820cf25645483d71677e06"
+      "sha256": "a750fc3232af8bf7c9ea36cfe9c2f16d1e46b3ea49e615b7b6c10104e9c4ded9"
     },
     {
       "path": "handbook/project-lifecycle.md",
@@ -127,7 +135,7 @@
     },
     {
       "path": "handbook/research-methods.md",
-      "sha256": "06f0fdf2ec98414c75d24c30668f5410c426222602fde7b7d20521991636ba61"
+      "sha256": "8084435e4435aac88099b9024fa8d9ec21bd86934f190ce5d8b622f93c36ca3f"
     },
     {
       "path": "handbook/source-index.md",
@@ -143,7 +151,7 @@
     },
     {
       "path": "handbook/writing-and-review.md",
-      "sha256": "fba35ff5185e0e43fcc0e1c5c9f519731ffb2df56aa99269e2df1ba949efa250"
+      "sha256": "95472e921454f6e70af8cd22809a426e99ce04c83da3d7fa7c43ad266b73f645"
     },
     {
       "path": "nr.py",
@@ -159,11 +167,11 @@
     },
     {
       "path": "nuclear_record/workspace.py",
-      "sha256": "53e66d75fec23bd53a939c0552f5e64ab6e5dc5be3dde4b1913f3d622e6ce4f8"
+      "sha256": "be8a165f74b0dfe8e0b3196a8ece0619b85ed699fd0c0a88a189b5a66f24ec1f"
     },
     {
       "path": "skills/nuclear-record-workflow/SKILL.md",
-      "sha256": "28f811927c13cb4807916be951b415f69666890be59ca9aaad315f98db2dade8"
+      "sha256": "2da8653bb9635c57f6ffffe57474826672b357452aac4f7ddab5ffa7d890974a"
     },
     {
       "path": "skills/nuclear-record-workflow/agents/openai.yaml",
@@ -183,7 +191,7 @@
     },
     {
       "path": "standards/editorial-style.md",
-      "sha256": "edae853ecda25a62636d9ca8dd5d6b3c8317f4bf51003db76c2a69f04dabb640"
+      "sha256": "c61d1d57eaca2117ad97c8923d43949c65a318695eeed71156713b974cc99f2a"
     },
     {
       "path": "standards/palette-library.md",
@@ -198,8 +206,16 @@
       "sha256": "9452f03c3fea0a0abec59c1b93d7f9b1f6b060105d2f7eb2ea853c34bbbef198"
     },
     {
+      "path": "templates/chart-review.md",
+      "sha256": "cd34af93d7eb3d5fb81543f4b67a3013e49d9508f0712e3ba9a854e37c2b9308"
+    },
+    {
       "path": "templates/codebook.csv",
       "sha256": "cffea24bc3f902dd5f58daba92a261b81a050069d9bdbcc1ac5fab1a33acc152"
+    },
+    {
+      "path": "templates/comment-resolution.csv",
+      "sha256": "30d3817130e81b277df1fca98513350609ae4ed91b175f41a6d9d895b8353208"
     },
     {
       "path": "templates/data-dictionary.csv",
@@ -208,6 +224,14 @@
     {
       "path": "templates/decisions.md",
       "sha256": "94878d7087919e3025708dfef79367f076b0baac8219e4c3a1d7e5a126fa4ece"
+    },
+    {
+      "path": "templates/panel-coverage.csv",
+      "sha256": "5e4250e8d4202ef94a7e16337bde3d920a04ea92c31bd2a24a2c7333a224dbab"
+    },
+    {
+      "path": "templates/project-coding.csv",
+      "sha256": "b12ef7a26ffd7b60cb0e0610ab4cd359af6bb73f0d0ef462f98035649c303549"
     },
     {
       "path": "templates/review.md",
@@ -220,6 +244,10 @@
     {
       "path": "templates/story-plan.md",
       "sha256": "0a438ea61f64328f18011b834b4acbc24c374cc8c862a8ebb1d2b72f462ba1f1"
+    },
+    {
+      "path": "tests/test_bundle.py",
+      "sha256": "c4b3e84af1be250935818e006ba7a70a3451a644fcc4d343948b598e2a2233b7"
     },
     {
       "path": "tests/test_core.py",
@@ -235,7 +263,7 @@
     },
     {
       "path": "tests/test_workspace.py",
-      "sha256": "b3c867b0cc6f2643cfca08a09acae1066f5503e7a66b83e0336a7aeede6ec3d6"
+      "sha256": "1d01f6275058c3d0ae6a095e79b898c92bea9bb4dc82dc0c387b286389e16a9e"
     },
     {
       "path": "toolkit/README.md",
@@ -254,12 +282,20 @@
       "sha256": "6364fd66526f03746e34e0a3dc7365417c1e14f471ffe5950e81d5933591c80a"
     },
     {
+      "path": "toolkit/assets/collaboration-workbook-schema.json",
+      "sha256": "949a8605e1008f67825db71bbc8faff129de2f2c61253849da6926ea595d88bf"
+    },
+    {
       "path": "toolkit/assets/design-profiles.json",
       "sha256": "a7aba68909efffed22de44462ea1e95ac72f13a08da9afa4a27895f09641009f"
     },
     {
       "path": "toolkit/assets/exhibition-theme-definitions.json",
       "sha256": "542fb93272a0e79f148f0cea390c1948cb2c697cc9914d3cec408f13c47cfe5c"
+    },
+    {
+      "path": "toolkit/assets/historical-three-level-codebook.json",
+      "sha256": "d4305997e5c64d8129d3b840fdde18cd574c8ec80989a85de89198982f3034b7"
     },
     {
       "path": "toolkit/assets/observations.example.csv",
@@ -355,7 +391,7 @@
     },
     {
       "path": "tools/build_skill_bundle.py",
-      "sha256": "93aa682e3341534eb8afc7124e569000f5814e867e181cfe366da4afca000354"
+      "sha256": "31f75ff27405d3ac4e1a21b0443204e45401d4be61d14f1230e73ac6cd6b97e1"
     },
     {
       "path": "tools/index_code.py",

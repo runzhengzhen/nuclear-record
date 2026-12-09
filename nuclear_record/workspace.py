@@ -1,4 +1,5 @@
 """Explicit local workspaces, handoff records and delivery hashes; standard library only."""
+import csv
 import hashlib
 import json
 import shutil
@@ -53,8 +54,19 @@ def initialize(directory, title):
         ("source-ledger.csv", "02_资料与来源/来源台账.csv"),
         ("data-dictionary.csv", "03_数据与分析/字段说明.csv"),
         ("codebook.csv", "03_数据与分析/编码方案.csv"),
+        ("project-coding.csv", "03_数据与分析/逐项目编码.csv"),
+        ("panel-coverage.csv", "03_数据与分析/面板可比性与缺口.csv"),
+        ("chart-review.md", "04_图表制作/逐图作业与审阅.md"),
+        ("comment-resolution.csv", "05_审阅与交付/批注落实.csv"),
     ):
         shutil.copyfile(templates / source, root / target)
+    schema_path = REPO / "toolkit/assets/collaboration-workbook-schema.json"
+    schema = json.loads(schema_path.read_text(encoding="utf-8"))
+    blank_tables = root / "03_数据与分析/协作简版_空表"
+    blank_tables.mkdir()
+    for sheet in schema["sheets"]:
+        with (blank_tables / (sheet["name"] + ".csv")).open("x", encoding="utf-8-sig", newline="") as out:
+            csv.writer(out).writerow(sheet["columns"])
     job = json.loads((REPO / "toolkit/assets/chart-job.example.json").read_text())
     job.update(project_name=title, source_svg="source/chart.svg",
                output_ai="../05_审阅与交付/AI/chart-v1.ai",
