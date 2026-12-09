@@ -42,4 +42,6 @@ description: 核真录项目的助手接口：按当前稿与本轮目标复用�
 - [photoshop_mcp.mjs](../../toolkit/scripts/photoshop_mcp.mjs)：Photoshop 标准 MCP、只读探测、包内执行器和可配置的分层合成；依赖安装及命令见 Photoshop 手册。
 - [photoshop_patches.py](../../toolkit/scripts/photoshop_patches.py)：本地图像的供体纹理、镜像、羽化蒙版和 PNG 补片，供分层合成使用，不附真实照片或坐标。
 
+- [layered_artwork.py](../../toolkit/scripts/layered_artwork.py)：离线分层栅格 PSD、保留文字的 SVG、预览与字体／图层清单；自备本轮素材和合法字体，可选透明描边与阴影，细节见 Photoshop 手册。
+
 历史实际接口是 `osascript → Illustrator → ExtendScript`，MCP 接入时先发现工具、读取说明并核对连接版本。没有附已验证的 Illustrator MCP 服务器。不得关闭用户未保存文档；脚本通过后仍需核对字体、Logo、图例、比例和最终阅读尺寸。

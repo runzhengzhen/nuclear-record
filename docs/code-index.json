@@ -386,6 +386,70 @@
       "status": "maintained_core"
     },
     {
+      "path": "toolkit/scripts/layered_artwork.py",
+      "sha256": "3dad6161a6422b456fc92d75311a69115d0eaa41229a2dfe0378d0cfe1635c8f",
+      "language": ".py",
+      "imports": [
+        "PIL",
+        "argparse",
+        "base64",
+        "hashlib",
+        "io",
+        "json",
+        "pathlib",
+        "re",
+        "struct",
+        "xml.etree.ElementTree"
+      ],
+      "definitions": [
+        {
+          "name": "integer",
+          "line": 23
+        },
+        {
+          "name": "label",
+          "line": 29
+        },
+        {
+          "name": "color",
+          "line": 38
+        },
+        {
+          "name": "png_bytes",
+          "line": 44
+        },
+        {
+          "name": "sticker",
+          "line": 50
+        },
+        {
+          "name": "psd_bytes",
+          "line": 70
+        },
+        {
+          "name": "export",
+          "line": 107
+        },
+        {
+          "name": "main",
+          "line": 207
+        },
+        {
+          "name": "unique_name",
+          "line": 135
+        },
+        {
+          "name": "local_file",
+          "line": 142
+        }
+      ],
+      "review_hints": [
+        "network_hint",
+        "write_hint"
+      ],
+      "status": "maintained_core"
+    },
+    {
       "path": "toolkit/scripts/photoshop_compose.jsx",
       "sha256": "f6c0b5b94a0a82ac1399b80405fbc86394fd2067172b398eeb487eb17803e0b4",
       "language": ".jsx",

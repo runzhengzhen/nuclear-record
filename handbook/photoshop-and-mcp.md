@@ -74,6 +74,27 @@ python3 toolkit/scripts/photoshop_patches.py --job /path/to/patches.json
 
 标准 MCP 服务枚举在本轮实机检查中停在依赖加载，已中断，不算实机连接成功；当天实际使用且本轮只读复验成功的是包内执行器。CLI 对 MCP 通道采用独立工作进程，父进程按配置时限回收该工作进程及其 stdio 服务，覆盖第三方导入阻塞时普通计时器无法响应的情况。它不会终止 Photoshop；超时后应用动作仍可能已执行，先检查再决定下一步。
 
+## 离线封面与图层交付代码
+
+继续核对当天封面制作代码后，补入 [layered_artwork.py](../toolkit/scripts/layered_artwork.py) 和 [虚构作业结构](../toolkit/assets/layered-artwork.example.json)。原实现中的分层 PSD 写出、原生文字 SVG、缩略预览、字体与图层清单，以及透明素材描边／阴影方法已经参数化。原作品的专属装饰、人物缩放比例、照片、标题、字体文件和色卡不随代码公开，也不成为核真录默认样式。
+
+此工具只用可选 Pillow 依赖，离线运行，不启动 Photoshop 或 MCP；与上面的应用内 JSX 合成分别使用：
+
+```bash
+python3 toolkit/scripts/layered_artwork.py --job /path/to/layout.json --output-dir /path/to/new-delivery
+```
+
+作业里的图片与字体路径相对作业 JSON；输出目录由命令明确指定，必须不存在，父目录须已创建。输出为 `artwork.psd`、`artwork.svg`、`artwork.png`、`preview.png` 和 `manifest.json`。先检查素材和渲染参数，完成编码后才创建新目录；多文件落盘仍非原子事务，失败后检查已有目录，换新路径，原件保持只读。
+
+- `width`、`height` 是画布像素，`background` 是不透明 `#RRGGBB`。单张画布最多 1600 万像素；脚本在内存组装文件，复杂大图宜改用 Photoshop 原生工程。
+- `layers` 按从下到上排列。每项填写 `name`、`path`，输入限单帧 PNG／JPEG，必须与画布等大；缩放、定位与裁切在输入素材阶段完成。透明 PNG 保留 alpha，不自动抠图。
+- 可选 `sticker` 只给已有透明素材加描边与阴影，参数为 `outline_px`、`outline_color`、`shadow_blur_px`、`shadow_color`、`shadow_opacity_percent`、`shadow_dx`、`shadow_dy`。例如半径 3、白描边、黑影、模糊 6、透明度 20%、偏移 `(2, 4)`；颜色及效果由本轮决定，不默认启用。半径不超过 100，偏移限 ±1000；效果仍在原画布内，靠边内容可能被裁掉，先留出边距。
+- `texts` 位于全部图片层上方，逐项填写层名、单行文字、左上角 `x/y`、像素字号 `size`、合法本地 `font_path`、真实 `font_family`、`font_weight` 和十六进制 `color`；不自动换行、排版或嵌入字体。字体集合读取第 0 字面，其他字面须先提供对应字体文件。文字超出画布会停止。
+- PSD 为 RGB/8、普通混合的栅格图层，支持透明度及中文图层名；文字各自成层但已栅格化，不能当作 Photoshop 可编辑文字。SVG 保留 `<text>` 和字体属性，图片与可选描边效果作为 PNG 嵌入，并非全矢量。SVG 的字体替换、字距和基线在不同编辑器可能变化，须与 PNG 对照。
+- 清单记录文字、位置、字重、字体文件名及哈希、图层顺序、素材哈希和透明边界，方便本地接续。实际字体族名与文件是否匹配由使用者核对，不因填写了族名便宣称字体正确。文件没有嵌入 ICC 配置，也未转换 CMYK；正式交付另核对颜色管理。
+
+本次用虚构像素层完成离线行为检查，并由 Pillow 独立读取 PSD 合成预览和图层核对像素、顺序与透明度；检查 SVG 原生文字和字符转义、字体清单、原件与已有输出保护。没有在 Photoshop 中重新验收这批离线导出文件，不将编码成功写成应用验收或用户定稿。
+
 ## 任务开始时
 
 1. 读取本轮输入、要求与实际应用版本。查本机集成位置或当前 MCP 工具；先读工具 schema，不沿用宣传中的固定工具数量。

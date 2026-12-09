@@ -1,0 +1,22 @@
+{
+  "_note": "虚构结构示例；使用自有同尺寸图层和合法本地字体。此配色不是核真录默认方案。文字位于全部图片图层上方，x/y 为字形左上角。",
+  "width": 1200,
+  "height": 800,
+  "background": "#FFFFFF",
+  "layers": [
+    {"name": "示意图层", "path": "local-illustration.png"}
+  ],
+  "texts": [
+    {
+      "name": "示意标题",
+      "text": "虚构示例",
+      "x": 80,
+      "y": 60,
+      "size": 48,
+      "font_path": "local-font.ttf",
+      "font_family": "Replace with actual installed family",
+      "font_weight": 400,
+      "color": "#222222"
+    }
+  ]
+}

@@ -34,6 +34,8 @@
 | [photoshop_probe.jsx](../toolkit/scripts/photoshop_probe.jsx) | Photoshop 应用 → 版本与文档数 | 只读，不新建、保存或关闭文档 |
 | [photoshop_compose.jsx](../toolkit/scripts/photoshop_compose.jsx) | 本地底图、叠加图层、可选裁切 → 新 PSD 与 PNG | 通过 compose 命令注入已预检作业；复制底图，不覆盖，保留用户已有文档；不自动抠图或重建姿态 |
 | [photoshop_patches.py](../toolkit/scripts/photoshop_patches.py) | 自有图像、供体区域、目标区域、蒙版、镜像与羽化 → 透明 PNG 补片及预览 | Pillow 可选依赖；原件只读、不覆盖输出；真实坐标不内置 |
+| [layered_artwork.py](../toolkit/scripts/layered_artwork.py) | 同尺寸 PNG／JPEG 图层、本地字体和文字参数 → PSD、SVG、PNG、缩略图与清单 | 离线 Pillow；PSD 是栅格图层，SVG 保留文字；不附字体、不内嵌 ICC；应用内验收另做 |
+| [离线作业结构](../toolkit/assets/layered-artwork.example.json) | 虚构画布、层名与字体占位 → 本地作业 | 自备合法素材，文字在全部图层上方；不固化其他作品配色 |
 | [配置](../toolkit/assets/photoshop-config.example.json)、[调用](../toolkit/assets/photoshop-ping.example.json)、[合成作业](../toolkit/assets/photoshop-compose.example.json) | 空泛用结构与虚构文件名 | 全部真实素材与路径在本地配置 |
 | [运行依赖清单](../toolkit/assets/photoshop-runtime/package.json)、[锁文件](../toolkit/assets/photoshop-runtime/package-lock.json) | 复制到本地运行目录后 npm ci | 固定当天 photoshop-mcp 1.7.38 及依赖树；安装会联网，无捆绑 node_modules |
 

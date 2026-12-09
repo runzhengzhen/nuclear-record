@@ -117,5 +117,18 @@
     "status": "adapted_maintained_core",
     "source_date": "2026-12-09",
     "transformation": "Parameterize donor/target/mask/mirror/feather, preserve alpha, validate geometry and refuse existing outputs; omit all personal image content and coordinates"
+  },
+  {
+    "topic": "photoshop-delivery",
+    "path": "toolkit/scripts/layered_artwork.py",
+    "original_sha256s": [
+      "a1ced82f314014f808e2fc964338a26b58155c3f42a7cca5f6fda077ee1b62a5",
+      "78b88d5b3eb9beb5f7b04b4bc6a2560cc1c2ba13ba6583eb0b27955d70497012",
+      "edea58ee33fa95b4f4e903a971ad99df33777b060e5f66095a7f51a85d665945"
+    ],
+    "public_sha256": "3dad6161a6422b456fc92d75311a69115d0eaa41229a2dfe0378d0cfe1635c8f",
+    "status": "adapted_maintained_core",
+    "source_date": "2026-12-09",
+    "transformation": "Adapt offline layered raster PSD, native-text SVG, previews, typography/layer manifests and alpha outline/shadow; replace project inputs with explicit local job; add Unicode names, validation, source preservation and new-directory output checks; use Pillow without NumPy"
   }
 ]

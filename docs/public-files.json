@@ -35,11 +35,11 @@
     },
     {
       "path": "docs/code-index.json",
-      "sha256": "bde4ae91776f6ab67409d967d1985e0b7ddaa66dda260f66cdcd4a4b43855b71"
+      "sha256": "ea8082543a08cb9da522fc4a7e29b3f13de66586ce953be5c7cf98835eef5056"
     },
     {
       "path": "docs/code-map.md",
-      "sha256": "a08eb2ac506d810cb52b2b776708b0ef6bf3f10c70948bf995d13b81b129d8b3"
+      "sha256": "875ca1539c8befb87d53b4c1085ed17031badcb26146b57cf787b8c144fc24ab"
     },
     {
       "path": "docs/evidence-sources.json",
@@ -51,7 +51,7 @@
     },
     {
       "path": "docs/history-review.md",
-      "sha256": "da0ed8c2d82266c6bec2031ad0ad61763f7c7623845cef0b918a7fb623c51a8b"
+      "sha256": "1b8825bec75f584be30d7a4038b539e7362475d5d9efbf9c128584ba2204b764"
     },
     {
       "path": "docs/palette-evidence.json",
@@ -67,11 +67,11 @@
     },
     {
       "path": "docs/requirements-map.md",
-      "sha256": "bb6d07a8ed9c0b811026f455d934e944f28e9d19d4e88db7b16dfd826f1e573b"
+      "sha256": "48a2d71b20829c549417474b8d9f845bff0af71ebdc802fb55a3cbd62f6a08c1"
     },
     {
       "path": "docs/source-catalog.json",
-      "sha256": "7d4a654acb10d9368d8b1100b8c7bd2a68d91fe3370cf664b57c6825cfc7116c"
+      "sha256": "5dabe5519192d7e653ab692f02d6ddbdc2130c9fd4c42ff7e83ef04a7704e70d"
     },
     {
       "path": "docs/verification.md",
@@ -91,7 +91,7 @@
     },
     {
       "path": "handbook/code-recipes.md",
-      "sha256": "9d3bc90cbe383b4583c3f2d156bb28f9f1f0a88c60a280ac6b40c6b7dab22e3f"
+      "sha256": "8f83d0eb79e444b918e8a45f4d136c36442fcaad3f9824363abfd4175bd06e6a"
     },
     {
       "path": "handbook/coding-and-collaboration.md",
@@ -127,7 +127,7 @@
     },
     {
       "path": "handbook/photoshop-and-mcp.md",
-      "sha256": "dc8b460b8a02c674fb98487b46c119f3c8e1a7a989795ce5db8d75c0638079c9"
+      "sha256": "54713d5d6abe444135d7b4b4b9da4109d968a0f28b56613402f9958914f2178c"
     },
     {
       "path": "handbook/project-lifecycle.md",
@@ -175,7 +175,7 @@
     },
     {
       "path": "skills/nuclear-record-workflow/SKILL.md",
-      "sha256": "843226e09946e2ef84f9e03d750785296819db9eb39bc9e704016ad1ccc408fc"
+      "sha256": "f02323fdfd04b5353be47035a06be1055eb221685ef18fcba8d84e8fdd92b2eb"
     },
     {
       "path": "skills/nuclear-record-workflow/agents/openai.yaml",
@@ -251,7 +251,7 @@
     },
     {
       "path": "tests/test_bundle.py",
-      "sha256": "2a6fdeb82717e057a1124e0c7af1598d4526ae2127e735a7742152e0105a2843"
+      "sha256": "3e4e3907fd8afb64bd639c229cf9f48044b92edf0c62afd2c2dce7c941d2f68f"
     },
     {
       "path": "tests/test_core.py",
@@ -260,6 +260,10 @@
     {
       "path": "tests/test_illustrator_helpers.cjs",
       "sha256": "86efbc3928a3257ddf059d4da8a5deba8fa8710c677d40815ca0699e00587110"
+    },
+    {
+      "path": "tests/test_layered_artwork.py",
+      "sha256": "abb7c140fa386235363157cb6447d979caf68b007a4f7accb2c45b34929e7191"
     },
     {
       "path": "tests/test_photoshop_bridge.mjs",
@@ -279,7 +283,7 @@
     },
     {
       "path": "toolkit/README.md",
-      "sha256": "f54ad7a4350e3abdf9bf854cc3c1159be0d139502bafcbf12b844d7a997c543a"
+      "sha256": "1a74eb8b3139ae707b9bdcd5b5327041f006ef427ffd5a5d8263e5614af3cb14"
     },
     {
       "path": "toolkit/assets/category-reference-colors.json",
@@ -308,6 +312,10 @@
     {
       "path": "toolkit/assets/historical-three-level-codebook.json",
       "sha256": "d4305997e5c64d8129d3b840fdde18cd574c8ec80989a85de89198982f3034b7"
+    },
+    {
+      "path": "toolkit/assets/layered-artwork.example.json",
+      "sha256": "7fce0c7cffcc78772b3b9c700a6ba4a5ca1e838c9309155ca0db0a13029b82a6"
     },
     {
       "path": "toolkit/assets/observations.example.csv",
@@ -420,6 +428,10 @@
     {
       "path": "toolkit/scripts/job_helpers.jsxinc",
       "sha256": "f435283b22b3fe12067b096004b6abfef422e6489ae29be8e4442396072791a5"
+    },
+    {
+      "path": "toolkit/scripts/layered_artwork.py",
+      "sha256": "3dad6161a6422b456fc92d75311a69115d0eaa41229a2dfe0378d0cfe1635c8f"
     },
     {
       "path": "toolkit/scripts/photoshop_compose.jsx",

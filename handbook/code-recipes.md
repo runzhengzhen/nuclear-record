@@ -10,6 +10,9 @@
 | 双组数量色阶 SVG 草图 | build_chart.py；assets 仅有虚构示例和色板参数 |
 | Illustrator 作业保护 | preflight_chart_job.py、job_helpers.jsxinc |
 | 导入母版与导出预览 | run_illustrator_jsx.sh、import_svg_to_ai.jsx、export_ai_to_png.jsx |
+| Photoshop MCP／包内执行器、内容识别填充和合成 | [Photoshop 手册](photoshop-and-mcp.md)；photoshop_mcp.mjs、photoshop_compose.jsx |
+| 本地纹理补片 | photoshop_patches.py；供体、镜像、蒙版和羽化 |
+| 离线分层 PSD、文字 SVG、预览与字体清单 | layered_artwork.py；可选透明素材描边／阴影，Pillow 依赖 |
 | PDF／图像 OCR | 仓库 toolkit/history/publishing/ 下两个通用 Swift 脚本；需 macOS |
 | 颜色亮度计算 | 仓库 toolkit/history/chart-helpers/color_helpers_excerpt.py |
 | 保留可编辑文字的字形边界对齐 | 仓库 toolkit/history/chart-helpers/branding_helpers_excerpt.jsxinc；临时副本转曲量取边界，原文本只移动 |
