@@ -112,5 +112,12 @@
     "article drafts",
     "brand masters",
     "credentials"
-  ]
+  ],
+  "maintenance_decision": {
+    "date": "2026-12-09",
+    "historical_gaps_accepted": true,
+    "recover_missing_early_records": false,
+    "historical_review_status": "closed within documented accessible scope",
+    "next": "Incremental updates from new work; review newly encountered historical material when relevant."
+  }
 }

@@ -47,11 +47,11 @@
     },
     {
       "path": "docs/history-coverage.json",
-      "sha256": "5bfc006d3941b0df7db33d0307b53439a31f36e5bb7af076c4cb1cfc0471939e"
+      "sha256": "ba508e1a404231c83a8b0722fe84467837997777a2740300bac72a9f0899973d"
     },
     {
       "path": "docs/history-review.md",
-      "sha256": "0a0095c11a999c5cf00919e9f196717929e0dbac10abdb4fd1e8147ea08c74a5"
+      "sha256": "7d6dbe8938d577ef878a38ee3c8177cbf9d18b9ab1a774e17f16a3d62ac3a995"
     },
     {
       "path": "docs/palette-evidence.json",
