@@ -130,5 +130,77 @@
     "status": "adapted_maintained_core",
     "source_date": "2026-12-09",
     "transformation": "Adapt offline layered raster PSD, native-text SVG, previews, typography/layer manifests and alpha outline/shadow; replace project inputs with explicit local job; add Unicode names, validation, source preservation and new-directory output checks; use Pillow without NumPy"
+  },
+  {
+    "topic": "illustrator-review",
+    "path": "toolkit/scripts/inspect_illustrator.jsx",
+    "original_sha256s": [
+      "79246a0ad97da06a5cdc3617fc3ef25ee0f4f2a85b7e285a85ecacfc6827b916",
+      "9d3fe11ee2c36cb412aedab1d7b5919aab0674f02107e24f4e1fdb6d88784cfa",
+      "a70a5ad34ab1ce61f5756e414d728de28c79daa3a35f73f4347c563ead2c0cbc",
+      "98d055787544dcd4e8bf565659b8056c71288dfcaac346cb7680d37baede1940"
+    ],
+    "public_sha256": "6510cc36b877c324fcee870aba6ba9c1da56962ce5918f8d42728801076a1591",
+    "status": "adapted_maintained_core",
+    "transformation": "Parameterize read-only AI inventory, all-character font/style counts, artboards, colors and named group ancestor opacity; remove private paths, sample text, font filters and auto-close of preexisting documents; add new-report and document restoration protection",
+    "review_date": "2026-12-10"
+  },
+  {
+    "topic": "illustrator-review",
+    "path": "toolkit/scripts/replace_illustrator_fonts.jsx",
+    "original_sha256s": [
+      "6077c43d02b8969effb85c88c1ace3d1d9662a61e7d9d4e568288d8f65d37522"
+    ],
+    "public_sha256": "a305c9eeb5d291e64305b983e72b8bf1b4237fe77794ba8bcbe61517ff5daf73",
+    "status": "adapted_maintained_core",
+    "transformation": "Adapt font substitution to explicit per-font PostScript mapping, new AI output and per-character matching; retain unmapped fonts, fail on missing targets/no matches, preserve existing documents and input",
+    "review_date": "2026-12-10"
+  },
+  {
+    "topic": "delivery-overview",
+    "path": "toolkit/scripts/contact_sheet.py",
+    "original_sha256s": [
+      "764259f957facf5613e02b1928a3a1e8e7955479fb76264296f49223132a5600"
+    ],
+    "public_sha256": "8bc71884db67172bc6a193595e00622316d2b899662302c8697fd0d579f359a8",
+    "status": "adapted_maintained_core",
+    "transformation": "Extract overview helper and selection manifest concept; remove story-specific copies, assertions, article text and ZIP automation; parameterize explicit previews/order/font/labels/reasons, preserve aspect/alpha and protect sources/new directory",
+    "review_date": "2026-12-10"
+  },
+  {
+    "topic": "illustrator-existing-core",
+    "path": "toolkit/scripts/preflight_chart_job.py",
+    "original_sha256": "b44e272986ab92e509d680b6b387a45fc1ca706ef50214dec349cce620ac3e52",
+    "public_sha256": "ebcb5eef21887460fab75e9f1118c0c47c5bf67e75d0042d2a63b645633ddf26",
+    "status": "previously_adapted_now_source_compared",
+    "transformation": "Existing public implementation compared with complete historical template; canonical helper injection, explicit application/job, source preservation and stricter output/input validation retained. No code copied back from the old template.",
+    "review_date": "2026-12-10"
+  },
+  {
+    "topic": "illustrator-existing-core",
+    "path": "toolkit/scripts/import_svg_to_ai.jsx",
+    "original_sha256": "c2a2834e960bfc8e418cf19827df20d7b7ac063ce7b733bb022f6f3af9508ee8",
+    "public_sha256": "d47bfa9d68a7b18cc4db8acc859ac95881b158a647fefdf427e068784d4bd906",
+    "status": "previously_adapted_now_source_compared",
+    "transformation": "Existing public implementation compared with complete historical template; canonical helper injection, explicit application/job, source preservation and stricter output/input validation retained. No code copied back from the old template.",
+    "review_date": "2026-12-10"
+  },
+  {
+    "topic": "illustrator-existing-core",
+    "path": "toolkit/scripts/export_ai_to_png.jsx",
+    "original_sha256": "fabbbc5fc357aa0a1c978f47522075dbee20a0c4f5cd7d558353f73c0bde7d52",
+    "public_sha256": "65f344bbd2be5ade4f7d813ca6ae79eddb9a912bec3968e8f5149c4ab4934580",
+    "status": "previously_adapted_now_source_compared",
+    "transformation": "Existing public implementation compared with complete historical template; canonical helper injection, explicit application/job, source preservation and stricter output/input validation retained. No code copied back from the old template.",
+    "review_date": "2026-12-10"
+  },
+  {
+    "topic": "illustrator-existing-core",
+    "path": "toolkit/scripts/run_illustrator_jsx.sh",
+    "original_sha256": "6f4c67a2446e3aa4f8836f54e0dda95318ba7cf6bf4637aedc28c424eed70c6f",
+    "public_sha256": "dfbb0a226b809dfc2509243f1a9aecda1c753fd5cce689e8107420cb1bac99a5",
+    "status": "previously_adapted_now_source_compared",
+    "transformation": "Existing public implementation compared with complete historical template; canonical helper injection, explicit application/job, source preservation and stricter output/input validation retained. No code copied back from the old template.",
+    "review_date": "2026-12-10"
   }
 ]

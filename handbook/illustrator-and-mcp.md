@@ -29,3 +29,20 @@
 历史 `create_chart.jsx` 中用于保留可编辑文字的对齐办法已提取为 `toolkit/history/chart-helpers/branding_helpers_excerpt.jsxinc`：临时副本转曲量取字形边界，再移动原文本。它不包含真实数据，也不自动运行；新作业先检查字体与当前稿。
 
 Windows 或其他自动化桥接可沿用相同 job 和验收要求，但本轮没有测试，不能报告已支持。本轮亦未在用户 Illustrator 内生成新成品；历史应用成功记录与本次纯代码测试分开。
+
+## 对象检查与字体副本
+
+2026-12-10 对照历史规范复核、母版检查和旧模板字体替换脚本后，补入两个通用入口，仍通过现有 runner 执行。分别复制 [检查配置](../toolkit/assets/illustrator-inspect.example.json) 或 [字体映射配置](../toolkit/assets/illustrator-font-map.example.json) 到本地，按本轮填写路径；这两种作业不使用导入／导出的 `preflight_chart_job.py` 配置结构。
+
+```bash
+ILLUSTRATOR_APP="/path/to/Illustrator.app" zsh toolkit/scripts/run_illustrator_jsx.sh toolkit/scripts/inspect_illustrator.jsx /path/to/inspect.json
+ILLUSTRATOR_APP="/path/to/Illustrator.app" zsh toolkit/scripts/run_illustrator_jsx.sh toolkit/scripts/replace_illustrator_fonts.jsx /path/to/font-map.json
+```
+
+[inspect_illustrator.jsx](../toolkit/scripts/inspect_illustrator.jsx) 只打开明确的 AI，读取后不保存地关闭；输入已在应用打开时停止，由用户决定如何处理。它记录所有画板、顶层图层状态、逐文字框的字体／字号／填色及字符数、读取失败数、命名组及顶层组的透明度和祖先透明度、路径填色统计、置入／栅格对象数，可选记录已安装字体名称、族和字重。混合字体逐字检查，不用整段首字字体冒充全部字体；无法读到的字符明确计数。实际报告含稿中文字，应留本地，输出 JSON 必须是新文件。
+
+对象清单不是自动品牌判定：未自动核对 Logo 是否为正确母版、描边或渐变的视觉效果、实际裁切、文字是否溢出、每个未命名子组或父子透明度的最终渲染效果。按报告定位对象，再与原 Logo、水印版本和实际导出图核对。
+
+[replace_illustrator_fonts.jsx](../toolkit/scripts/replace_illustrator_fonts.jsx) 按 `font_map` 中的“旧 PostScript 名称 → 新 PostScript 名称”逐字替换，标题、正文分别映射，其他字体不变。所有目标字体先核实安装，随后收集实际匹配的字符；没有匹配项或属性不可读取时停止，不另存空结果。不自动恢复遗失字体的原始名称；若应用已替换缺字或字体，先检查实际对象与来源。锁定对象等修改失败时关闭本次打开的工作文档，不保存到原件。成功另存新 AI 并关闭自己的副本，保留其他已打开文档和原活动文档。输出存在即拒绝，不接受覆盖。
+
+换字体可能改变行宽、换行和字形边界，不能把另存成功当作版式验收。保存失败可能留下部分输出，先检查并换新路径；不自动重试。两个新脚本已用虚构应用对象检查混合字体、映射、已有输入／输出保护和失败清理，本轮未在 Illustrator 内重新运行。独立 Skill 包使用 `scripts/` 路径，本文命令去掉 `toolkit/` 前缀。

@@ -36,6 +36,7 @@
 | MCP 接口、应用版本和当年实际成功通道需分清 | [Illustrator 与 MCP](../handbook/illustrator-and-mcp.md)、[工具](../toolkit/README.md) | 原已覆盖；未附已验证 MCP 服务，未新运行 Illustrator |
 | 今天已用的 Photoshop MCP 连同代码归并，后续实际复用 | [Photoshop 与 MCP](../handbook/photoshop-and-mcp.md)、[调用桥](../toolkit/scripts/photoshop_mcp.mjs)、[合成 JSX](../toolkit/scripts/photoshop_compose.jsx) | 2026-12-09 补入可配置代码、只读探测、标准 MCP、包内执行器、虚构作业及锁定依赖清单；不含人物原图、真实坐标或 node_modules |
 | 今天封面制作中的导出、透明描边和字体参数代码也需归并 | [离线图层工具](../toolkit/scripts/layered_artwork.py)、[作业结构](../toolkit/assets/layered-artwork.example.json)、[限制与用法](../handbook/photoshop-and-mcp.md) | 2026-12-09 继续补入 PSD／原生文字 SVG／PNG／预览／参数清单与可选描边阴影；不公开原作品或把专属风格设为核真录默认 |
+| 原始源码逐项登记，不能再用已找到等同没有遗漏 | [本轮去向汇总](reuse-review.md)、[空表](../templates/reuse-review.csv)、[复查办法](../handbook/history-recovery.md) | 2026-12-10 登记 382 份源码的哈希和读取状态；未逐项处置项明确保留，新补 AI 检查、字体映射与图集工具 |
 | 可复用旧代码也要保留 | [代码地图](code-map.md)、[历史通用摘录](../toolkit/history/README.md) | 已有纯函数、OCR、布局和 Word 修订摘录；含数据的整套脚本不公开 |
 | 当前稿逐条落实批注，保留真实修订和原媒体 | [Word 修订方法](../handbook/writing-and-review.md)、[批注空表](../templates/comment-resolution.csv) | 原有方法与受限辅助代码；本轮补逐条修改去向、接受／拒绝视图记录 |
 | 重构保留原稿有效信息；排版不擅自加摘要或改写 | [写稿边界](../handbook/writing-and-review.md) | 原已覆盖 |

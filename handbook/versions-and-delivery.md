@@ -27,3 +27,15 @@
 ## 原版作品归档
 
 历史作品保存过原网页 HTML、配图、PDF 和阅读入口。归档日期不等于发表日期；原始页面、离线阅读副本与重新排版版本分别标明。保留链接、署名、页面和素材对应关系，不能从文章配图反推一套“原始数据”再宣称恢复成功。实际作品和他人协作内容只在用户指定范围内使用，公开项目只记录方法。
+
+## 可复用图集总览
+
+[contact_sheet.py](../toolkit/scripts/contact_sheet.py) 从历史图集打包代码中提取缩略总览方法，不执行旧工程的复制、覆盖或压缩。复制 [虚构作业](../toolkit/assets/contact-sheet.example.json) 到本地，明确输入顺序、简短标签和选图理由；图片与字体路径相对作业 JSON。按本轮选择底色与文字色，提供合法本地字体；需可选 [Pillow 依赖](../toolkit/assets/photoshop-pillow-requirements.txt)。
+
+```bash
+python3 toolkit/scripts/contact_sheet.py --job /path/to/overview.json --output-dir /path/to/new-overview
+```
+
+输出 `overview.png` 和 `selection.json`。后者记录顺序、理由、来源文件名与哈希、原尺寸、EXIF 方向校正后的尺寸和缩略图边界，便于再与可编辑源、数据及逐图记录对应。总览不自动选图或认定“定稿”；文件名、预览和理由也不等于数据核验。
+
+工具只接收明确列出的单帧 PNG／JPEG，等比缩小、不放大，透明像素与指定底色合成。标签不适配就停止，避免悄悄截掉图名；理由只写清单，不印到图上。所有素材与布局通过后才新建输出目录，拒绝已有目录，原图不改。多文件写出非原子事务，失败后检查已有输出再换路径。总览为 RGB，无内嵌 ICC，不作为印刷色彩校样。独立 Skill 包命令去掉 `toolkit/` 前缀。

@@ -1,0 +1,9 @@
+{
+  "_note": "填写已核实的 PostScript 名称；只替换明确映射的字体，标题与正文分别选择。",
+  "input_ai": "local-chart.ai",
+  "output_ai": "new-font-copy.ai",
+  "font_map": {
+    "REPLACE_OLD_POSTSCRIPT_NAME": "REPLACE_NEW_VERIFIED_POSTSCRIPT_NAME"
+  },
+  "allow_overwrite": false
+}

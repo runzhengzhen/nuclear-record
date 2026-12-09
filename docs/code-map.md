@@ -20,6 +20,9 @@
 | 启动 JSX | [run_illustrator_jsx.sh](../toolkit/scripts/run_illustrator_jsx.sh) | JSX 路径与 job → AppleScript 调用 | 明确应用路径，不自选其他安装版本 |
 | 组装可编辑 AI | [import_svg_to_ai.jsx](../toolkit/scripts/import_svg_to_ai.jsx) | SVG、母版、命名 Logo 对象 → 新 AI | 只做素材拼装，仍须视觉调整；不改用户已打开输入 |
 | 导出预览 | [export_ai_to_png.jsx](../toolkit/scripts/export_ai_to_png.jsx) | AI 与 job → 新 PNG | 记录画板 pt 和像素；不覆盖 |
+| AI 对象清单 | [inspect_illustrator.jsx](../toolkit/scripts/inspect_illustrator.jsx) | AI ＋新报告路径 → 本地 JSON | 混合字体逐字检查，组及祖先透明度只记属性；不自动认定品牌正确 |
+| 字体映射副本 | [replace_illustrator_fonts.jsx](../toolkit/scripts/replace_illustrator_fonts.jsx) | AI ＋明确字体映射 → 新 AI | 不改原件，不合并标题／正文字体；字体和版式需复核 |
+| 图集总览 | [contact_sheet.py](../toolkit/scripts/contact_sheet.py) | 明确预览、标签、字体和理由 → 总览 PNG／本地清单 | Pillow 可选依赖；保持比例、不自动挑图、不覆盖 |
 | 共用 Illustrator 检查 | [job_helpers.jsxinc](../toolkit/scripts/job_helpers.jsxinc) | JSON、对象与应用状态 → 校验／辅助操作 | 受限 JSON 解析，未保存文档保护；不是 MCP 服务器 |
 
 项目命令和模板见 [命令行](cli.md)，Skill 仅作为可选助手接口。不因需要一个工具就安装所有历史依赖。

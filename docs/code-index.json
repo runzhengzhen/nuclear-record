@@ -298,6 +298,38 @@
       "status": "maintained_core"
     },
     {
+      "path": "toolkit/scripts/contact_sheet.py",
+      "sha256": "8bc71884db67172bc6a193595e00622316d2b899662302c8697fd0d579f359a8",
+      "language": ".py",
+      "imports": [
+        "PIL",
+        "argparse",
+        "hashlib",
+        "json",
+        "math",
+        "pathlib",
+        "re"
+      ],
+      "definitions": [
+        {
+          "name": "integer",
+          "line": 12
+        },
+        {
+          "name": "color",
+          "line": 18
+        },
+        {
+          "name": "build",
+          "line": 24
+        }
+      ],
+      "review_hints": [
+        "write_hint"
+      ],
+      "status": "maintained_core"
+    },
+    {
       "path": "toolkit/scripts/export_ai_to_png.jsx",
       "sha256": "65f344bbd2be5ade4f7d813ca6ae79eddb9a912bec3968e8f5149c4ab4934580",
       "language": ".jsx",
@@ -332,6 +364,30 @@
         {
           "name": "initialize",
           "line": 8
+        }
+      ],
+      "review_hints": [
+        "write_hint"
+      ],
+      "status": "maintained_core"
+    },
+    {
+      "path": "toolkit/scripts/inspect_illustrator.jsx",
+      "sha256": "6510cc36b877c324fcee870aba6ba9c1da56962ce5918f8d42728801076a1591",
+      "language": ".jsx",
+      "imports": [],
+      "definitions": [
+        {
+          "name": "encode",
+          "line": 4
+        },
+        {
+          "name": "color",
+          "line": 20
+        },
+        {
+          "name": "ancestors",
+          "line": 28
         }
       ],
       "review_hints": [
@@ -589,6 +645,17 @@
         }
       ],
       "review_hints": [],
+      "status": "maintained_core"
+    },
+    {
+      "path": "toolkit/scripts/replace_illustrator_fonts.jsx",
+      "sha256": "a305c9eeb5d291e64305b983e72b8bf1b4237fe77794ba8bcbe61517ff5daf73",
+      "language": ".jsx",
+      "imports": [],
+      "definitions": [],
+      "review_hints": [
+        "write_hint"
+      ],
       "status": "maintained_core"
     },
     {

@@ -23,7 +23,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "0153b5064ca9b74696d95c18340bf6d3d2a77ad5ed7c311cd9effcaf96789714"
+      "sha256": "2e4c3f028afe7e8787273862c77b5e8f74798cbfc3a2beadd2d5b8fa42980a2a"
     },
     {
       "path": "TOOLING.md",
@@ -35,11 +35,11 @@
     },
     {
       "path": "docs/code-index.json",
-      "sha256": "ea8082543a08cb9da522fc4a7e29b3f13de66586ce953be5c7cf98835eef5056"
+      "sha256": "0aad047e145adc05a4462dc5a55f50528ba8a6e143a3708f840bba83446619f5"
     },
     {
       "path": "docs/code-map.md",
-      "sha256": "875ca1539c8befb87d53b4c1085ed17031badcb26146b57cf787b8c144fc24ab"
+      "sha256": "11408a26e1a5b886f3e82e57e31f2361a539522bfe73d38b5b07c2a5403f594f"
     },
     {
       "path": "docs/evidence-sources.json",
@@ -51,7 +51,7 @@
     },
     {
       "path": "docs/history-review.md",
-      "sha256": "1b8825bec75f584be30d7a4038b539e7362475d5d9efbf9c128584ba2204b764"
+      "sha256": "49af4dbee4fa474b3ed9a84e4d85d3dac3aa1cea18ca61660c196a6bed4f3a03"
     },
     {
       "path": "docs/palette-evidence.json",
@@ -67,11 +67,15 @@
     },
     {
       "path": "docs/requirements-map.md",
-      "sha256": "48a2d71b20829c549417474b8d9f845bff0af71ebdc802fb55a3cbd62f6a08c1"
+      "sha256": "0b14ce0a1b33e0b85ef14950b8aa551a4b57d4028475b42fd950fc5d76491693"
+    },
+    {
+      "path": "docs/reuse-review.md",
+      "sha256": "3b5c42af3ccb75d0ad7e0e05868b6838fe5512e5e542e26e020d02bdab5edbf1"
     },
     {
       "path": "docs/source-catalog.json",
-      "sha256": "5dabe5519192d7e653ab692f02d6ddbdc2130c9fd4c42ff7e83ef04a7704e70d"
+      "sha256": "cafd92f22af878f726a0a677ad2e4b9eeb4354d2cc6f49816b31aa41c0857f9f"
     },
     {
       "path": "docs/verification.md",
@@ -91,7 +95,7 @@
     },
     {
       "path": "handbook/code-recipes.md",
-      "sha256": "8f83d0eb79e444b918e8a45f4d136c36442fcaad3f9824363abfd4175bd06e6a"
+      "sha256": "43d25d283de53410e4f2c9a72eefb1adea1a349a62a1430de652b23db86a9c46"
     },
     {
       "path": "handbook/coding-and-collaboration.md",
@@ -119,11 +123,11 @@
     },
     {
       "path": "handbook/history-recovery.md",
-      "sha256": "96f9475fce486cf283c7576d631f85b3067b337c5c29a563abf2d6bc29361632"
+      "sha256": "ed4ff3372855319596dbb5b8a673b20e40a34e72941f761dfccba6368a1ee1fa"
     },
     {
       "path": "handbook/illustrator-and-mcp.md",
-      "sha256": "a2e77ca7b422ae4bc700cffe3732084d86753f4284d703bef60b15df8dcb9ab6"
+      "sha256": "3d409af13b6181a0e45de315e61a84e0229d789a5330d3787f5e556182669e6a"
     },
     {
       "path": "handbook/photoshop-and-mcp.md",
@@ -151,7 +155,7 @@
     },
     {
       "path": "handbook/versions-and-delivery.md",
-      "sha256": "c3e1160bfc36aad4d8be5f0082468269bf4548c7ded446574618e80b6f9f9c2c"
+      "sha256": "c4cf1acb29ffb6688a3f1bd2760ac26640eabdc10bfea9d0face51d26ee60e83"
     },
     {
       "path": "handbook/writing-and-review.md",
@@ -175,7 +179,7 @@
     },
     {
       "path": "skills/nuclear-record-workflow/SKILL.md",
-      "sha256": "f02323fdfd04b5353be47035a06be1055eb221685ef18fcba8d84e8fdd92b2eb"
+      "sha256": "4705ed20a6bdbc6bc996e93a35362b1e0a7cfe543ffaa81f84bb6794076ec6ac"
     },
     {
       "path": "skills/nuclear-record-workflow/agents/openai.yaml",
@@ -238,6 +242,10 @@
       "sha256": "b12ef7a26ffd7b60cb0e0610ab4cd359af6bb73f0d0ef462f98035649c303549"
     },
     {
+      "path": "templates/reuse-review.csv",
+      "sha256": "f3289990d8f99dcbd7fef49c343ce43abf3c4b8700c6f9ac2229f4454967308c"
+    },
+    {
       "path": "templates/review.md",
       "sha256": "b53c2bbf057814af5f76ab93e3f5c706756c8d175292181b752091fc7b972de0"
     },
@@ -251,7 +259,11 @@
     },
     {
       "path": "tests/test_bundle.py",
-      "sha256": "3e4e3907fd8afb64bd639c229cf9f48044b92edf0c62afd2c2dce7c941d2f68f"
+      "sha256": "7658d6d6ed037d9a7c8c933952e36de0f06359ac58c34987e4eb494bda6232ab"
+    },
+    {
+      "path": "tests/test_contact_sheet.py",
+      "sha256": "c5dd4be2afba660744b44d71a70ec492a6b2cf76573efc650bf56fd8b556acfb"
     },
     {
       "path": "tests/test_core.py",
@@ -260,6 +272,10 @@
     {
       "path": "tests/test_illustrator_helpers.cjs",
       "sha256": "86efbc3928a3257ddf059d4da8a5deba8fa8710c677d40815ca0699e00587110"
+    },
+    {
+      "path": "tests/test_illustrator_review.cjs",
+      "sha256": "2a3442324bd3a5ce0d779de095909d62c59a8f3b5a284afd4d88bb41c620fd43"
     },
     {
       "path": "tests/test_layered_artwork.py",
@@ -283,7 +299,7 @@
     },
     {
       "path": "toolkit/README.md",
-      "sha256": "1a74eb8b3139ae707b9bdcd5b5327041f006ef427ffd5a5d8263e5614af3cb14"
+      "sha256": "a09eb555f7dba942346bbdf710bb7c727c452356064d0389d83e5479f897ca8a"
     },
     {
       "path": "toolkit/assets/category-reference-colors.json",
@@ -302,6 +318,10 @@
       "sha256": "949a8605e1008f67825db71bbc8faff129de2f2c61253849da6926ea595d88bf"
     },
     {
+      "path": "toolkit/assets/contact-sheet.example.json",
+      "sha256": "8c8ced8249e5d1a86c1dd494458b135d089a8e1f71e72c067e05c5873306d197"
+    },
+    {
       "path": "toolkit/assets/design-profiles.json",
       "sha256": "a7aba68909efffed22de44462ea1e95ac72f13a08da9afa4a27895f09641009f"
     },
@@ -312,6 +332,14 @@
     {
       "path": "toolkit/assets/historical-three-level-codebook.json",
       "sha256": "d4305997e5c64d8129d3b840fdde18cd574c8ec80989a85de89198982f3034b7"
+    },
+    {
+      "path": "toolkit/assets/illustrator-font-map.example.json",
+      "sha256": "24c808cee0fc71deec003cdee09049caf8f666a56bde615c177deb65454f7be2"
+    },
+    {
+      "path": "toolkit/assets/illustrator-inspect.example.json",
+      "sha256": "adb0e0819a1357c8d25fe086c7dbd2a46d72e0b5433e67718b3c7aed39e5c3c6"
     },
     {
       "path": "toolkit/assets/layered-artwork.example.json",
@@ -414,6 +442,10 @@
       "sha256": "9a9a70a93f78f7f11808307cf35994bedb555045b3bb48cfb6dbbafb99c3b496"
     },
     {
+      "path": "toolkit/scripts/contact_sheet.py",
+      "sha256": "8bc71884db67172bc6a193595e00622316d2b899662302c8697fd0d579f359a8"
+    },
+    {
       "path": "toolkit/scripts/export_ai_to_png.jsx",
       "sha256": "65f344bbd2be5ade4f7d813ca6ae79eddb9a912bec3968e8f5149c4ab4934580"
     },
@@ -424,6 +456,10 @@
     {
       "path": "toolkit/scripts/init_project.py",
       "sha256": "f89b0688a5dfe59ab8b6074d20889b46ed0dfa6c9b49f4ee566c6b856e31d2cb"
+    },
+    {
+      "path": "toolkit/scripts/inspect_illustrator.jsx",
+      "sha256": "6510cc36b877c324fcee870aba6ba9c1da56962ce5918f8d42728801076a1591"
     },
     {
       "path": "toolkit/scripts/job_helpers.jsxinc",
@@ -452,6 +488,10 @@
     {
       "path": "toolkit/scripts/preflight_chart_job.py",
       "sha256": "ebcb5eef21887460fab75e9f1118c0c47c5bf67e75d0042d2a63b645633ddf26"
+    },
+    {
+      "path": "toolkit/scripts/replace_illustrator_fonts.jsx",
+      "sha256": "a305c9eeb5d291e64305b983e72b8bf1b4237fe77794ba8bcbe61517ff5daf73"
     },
     {
       "path": "toolkit/scripts/run_illustrator_jsx.sh",

@@ -1,6 +1,6 @@
 # 核真录工具集
 
-- scripts/：来源快照、数据检查、SVG 草图、Illustrator 预检与导入导出、Photoshop MCP／包内执行器及分层合成、离线分层 PSD／文字 SVG 交付；图像辅助工具另需可选 Pillow，其他 Python 核心仅标准库。
+- scripts/：来源快照、数据检查、SVG 草图、Illustrator 预检与导入导出、Photoshop MCP／包内执行器及分层合成、离线分层 PSD／文字 SVG 交付、AI 对象检查与字体映射、多图总览；图像辅助工具另需可选 Pillow，其他 Python 核心仅标准库。
 - assets/：机器可读规范参数、作业模板与明确标记的虚构示例。
 - history/：通用 OCR、颜色亮度、受限 Word 修订函数；没有真实项目数据。
 
