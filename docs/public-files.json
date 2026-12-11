@@ -15,15 +15,15 @@
     },
     {
       "path": "LICENSE",
-      "sha256": "a709b52ced0a8d105ef0149fab63450aa7bdd271cb3736f31f507bdf6ada22e1"
+      "sha256": "c9ca92b59e7420088b56013bf1a8953bcc76ce68dcad6bc58f99bdbeb1a01216"
     },
     {
       "path": "NOTICE",
-      "sha256": "6f2ff3c8377ab3ce5d00234d96f1b40c710bc86d00b747ac9f10158e01f61304"
+      "sha256": "f7c6d86b81aa0930ecf15bac30995fb2e13c7e727007a9b31e169b337b8324ba"
     },
     {
       "path": "README.md",
-      "sha256": "f11a29914dc657bbade26e6af47d668a8c2bdf2d69f782f66f95e1d2390df597"
+      "sha256": "7815d6922d710efbe7e65bc3129426ecef64280b33d8b963fb14cf2e7f5d15c5"
     },
     {
       "path": "TOOLING.md",
@@ -167,7 +167,7 @@
     },
     {
       "path": "nuclear_record/__init__.py",
-      "sha256": "17513597b05baf81ab29a0a580b8cac9971a2551a6d516eed3c3be02767dcc07"
+      "sha256": "d6885baf6f5f28c7f42473f00948bca7110b90d91ec59f1d393ecdf3e614f48e"
     },
     {
       "path": "nuclear_record/cli.py",
