@@ -23,7 +23,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "2e4c3f028afe7e8787273862c77b5e8f74798cbfc3a2beadd2d5b8fa42980a2a"
+      "sha256": "f11a29914dc657bbade26e6af47d668a8c2bdf2d69f782f66f95e1d2390df597"
     },
     {
       "path": "TOOLING.md",
@@ -159,7 +159,7 @@
     },
     {
       "path": "handbook/writing-and-review.md",
-      "sha256": "95472e921454f6e70af8cd22809a426e99ce04c83da3d7fa7c43ad266b73f645"
+      "sha256": "48b27719d37de48234c78408d5621be76c6d3098b251184f06f67f84e6f0de49"
     },
     {
       "path": "nr.py",

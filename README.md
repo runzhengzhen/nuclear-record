@@ -20,7 +20,7 @@ Python 3.10+，项目核心仅用标准库，无需先安装 Skill 或全部历�
 | 熟悉项目定位与工作阶段 | [项目说明](docs/project.md)、[工作手册](handbook/README.md) |
 | 开新选题、继续旧任务 | [选题与接续](handbook/project-lifecycle.md)、[命令行](docs/cli.md) |
 | 采集、核验、编码与分析 | [资料和分析](handbook/research-methods.md)、[数据与来源](handbook/data-and-evidence.md) |
-| 写稿、落实批注、与同事协作 | [写稿与审阅](handbook/writing-and-review.md)、[协作方法](handbook/collaboration-playbook.md) |
+| 写稿、落实批注、与同事协作 | [写稿与审阅](handbook/writing-and-review.md)、[协作方法](handbook/collaboration-playbook.md)、[配套媒体工作台](https://github.com/runzhengzhen/media-workbench) |
 | 做正式图或改颜色、布局 | [规范入口](standards/README.md)、[字体、Logo 与水印细则](standards/visual-standard.md)、[Illustrator 与 MCP](handbook/illustrator-and-mcp.md) |
 | 用 Photoshop 修图、合成或做封面 | [Photoshop MCP 与本机使用记录](handbook/photoshop-and-mcp.md) |
 | 找以前提供或使用过的色卡 | [历史色卡库与色块预览](standards/palette-library.md)，含参考、指定方案与历史版本 |
