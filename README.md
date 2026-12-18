@@ -89,6 +89,10 @@ python3 nr.py chart \
 
 ## 🧰 能做什么
 
+<p align="center">
+  <img src="docs/assets/nuclear-record-features-zh.png" alt="小甄带你看五项功能：采集查证、数据分析、写稿审阅、制图和协作" width="960">
+</p>
+
 | 工作 | 方法与工具 |
 |---|---|
 | 采集一手资料与查证 | 按网址清单批量下载官方网页、PDF 等原始资料，记录访问时间与文件校验值；定位原文，整理证据与缺口：[采集方法](handbook/data-and-evidence.md) · [采集命令](docs/cli.md#研究与制图) |

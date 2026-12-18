@@ -24,6 +24,8 @@ TEXT_SUFFIXES = {".md", ".json", ".py", ".jsx", ".jsxinc", ".swift", ".sh", ".cj
 # editable brand masters stay outside the public tree. Changed bytes require
 # another visual review; adding a PNG elsewhere does not bypass the text gate.
 REVIEWED_IMAGES = {
+    "docs/assets/nuclear-record-features-zh.png": "9803dd142efa56a19689f11bcd66233e2770f447a9f0ba92b2f78f1f53763054",
+    "docs/assets/nuclear-record-features-en.png": "ac46b9d410c7b1ad6ecdde9b7b59a9ee8a96548a95df2f9c9091325877fccbf8",
     "docs/assets/nuclear-record-hero.png": "683339df71fcc00840324e82389c68ddc933820db1790dc273ff09f9b69015ab",
     "docs/assets/airport-public-transport.png": "bfb5d3deae2f8bdaebda355ce8176ffaeb39331d3b764e65e4fc72a6375d5dca",
     "docs/assets/airport-taxi-fare.png": "6964e68a18d68506bfae5d26bd5e7b29eb288262dc4a8e54848cc96b4e2eef84",

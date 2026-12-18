@@ -87,6 +87,10 @@ As AI agents become more widely used, I believe that day will come. We will witn
 
 ## 🧰 What you can do
 
+<p align="center">
+  <img src="docs/assets/nuclear-record-features-en.png" alt="Five ways to work with Nuclear Record: sources, data, writing, charts and collaboration" width="960">
+</p>
+
 | Task | Methods and tools |
 |---|---|
 | Collect primary sources and fact-check | Batch-download official pages, PDFs and other source files from a URL list; record access times and file hashes, locate original passages, and track evidence and gaps: [collection methods](handbook/data-and-evidence.md) · [collection commands](docs/cli.en.md#-research-and-charts). |
