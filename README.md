@@ -1,4 +1,4 @@
-# 核真录：和 AI 一起查证、写稿、做图
+# 🔎 核真录：和 AI 一起查证、写稿、做图
 
 <p align="center">
   <img src="docs/assets/nuclear-record-hero.png" alt="核真录：用数据，讲故事。" width="1280">
@@ -16,9 +16,9 @@
 
 可以直接阅读手册、使用模板，也可以把项目交给 Agent。**做图支持直接编写 SVG 和离线合成，不必先安装 Adobe。**
 
-[快速开始](#快速开始) · [能做什么](#能做什么) · [报道案例](#报道案例) · [参与改进](#参与改进) · [工作手册](handbook/README.md)
+[快速开始](#-快速开始) · [能做什么](#-能做什么) · [报道案例](#-报道案例) · [参与改进](#-参与改进) · [工作手册](handbook/README.md)
 
-## 快速开始
+## 🚀 快速开始
 
 打开 **Codex、WorkBuddy 等 Agent**，把这句话发给它：
 
@@ -51,7 +51,7 @@ python3 nr.py new ../my-story --title "我的选题"
 
 </details>
 
-## 能做什么
+## 🧰 能做什么
 
 | 工作 | 方法与工具 |
 |---|---|
@@ -65,7 +65,7 @@ python3 nr.py new ../my-story --title "我的选题"
 
 正式图使用规定字体、原版 Logo 和水印。仓库的 CSV 制图命令专用于两组 1–5 项数量色阶；其他图表可以让 Agent 直接编写 SVG。字体与品牌素材由使用者合法提供。
 
-## 报道案例
+## 📰 报道案例
 
 ### ① [从家门口到登机口要花多少时间？25所机场便利度分析](https://mp.weixin.qq.com/s?__biz=MzI5NTkwOTU0Ng==&mid=2247495251&idx=1&sn=df4c5ec61cb68ba2f5c4178b1671410c&chksm=ed3c248bfd719681baefa8555fd8c26f9ccb17d900a6f8a01577591137a679946cb8edcfa72b#rd)
 
@@ -84,7 +84,7 @@ python3 nr.py new ../my-story --title "我的选题"
 
 点击图片查看大图。[制图规范](standards/visual-standard.md) · [Illustrator 制图流程](handbook/illustrator-and-mcp.md)
 
-## 参与改进
+## 🤝 参与改进
 
 欢迎修改说明、完善模板、补充虚构示例或改进工具。发现问题可提 [Issue](https://github.com/runzhengzhen/nuclear-record/issues)；改好后通过 **Fork → 分支 → PR** 交给大家审阅。
 
@@ -92,7 +92,7 @@ python3 nr.py new ../my-story --title "我的选题"
 
 [贡献说明](CONTRIBUTING.md) · [行为准则](CODE_OF_CONDUCT.md) · [安全政策](SECURITY.md) · [检查方法](docs/verification.md) · [项目动态](https://github.com/runzhengzhen/nuclear-record/activity)
 
-## 愿景
+## 🌱 愿景
 
 我希望有一天，媒体人、记者们也能够像工程师使用 GitHub 管理项目一样，管理自己的案头工作、管理自己的信源，和自己的同事协作。
 
