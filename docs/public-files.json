@@ -239,7 +239,7 @@
     },
     {
       "path": "standards/palette-library.md",
-      "sha256": "057afef0f8cf9a35e62004f478b3e5ca85c6d1de77e353e8437ae08b4e619997"
+      "sha256": "c872a8a29aa629850509038da019ea88c9950a9a917c046fba799bd933b8e110"
     },
     {
       "path": "standards/visual-standard.md",
@@ -391,11 +391,11 @@
     },
     {
       "path": "toolkit/assets/palette-atlas.svg",
-      "sha256": "4375c3fbc3c5f2dabe6ac36f6a3bbd5914a6d3cb9472f4ca22a8d5f2c307ac89"
+      "sha256": "15c7bba10c5d2f7cd96454a1a485999563288aa8e1b392b20ef2530cf26f9868"
     },
     {
       "path": "toolkit/assets/palette-library.json",
-      "sha256": "6387dc48068940550645234045bbd58fd8589d6d67d123fcecca4b81d9c25635"
+      "sha256": "ecbb9de0f338cdbd0a8b029e060b21dcaaaa99b77aa283f54cb26b284f3bde4c"
     },
     {
       "path": "toolkit/assets/palettes.json",

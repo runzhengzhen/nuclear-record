@@ -6,7 +6,7 @@
   "palettes": [
     {
       "id": "dunhuang-reference",
-      "name": "敦煌壁画六色参考",
+      "name": "敦煌六色",
       "color_space": "RGB",
       "colors": [
         "#497987",
@@ -25,7 +25,7 @@
     },
     {
       "id": "pastel-six",
-      "name": "期刊参考浅色六色",
+      "name": "奶油六色",
       "color_space": "RGB",
       "colors": [
         "#F9EBA7",
@@ -48,7 +48,7 @@
     },
     {
       "id": "redesign-blue-pink",
-      "name": "重排版 RGB 蓝粉与强调色",
+      "name": "雾蓝玫瑰",
       "color_space": "RGB",
       "colors": [
         "#456696",
@@ -56,7 +56,7 @@
         "#BD7088"
       ],
       "status": "optional_layout_palette",
-      "scope": "重排版的比较图及强调色。",
+      "scope": "蓝粉比较图及强调色。",
       "evidence": [
         "comparison-layout"
       ],
@@ -64,7 +64,7 @@
     },
     {
       "id": "map-rose-five",
-      "name": "地理分布玫瑰五档",
+      "name": "玫瑰五阶",
       "color_space": "RGB",
       "colors": [
         "#F8E7EB",
@@ -85,7 +85,7 @@
     },
     {
       "id": "map-blue-five",
-      "name": "省域地图灰蓝五档",
+      "name": "雾蓝五阶",
       "color_space": "RGB",
       "colors": [
         "#E7EDF5",
@@ -106,7 +106,7 @@
     },
     {
       "id": "type-seven-redesign",
-      "name": "类型结构七色·重排版",
+      "name": "原野七色",
       "color_space": "RGB",
       "colors": [
         "#456696",
@@ -126,7 +126,7 @@
     },
     {
       "id": "type-seven-publication",
-      "name": "类型结构七色·精修版",
+      "name": "秋实七色",
       "color_space": "RGB",
       "colors": [
         "#456696",
@@ -138,7 +138,7 @@
         "#B7BDC5"
       ],
       "status": "alternative_category_palette",
-      "scope": "精修版的类别基色。",
+      "scope": "类型结构的七类基色。",
       "evidence": [
         "category-layout"
       ],
@@ -146,7 +146,7 @@
     },
     {
       "id": "permanent-count-five",
-      "name": "常设展数量五档",
+      "name": "蔷薇五阶",
       "color_space": "RGB",
       "colors": [
         "#EBBCC9",
@@ -164,7 +164,7 @@
     },
     {
       "id": "thematic-count-five",
-      "name": "专题展数量五档",
+      "name": "靛蓝五阶",
       "color_space": "RGB",
       "colors": [
         "#B8CCEA",
@@ -182,7 +182,7 @@
     },
     {
       "id": "early-comparison",
-      "name": "分析比较蓝与赭红",
+      "name": "藏蓝赭红",
       "color_space": "RGB",
       "colors": [
         "#153E5C",
@@ -197,7 +197,7 @@
     },
     {
       "id": "early-four",
-      "name": "四维分析四色",
+      "name": "海岸四色",
       "color_space": "RGB",
       "colors": [
         "#153E5C",
@@ -214,7 +214,7 @@
     },
     {
       "id": "early-six",
-      "name": "主题分类六色",
+      "name": "秋日六色",
       "color_space": "RGB",
       "colors": [
         "#B44A3A",
@@ -233,7 +233,7 @@
     },
     {
       "id": "early-rose-heat",
-      "name": "热图赭红五档",
+      "name": "赤陶五阶",
       "color_space": "RGB",
       "colors": [
         "#F7E2DC",
@@ -251,7 +251,7 @@
     },
     {
       "id": "early-green-eight",
-      "name": "词条分组青绿八色",
+      "name": "青瓷八色",
       "color_space": "RGB",
       "colors": [
         "#147D7B",
@@ -272,7 +272,7 @@
     },
     {
       "id": "early-coral-eight",
-      "name": "词条分组珊瑚八色",
+      "name": "珊瑚八色",
       "color_space": "RGB",
       "colors": [
         "#C65D43",
@@ -293,7 +293,7 @@
     },
     {
       "id": "early-frequency-four",
-      "name": "频次分组四色",
+      "name": "松绿琥珀",
       "color_space": "RGB",
       "colors": [
         "#0F766E",
@@ -310,7 +310,7 @@
     },
     {
       "id": "early-lifespan-four",
-      "name": "词条寿命象限四色",
+      "name": "松林秋色",
       "color_space": "RGB",
       "colors": [
         "#0F766E",
@@ -327,7 +327,7 @@
     },
     {
       "id": "early-turnover-three",
-      "name": "词条延续状态三色",
+      "name": "森林暮光",
       "color_space": "RGB",
       "colors": [
         "#D97706",
@@ -343,7 +343,7 @@
     },
     {
       "id": "early-vocab-four",
-      "name": "词汇结构灰蓝与赭红",
+      "name": "雾海朱砂",
       "color_space": "RGB",
       "colors": [
         "#CBD5DB",
@@ -360,7 +360,7 @@
     },
     {
       "id": "early-complexity-three",
-      "name": "复杂度分组灰蓝赭红",
+      "name": "岩蓝砖红",
       "color_space": "RGB",
       "colors": [
         "#D9E2E8",
@@ -376,7 +376,7 @@
     },
     {
       "id": "scatter-blue-pink-neutral",
-      "name": "散点图蓝粉主色与中性色",
+      "name": "蓝粉微光",
       "color_space": "RGB",
       "colors": [
         "#607EA8",
