@@ -23,7 +23,7 @@
     },
     {
       "path": "AGENTS.md",
-      "sha256": "db841a0ad0444cb43dd704a6b4a766020ea0e3846f2654bcefb713473f597d40"
+      "sha256": "8912abc638cb18b1a6a8f0624e6f3160010105af9339771567452e344ee59d4f"
     },
     {
       "path": "CODE_OF_CONDUCT.md",
@@ -48,6 +48,10 @@
     {
       "path": "SECURITY.md",
       "sha256": "8e35519d34aa619c13dca7fcec58d6d6a95e894ac0144854a06f7f90d7915844"
+    },
+    {
+      "path": "TOOLING.md",
+      "sha256": "5cbd28ca36f8d2b3d302bbb8360fcf3f68a0d8a370c176f95a7230db80a9bbb4"
     },
     {
       "path": "docs/assets/README.md",
@@ -82,20 +86,44 @@
       "sha256": "55bb21e2f109e4d30be47b77c07dc16d3200006de27cc74dc73c61c964c012b2"
     },
     {
+      "path": "docs/code-index.json",
+      "sha256": "045233a7faabaefc61d87f0b873ca64c74b13fbfd629328470af04e4cf3548c6"
+    },
+    {
       "path": "docs/code-map.md",
-      "sha256": "477e753e12d9960a51ff0c4e29176765c8321b751bd0610161dd4cec1c086b0d"
+      "sha256": "6ff86b738f5bf0886ba235f495b5d98019c39385bb45a5bba8342fec6b3d0d24"
+    },
+    {
+      "path": "docs/evidence-sources.json",
+      "sha256": "adef6b0dcddeb0562f858affaf2e82aad02f77641ec9626fb60fcac690f8482c"
     },
     {
       "path": "docs/palette-evidence.json",
       "sha256": "226696e5294395bda6eeb85d722bc197d354d524759bf5bad411f3e088e2ad88"
     },
     {
+      "path": "docs/publication-scope.md",
+      "sha256": "4e2a32868eb996baa4131612f700ba06f29c25d1c68832531b29af0a4b9b402f"
+    },
+    {
+      "path": "docs/reuse-review.md",
+      "sha256": "acf54b194f91200ec38bc0fbf42816286c09e75575545ec4eaee0f255adbb1aa"
+    },
+    {
+      "path": "docs/source-catalog.json",
+      "sha256": "e7ab24fdf4917875d760c48e8afff29a9b2b37caa031a5620a158f8bd2faf46e"
+    },
+    {
       "path": "docs/verification.md",
       "sha256": "cd67b149746029bb06840f6b66df809e7b9cf8dec84fa71f6d1b111ff921ade7"
     },
     {
+      "path": "docs/visual-evidence.json",
+      "sha256": "1b1998416309a4eafa2da6febfd07392b3902379f7febe56d5a4713aff0079d1"
+    },
+    {
       "path": "handbook/README.md",
-      "sha256": "82b698a17a1b37776e2cf1c738544db7706e0248aa903f3cdfc0f4108debbb26"
+      "sha256": "8913f3144a152364679a6390d366aa5650487ef87cfee8df8e20b4da286ac910"
     },
     {
       "path": "handbook/coding-and-collaboration.md",
@@ -110,6 +138,10 @@
       "sha256": "51e521ad9a652fda2d9bab4fbf452fc72acbd22e359ff132f2f51ff6cb292cbb"
     },
     {
+      "path": "handbook/decision-history.md",
+      "sha256": "d0b7575b7f821776e97240e332a702e8c1e1a97620e62e56041c32a3988cedeb"
+    },
+    {
       "path": "handbook/delivery.md",
       "sha256": "b761e2bb2579f3897b29e3ca7e0f4a4c16f229064dcb7bdb242f4ef7153bfee4"
     },
@@ -120,6 +152,10 @@
     {
       "path": "handbook/handoff-template.md",
       "sha256": "3146c171f8bf1069f811d52f8d40c00dbe9a76527cd0dd1784b4695e1faeadc3"
+    },
+    {
+      "path": "handbook/history-recovery.md",
+      "sha256": "908ca9617000c120631ff41e8b482200725415f804894cfe184b3c681cf308b5"
     },
     {
       "path": "handbook/illustrator-and-mcp.md",
@@ -134,8 +170,16 @@
       "sha256": "a49a4cd7d775262bb8cfdf035035d6d4658269d20e536d0b1e2e5dae1dfae546"
     },
     {
+      "path": "handbook/research-materials.md",
+      "sha256": "ee149b57e1b38a13719107007404b710b28fbfe729eae554c841f0b4e3f8e63a"
+    },
+    {
       "path": "handbook/research-methods.md",
       "sha256": "a08b851e35f9f4ad879fbfdce5ff5397787a1893738d4b88729a15c9959bd5c1"
+    },
+    {
+      "path": "handbook/source-index.md",
+      "sha256": "ff7502bd8cf86eeca9e3cfbd1c75b4064c735e7d8fb4e32b2fcf0cb399151779"
     },
     {
       "path": "handbook/svg-and-code-charts.md",
@@ -195,11 +239,11 @@
     },
     {
       "path": "standards/palette-library.md",
-      "sha256": "99b0255246dfe7a1089938b36dc9f67b25029dee3451e3a55b4ab2bed7e15c30"
+      "sha256": "cac2a96895e2994e76bbfd0b7ea828d5a56ac1ad83df6b4fdabb6963b2e26265"
     },
     {
       "path": "standards/visual-standard.md",
-      "sha256": "69460000187619fc0b0617c7338ba50a0fd07bba5c8e8430c9cb9fe75ad77c90"
+      "sha256": "f208a1bd14375f8cfa75a2b5a468d92dce972d97a86046fc0a2f209518b40439"
     },
     {
       "path": "templates/brief.md",
@@ -232,6 +276,10 @@
     {
       "path": "templates/project-coding.csv",
       "sha256": "b12ef7a26ffd7b60cb0e0610ab4cd359af6bb73f0d0ef462f98035649c303549"
+    },
+    {
+      "path": "templates/reuse-review.csv",
+      "sha256": "f3289990d8f99dcbd7fef49c343ce43abf3c4b8700c6f9ac2229f4454967308c"
     },
     {
       "path": "templates/review.md",
@@ -336,6 +384,10 @@
     {
       "path": "toolkit/assets/observations.example.csv",
       "sha256": "e8fa86b1c0b062add3e9cc20d1aefb8df4ed8648ca2a4a22548a83427b766b17"
+    },
+    {
+      "path": "toolkit/assets/observed-master-colors.json",
+      "sha256": "bcb1466f0667b129e6eba827c2715bd7d6a5f6103bb1cd8f7e411b02c4db5317"
     },
     {
       "path": "toolkit/assets/palette-atlas.svg",
@@ -492,6 +544,10 @@
     {
       "path": "tools/check_privacy.py",
       "sha256": "22a203bd02c8ad13d86bd0330aeda85cc36e3c9e90334d8b75693ab5fa8009ef"
+    },
+    {
+      "path": "tools/index_code.py",
+      "sha256": "3bf4b24368fe56918542e16f1e2db7607d0801b4a36b1e45edf6c31bcccf4d55"
     },
     {
       "path": "tools/verify_public_files.py",

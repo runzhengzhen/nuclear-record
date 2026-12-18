@@ -1,0 +1,135 @@
+[
+  {
+    "topic": "publishing",
+    "path": "toolkit/scripts/ocr_long_panel_tables.swift",
+    "public_sha256": "b7c0a0399e75bb29527c2bbca425a8fd2b1ac74eeec7c6c748d3961dad46f8f3",
+    "status": "requires_adapter_and_review"
+  },
+  {
+    "topic": "publishing",
+    "path": "toolkit/scripts/ocr_pdf.swift",
+    "public_sha256": "c3e61ef5158106722894a2a02977d61c6df9df9103acf314ff30e77906d374f6",
+    "status": "requires_adapter_and_review"
+  },
+  {
+    "topic": "document-review",
+    "path": "toolkit/helpers/document-review/revision_helpers_excerpt.py",
+    "public_sha256": "3db1a425bff45458f85324d1483c6cfc61ceea737a055f06e393d4d32c8976d0",
+    "status": "requires_adapter_and_review",
+    "extracted_functions": [
+      "default_props",
+      "delete_paragraph",
+      "node",
+      "replace",
+      "revision",
+      "run",
+      "serial",
+      "text"
+    ]
+  },
+  {
+    "topic": "chart-helpers",
+    "path": "toolkit/helpers/chart-helpers/color_helpers_excerpt.py",
+    "public_sha256": "8c5fba1865079cc5d445b6f38e8974eeb2ddd2797f44ae00fd4cf6b7e2d4d009",
+    "status": "requires_adapter_and_review",
+    "extracted_functions": [
+      "rgb",
+      "luminance"
+    ]
+  },
+  {
+    "topic": "chart-helpers",
+    "path": "toolkit/helpers/chart-helpers/layout_helpers_excerpt.jsxinc",
+    "public_sha256": "556dab0bd0d13c1a90bd9bdd8f58a3e490ae61e14c0f8b23525c730d12a48481",
+    "status": "requires_adapter_and_review",
+    "extracted_functions": [
+      "color",
+      "groupItems",
+      "jsonEncode",
+      "moveDown",
+      "setXY",
+      "signature"
+    ]
+  },
+  {
+    "topic": "chart-helpers",
+    "path": "toolkit/helpers/chart-helpers/branding_helpers_excerpt.jsxinc",
+    "public_sha256": "a77d14d3f67662b0eec028b8b08da100e1a10f910e23b2c2f0222fd781147699",
+    "status": "requires_adapter_and_review",
+    "extracted_functions": [
+      "nrAlignEditableText"
+    ]
+  },
+  {
+    "topic": "photoshop",
+    "path": "toolkit/scripts/photoshop_mcp.mjs",
+    "public_sha256": "8d7a52ff7ddeed19f20710e3d4940c5ffff8576467f5f148530a6d532e4b10db",
+    "status": "maintained_core"
+  },
+  {
+    "topic": "photoshop",
+    "path": "toolkit/scripts/photoshop_probe.jsx",
+    "public_sha256": "46932f73eb1f6b837023155159906fb55545e513122917a9d1386ae06b91a784",
+    "status": "maintained_core"
+  },
+  {
+    "topic": "photoshop",
+    "path": "toolkit/scripts/photoshop_compose.jsx",
+    "public_sha256": "f6c0b5b94a0a82ac1399b80405fbc86394fd2067172b398eeb487eb17803e0b4",
+    "status": "maintained_core"
+  },
+  {
+    "topic": "photoshop",
+    "path": "toolkit/scripts/photoshop_patches.py",
+    "public_sha256": "48ea5f9cbccd2ff0c5985879f41b3ad0d18f80fb0c10ffe47a45b374f1a99c84",
+    "status": "maintained_core"
+  },
+  {
+    "topic": "photoshop-delivery",
+    "path": "toolkit/scripts/layered_artwork.py",
+    "public_sha256": "3dad6161a6422b456fc92d75311a69115d0eaa41229a2dfe0378d0cfe1635c8f",
+    "status": "maintained_core"
+  },
+  {
+    "topic": "illustrator-review",
+    "path": "toolkit/scripts/inspect_illustrator.jsx",
+    "public_sha256": "6510cc36b877c324fcee870aba6ba9c1da56962ce5918f8d42728801076a1591",
+    "status": "maintained_core"
+  },
+  {
+    "topic": "illustrator-review",
+    "path": "toolkit/scripts/replace_illustrator_fonts.jsx",
+    "public_sha256": "a305c9eeb5d291e64305b983e72b8bf1b4237fe77794ba8bcbe61517ff5daf73",
+    "status": "maintained_core"
+  },
+  {
+    "topic": "delivery-overview",
+    "path": "toolkit/scripts/contact_sheet.py",
+    "public_sha256": "8bc71884db67172bc6a193595e00622316d2b899662302c8697fd0d579f359a8",
+    "status": "maintained_core"
+  },
+  {
+    "topic": "illustrator-existing-core",
+    "path": "toolkit/scripts/preflight_chart_job.py",
+    "public_sha256": "ebcb5eef21887460fab75e9f1118c0c47c5bf67e75d0042d2a63b645633ddf26",
+    "status": "maintained_core"
+  },
+  {
+    "topic": "illustrator-existing-core",
+    "path": "toolkit/scripts/import_svg_to_ai.jsx",
+    "public_sha256": "d47bfa9d68a7b18cc4db8acc859ac95881b158a647fefdf427e068784d4bd906",
+    "status": "maintained_core"
+  },
+  {
+    "topic": "illustrator-existing-core",
+    "path": "toolkit/scripts/export_ai_to_png.jsx",
+    "public_sha256": "65f344bbd2be5ade4f7d813ca6ae79eddb9a912bec3968e8f5149c4ab4934580",
+    "status": "maintained_core"
+  },
+  {
+    "topic": "illustrator-existing-core",
+    "path": "toolkit/scripts/run_illustrator_jsx.sh",
+    "public_sha256": "dfbb0a226b809dfc2509243f1a9aecda1c753fd5cce689e8107420cb1bac99a5",
+    "status": "maintained_core"
+  }
+]

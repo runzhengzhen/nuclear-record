@@ -6,6 +6,8 @@
 
 ![22 条配色方案](../toolkit/assets/palette-atlas.svg)
 
+[母版颜色清单](../toolkit/assets/observed-master-colors.json)另存原始对象色彩，用于精确核对；不把对象数量或排列顺序当作配色方案。
+
 ## 选择规则
 
 - 类别色区分类别，数量色阶表达大小，地图分段按实际阈值使用，不能相互替代。

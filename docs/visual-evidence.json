@@ -1,0 +1,76 @@
+{
+  "scope": "Reference types for typography, branding and watermark parameters; source assets are not redistributed.",
+  "reference_assets_and_implementation": [
+    {
+      "id": "standard-master",
+      "inspection": "Use the original master to check type hierarchy, canvas and brand objects.",
+      "redistributed": false
+    },
+    {
+      "id": "title-font-metadata",
+      "inspection": "Font name table: HYh1gj maps to 汉仪魏碑简; family HYWeiBeiJ.",
+      "redistributed": false
+    },
+    {
+      "id": "body-font-metadata",
+      "inspection": "Match the full PostScript name SourceHanSansSC-Normal, distinct from Regular.",
+      "redistributed": false
+    },
+    {
+      "id": "quantity-sample",
+      "inspection": "Reference for count encoding, typography and layout.",
+      "redistributed": false
+    },
+    {
+      "id": "proportion-sample",
+      "inspection": "Reference for proportion encoding, typography and layout.",
+      "redistributed": false
+    },
+    {
+      "id": "native-asset-structure",
+      "inspection": "Master structure: complete logo lockup; three watermark groups at 5%, child paths at 100%.",
+      "redistributed": false
+    },
+    {
+      "id": "proportional-layout",
+      "inspection": "Watermark scaled and positioned relative to the canvas.",
+      "redistributed": false
+    },
+    {
+      "id": "centered-layout",
+      "inspection": "Header composition and watermark clipping within the chart body.",
+      "redistributed": false
+    },
+    {
+      "id": "scatter-layout",
+      "inspection": "Scoped layout: 1.2% opacity, 33% scale, explicit center and clip.",
+      "redistributed": false
+    },
+    {
+      "id": "definitions-layout",
+      "inspection": "Scoped layout: 4% opacity and right-side data-region clip.",
+      "redistributed": false
+    },
+    {
+      "id": "editable-text-alignment",
+      "inspection": "Measure an outlined temporary copy, then move the editable original text.",
+      "redistributed": false
+    },
+    {
+      "id": "standalone-logo",
+      "inspection": "Check that the selected object includes the full lockup; do not copy hidden content.",
+      "redistributed": false
+    }
+  ],
+  "corrections": [
+    "HYh1gj is 汉仪魏碑简, not 汉仪楷体简.",
+    "Watermark 5% is the master value; scoped variants use 1.2% and 4%.",
+    "SourceHanSansSC-Normal and SourceHanSansSC-Regular have different PostScript names."
+  ],
+  "raw_conversations_and_brand_assets_published": false,
+  "validation_requirements": [
+    "Inspect actual fonts, logo components and parent/child opacity in the output.",
+    "Validate application behavior on the target installation.",
+    "Compare the editable source and final-size preview."
+  ]
+}

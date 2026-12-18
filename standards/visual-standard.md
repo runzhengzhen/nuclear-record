@@ -58,6 +58,8 @@
 
 ## 色彩
 
+[母版颜色清单](../toolkit/assets/observed-master-colors.json)保留原色彩数值与色彩空间，用于核对对象，不按记录顺序分配类别。素材说明见项目 `docs/evidence-sources.json`。
+
 完整配色入口见 [色卡库](palette-library.md)。其中区分参考色卡、类别方案、数量编码和可选配色；本节及五档数量文件不代表只有这些方案。
 
 `toolkit/assets/palettes.json` 保存已核实的两组 1–5 数量色阶，详见[配色与版式规则](approved-preferences.md)。展览形式数量图中，常设展用玫瑰色、专题展用灰蓝色，不调换两组含义。其他领域比较的“蓝=考古、粉=博物馆”只在其类别语义下使用。

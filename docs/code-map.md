@@ -49,3 +49,5 @@
 | [Word 修订](../toolkit/helpers/document-review/revision_helpers_excerpt.py) | 构造纯文本段落的修订标记；需要 `lxml` 与 DOCX 适配，见[限制与检查](../handbook/writing-and-review.md#用代码处理-word-修订) |
 
 函数片段由调用者提供输入和上下文，不会自动扫描材料或改写文件。安装独立 Skill 包时，辅助代码一同保留。
+
+完整函数清单见[代码索引](code-index.json)，公开源码指纹见[源码清单](source-catalog.json)。维护和复用方法见[源码复用说明](reuse-review.md)，公开范围见[发布边界](publication-scope.md)。

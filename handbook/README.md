@@ -12,3 +12,5 @@
 | 和同事接着做 | [协作与交付](collaboration-playbook.md) | [版本与图集](versions-and-delivery.md) · [交付检查](delivery.md) · [交接模板](handoff-template.md) |
 
 具体任务使用自己的当前稿与数据，原件保留，输出另存版本。
+
+维护或接续资料时，可按需要查看[规范选择](decision-history.md)、[资料接入](research-materials.md)、[旧工程复查方法](history-recovery.md)与[方法来源](source-index.md)。
