@@ -20,9 +20,11 @@
 
 ## 🚀 快速开始
 
-打开 **Codex、WorkBuddy 等 Agent**，把这句话发给它：
+打开 **Codex、WorkBuddy 等 Agent**，点击下面文本框右上角的复制按钮，把这句话粘贴给它：
 
-> 我想用核真录：https://github.com/runzhengzhen/nuclear-record 。请先读项目说明，带我做一次。我不懂代码，每次只教我一步，能替我操作的请直接完成。
+```text
+我想用核真录：https://github.com/runzhengzhen/nuclear-record 。请先读项目说明，带我做一次。我不懂代码，每次只教我一步，能替我操作的请直接完成。
+```
 
 从手头的一件事开始就行：“帮我核对这段话的出处”“按批注改这段稿子”，或“用示例数据带我做一张图”。先得到一个能检查的结果，再跟着 Agent 补材料、看结果、学会下一步。无需先学 Git 或命令行。
 
@@ -36,20 +38,43 @@
 
 [示例数据](toolkit/assets/chart-data.example.csv) · [可编辑 SVG 数据层](docs/assets/example-chart.svg) · [视觉规范](standards/visual-standard.md)
 
-<details>
-<summary>自行下载与运行</summary>
+### 💻 自行下载与运行
+
+只想查方法或用一张表格，可以直接打开[工作手册](handbook/README.md)与[模板目录](templates/)。需要在自己的电脑上运行工具，再下载项目：
 
 ```bash
 git clone https://github.com/runzhengzhen/nuclear-record.git
 cd nuclear-record
-python3 nr.py new ../my-story --title "我的选题"
 ```
 
-也可以[下载 ZIP](https://github.com/runzhengzhen/nuclear-record/archive/refs/heads/main.zip)。核心命令需要 **Python 3.10+**，无需第三方库；离线图片合成另需 Pillow，Adobe 接口按需配置。
+也可以[下载 ZIP](https://github.com/runzhengzhen/nuclear-record/archive/refs/heads/main.zip)，解压后进入项目文件夹。核心命令需要 **Python 3.10+**，使用 Python 标准库，无需先安装 Adobe 软件或配置 AI。
 
-[命令行](docs/cli.md) · [工具与环境](docs/code-map.md) · [Skill 接口](skills/nuclear-record-workflow/SKILL.md)
+### 📂 新建选题并查看进度
 
-</details>
+建立一个选题，并查看已记录的状态：
+
+```bash
+python3 nr.py new ../my-story --title "我的选题"
+python3 nr.py status ../my-story
+```
+
+仓库旁会生成独立的 `my-story` 文件夹，放好资料、数据、稿件、图表和交付目录，以及空白模板。接下来填写[选题简报](templates/brief.md)，已有选题可以从[当前稿与交接记录](handbook/project-lifecycle.md)继续。
+
+### 🎨 用示例数据生成 SVG
+
+用示例数据生成可编辑的 SVG 数据层：
+
+```bash
+python3 nr.py chart \
+  --data toolkit/assets/chart-data.example.csv \
+  --output ../first-chart.svg \
+  --title "虚构示例：两家机构的分段项数" \
+  --source-note "来源：仓库内虚构示例数据，仅用于演示工具。"
+```
+
+输出位于仓库旁的 `first-chart.svg`。这是数据层草图；上面的完整展示图是在同一组数据基础上按规范完成的。该命令支持“常设展／专题展”两组、1–5 的整数。其他图形可让 Agent 直接编写 SVG；要做规范成图，还需准备字体、原版 Logo 与水印。已有输出不会被覆盖。
+
+[完整命令](docs/cli.md) · [SVG 与代码制图](handbook/svg-and-code-charts.md) · [运行条件](docs/code-map.md) · [Skill 接口](skills/nuclear-record-workflow/SKILL.md)
 
 ## 🧰 能做什么
 
