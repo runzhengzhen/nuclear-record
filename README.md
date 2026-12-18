@@ -18,7 +18,7 @@
 
 可以直接阅读手册、使用模板，也可以把项目交给 Agent。**做图支持直接编写 SVG 和离线合成，不必先安装 Adobe。**
 
-[快速开始](#-快速开始) · [能做什么](#-能做什么) · [报道案例](#-报道案例) · [参与改进](#-参与改进) · [工作手册](handbook/README.md)
+[快速开始](#-快速开始) · [愿景](#-愿景) · [能做什么](#-能做什么) · [报道案例](#-报道案例) · [参与改进](#-参与改进) · [工作手册](handbook/README.md)
 
 ## 🚀 快速开始
 
@@ -78,6 +78,12 @@ python3 nr.py chart \
 
 [完整命令](docs/cli.md) · [SVG 与代码制图](handbook/svg-and-code-charts.md) · [运行条件](docs/code-map.md) · [Skill 接口](skills/nuclear-record-workflow/SKILL.md)
 
+## 🌱 愿景
+
+我希望有一天，媒体人、记者们也能够像工程师使用 GitHub 管理项目一样，管理自己的案头工作、管理自己的信源，和自己的同事协作。
+
+随着 Agent 的普及，我相信这一天终会到来。我终将见证媒体真正系统性变革的一天。
+
 ## 🧰 能做什么
 
 | 工作 | 方法与工具 |
@@ -119,11 +125,6 @@ python3 nr.py chart \
 
 [贡献说明](CONTRIBUTING.md) · [行为准则](CODE_OF_CONDUCT.md) · [安全政策](SECURITY.md) · [检查方法](docs/verification.md) · [项目动态](https://github.com/runzhengzhen/nuclear-record/activity)
 
-## 🌱 愿景
-
-我希望有一天，媒体人、记者们也能够像工程师使用 GitHub 管理项目一样，管理自己的案头工作、管理自己的信源，和自己的同事协作。
-
-随着 Agent 的普及，我相信这一天终会到来。我终将见证媒体真正系统性变革的一天。
 
 ---
 

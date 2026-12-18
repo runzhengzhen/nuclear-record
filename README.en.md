@@ -18,7 +18,7 @@ Nuclear Record (核真录) is an **AI-assisted toolkit for fact-checking and dat
 
 Read the guides, use the templates, or ask an AI agent to work through the project with you. **You can create SVG charts directly or compose images locally without installing Adobe software.**
 
-[Quick start](#-quick-start) · [What you can do](#-what-you-can-do) · [Reporting in practice](#-reporting-in-practice) · [Contribute](#-contribute) · [Handbook](handbook/README.md)
+[Quick start](#-quick-start) · [Vision](#-vision) · [What you can do](#-what-you-can-do) · [Reporting in practice](#-reporting-in-practice) · [Contribute](#-contribute) · [Handbook](handbook/README.md)
 
 This introduction, the [agent getting-started guide](handbook/getting-started-with-ai.en.md), [CLI guide](docs/cli.en.md) and [palette guide](standards/palette-library.en.md) are available in English. The remaining guides, templates, chart labels and CLI messages are currently in Chinese; your agent can translate and explain them as you work.
 
@@ -76,6 +76,12 @@ The output is `first-chart.svg`, next to the repository. It is an editable data-
 
 [CLI guide](docs/cli.en.md) · [SVG and code-based charts](handbook/svg-and-code-charts.md) · [Tools and requirements](docs/code-map.md) · [Agent skill](skills/nuclear-record-workflow/SKILL.md)
 
+## 🌱 Vision
+
+I hope that one day, journalists and other media professionals will use GitHub to organize their research, manage their sources and collaborate with colleagues, just as engineers use it to manage projects.
+
+As AI agents become more widely used, I believe that day will come. I believe I will live to see a fundamental transformation in how journalism works.
+
 ## 🧰 What you can do
 
 | Task | Methods and tools |
@@ -117,11 +123,6 @@ Keep real drafts, confidential sources and interview material in separate worksp
 
 [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Security policy](SECURITY.md) · [Verification](docs/verification.md) · [Project activity](https://github.com/runzhengzhen/nuclear-record/activity)
 
-## 🌱 Vision
-
-I hope that one day, journalists and other media professionals will use GitHub to organize their research, manage their sources and collaborate with colleagues, just as engineers use it to manage projects.
-
-As AI agents become more widely used, I believe that day will come. I believe I will live to see a fundamental transformation in how journalism works.
 
 ---
 
