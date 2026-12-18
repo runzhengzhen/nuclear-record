@@ -65,7 +65,7 @@ python3 nr.py new ../my-story --title "我的选题"
 
 ## 报道案例
 
-### [从家门口到登机口要花多少时间？25所机场便利度分析](https://mp.weixin.qq.com/s?__biz=MzI5NTkwOTU0Ng==&mid=2247495251&idx=1&sn=df4c5ec61cb68ba2f5c4178b1671410c&chksm=ed3c248bfd719681baefa8555fd8c26f9ccb17d900a6f8a01577591137a679946cb8edcfa72b#rd)
+### ① [从家门口到登机口要花多少时间？25所机场便利度分析](https://mp.weixin.qq.com/s?__biz=MzI5NTkwOTU0Ng==&mid=2247495251&idx=1&sn=df4c5ec61cb68ba2f5c4178b1671410c&chksm=ed3c248bfd719681baefa8555fd8c26f9ccb17d900a6f8a01577591137a679946cb8edcfa72b#rd)
 
 报道以 25 座机场为样本，从中心城区火车站出发，比较公共交通、打车与自驾的时间和费用，再看通过安检后走到登机口需要多久。
 
