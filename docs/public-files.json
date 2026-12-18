@@ -23,7 +23,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "6b62e3b8e0fdf0a1367675c7ff9a13ad654434bd8b1a8db897f356089d095428"
+      "sha256": "e043c82f7038d38008c0c5ded8e55079b9c8ce510e93cd43acfddba32cc6d07b"
     },
     {
       "path": "TOOLING.md",
@@ -31,7 +31,11 @@
     },
     {
       "path": "docs/assets/README.md",
-      "sha256": "d21c5ed0e45dcd73dd926c76377fe2c3f2788b55a8caccbe971fd8a50f01bf96"
+      "sha256": "20305198ab79e2819cd9f02bf60dd6f5dc1b1de4556599656f2df81daa834448"
+    },
+    {
+      "path": "docs/assets/example-chart.svg",
+      "sha256": "ffb8d7a88970cfd9a52b45bf19ccaafa9cb5a37ca0a64907e40dc43a1d026e2f"
     },
     {
       "path": "docs/assets/nuclear-record-hero.png",
