@@ -1,0 +1,15 @@
+{
+  "example_notice": "Fictional input and coordinates; use only for explicitly allowed illustration/retouch work.",
+  "source_image": "./input/base.png",
+  "patches": [
+    {
+      "donor_box_px": [0, 0, 100, 100],
+      "target_box_px": [100, 0, 200, 100],
+      "polygon_px": [[100, 0], [200, 0], [200, 100], [100, 100]],
+      "mirror": false,
+      "feather_px": 4,
+      "output_png": "./output/overlay.png"
+    }
+  ],
+  "output_preview": "./output/local-composite-preview.png"
+}

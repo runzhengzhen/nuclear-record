@@ -1,0 +1,16 @@
+{
+  "_note": "虚构选图；用本轮自有预览和合法字体，颜色按本轮规范选择。选图理由只写入本地清单，不印在图上。",
+  "columns": 2,
+  "cell_width": 600,
+  "cell_height": 800,
+  "padding": 20,
+  "label_height": 60,
+  "font_path": "local-font.ttf",
+  "font_size": 24,
+  "background": "#FFFFFF",
+  "text_color": "#222222",
+  "images": [
+    {"path": "local-preview-a.png", "label": "示例 A", "reason": "虚构：呈现总体分布"},
+    {"path": "local-preview-b.png", "label": "示例 B", "reason": "虚构：补充不同维度"}
+  ]
+}

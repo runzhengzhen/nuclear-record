@@ -1,0 +1,7 @@
+{
+  "_note": "虚构路径；报告含实际图中文字，应保存在本地。使用现有 JSX runner。",
+  "input_ai": "local-chart.ai",
+  "output_report": "new-object-report.json",
+  "include_installed_fonts": true,
+  "allow_overwrite": false
+}

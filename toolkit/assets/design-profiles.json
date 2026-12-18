@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "purpose": "Historical design parameters and source observations; choose the applicable profile for each chart. Not an automatic renderer or institutional release.",
+  "units": {
+    "sizes": "pt",
+    "illustrator_opacity": "percent, 0..100",
+    "svg_opacity": "fraction, 0..1",
+    "position": "top-left origin, positive y down unless stated otherwise"
+  },
+  "fonts": {
+    "title": {
+      "family_zh": "汉仪魏碑简",
+      "family_en": "HYWeiBeiJ",
+      "postscript_name": "HYh1gj",
+      "evidence": "title-font-metadata"
+    },
+    "body": {
+      "family_zh": "思源黑体 Normal",
+      "postscript_name": "SourceHanSansSC-Normal",
+      "do_not_silently_replace_with": [
+        "SourceHanSansSC-Regular",
+        "SourceHanSansTC-Normal"
+      ],
+      "evidence": "body-font-metadata"
+    },
+    "historical_numeric_sample": {
+      "postscript_name": "HYc1gj",
+      "family_zh": null,
+      "family_status": "not verified in this review",
+      "size_pt": 25,
+      "scope": "quantity and proportion mature samples only",
+      "evidence": "quantity-sample"
+    },
+    "historical_kaiti_request": {
+      "date": "2026-10-14",
+      "family_zh": "汉仪楷体简",
+      "postscript_name": null,
+      "scope": "local missing-font repair request; HYh1gj is not a verified mapping for this family",
+      "evidence": "historical-font-request"
+    }
+  },
+  "base_typography": {
+    "main_title_pt": [
+      42,
+      50
+    ],
+    "secondary_title_pt": 40,
+    "tertiary_title_pt": 32,
+    "body_legend_annotation_pt": [
+      24,
+      32
+    ],
+    "source_size": "same as chosen body size",
+    "source_color": "lighter than body",
+    "evidence": "standard-master"
+  },
+  "master_canvas_pt": {
+    "width": 1000,
+    "height": 1600,
+    "scope": "reference sheet, not universal output size"
+  },
+  "logo": {
+    "source_layer": "顶部logo",
+    "components": [
+      "eye symbol",
+      "outlined wordmark with flanking dashes"
+    ],
+    "observed_direct_child_items": 23,
+    "item_count_is_universal_gate": false,
+    "scope": "complete lockup in inspected standard AI",
+    "evidence": "native-asset-structure"
+  },
+  "watermark_profiles": [
+    {
+      "id": "standard-master",
+      "status": "observed master objects",
+      "source_layer": "水印",
+      "outer_group_count": 3,
+      "group_opacity_percent": 5,
+      "child_path_opacity_percent": 100,
+      "evidence": "native-asset-structure"
+    },
+    {
+      "id": "museum-20261024",
+      "status": "historical implementation",
+      "group_opacity_percent": 5,
+      "width_fraction_of_canvas": 0.85,
+      "left_fraction_of_canvas": 0.075,
+      "top_fraction_of_canvas_height": 0.31,
+      "source": "one original watermark group",
+      "evidence": "museum-render-20261024"
+    },
+    {
+      "id": "centered-20261114",
+      "status": "historical implementation",
+      "opacity": "preserve source group opacity",
+      "clip": "body area measured separately for each chart",
+      "evidence": "centered-layout-20261114"
+    },
+    {
+      "id": "scatter-refined-20261204",
+      "status": "historical implementation, not a universal user approval",
+      "group_opacity_percent": 1.2,
+      "resize_percent_of_input": 33,
+      "center_pt": [
+        755,
+        820
+      ],
+      "clip_xywh_pt": [
+        145,
+        350,
+        840,
+        600
+      ],
+      "reference_canvas_pt": [
+        1960,
+        1184
+      ],
+      "evidence": "scatter-layout-20261204"
+    },
+    {
+      "id": "theme-definitions-20261205",
+      "status": "historical implementation, not a universal user approval",
+      "group_opacity_percent": 4,
+      "resize_percent_of_input": 100,
+      "center_pt": [
+        1090,
+        825
+      ],
+      "clip_xywh_pt": [
+        705,
+        285,
+        872,
+        1095
+      ],
+      "reference_canvas_pt": [
+        1667,
+        1600
+      ],
+      "evidence": "definitions-layout-20261205"
+    }
+  ],
+  "opacity_caution": "Nested group opacities multiply. Do not add a 5% parent to a source group already at 5%.",
+  "layer_order_bottom_to_top": [
+    "background",
+    "watermark",
+    "data shapes and editable text",
+    "heading, logo and external sources"
+  ],
+  "assets_redistributed": false
+}

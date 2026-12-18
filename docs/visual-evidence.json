@@ -1,0 +1,96 @@
+{
+  "review_date": "2026-12-09",
+  "scope": "Reference types and validation boundaries for public typography, branding and watermark methods; private-source fingerprints are retained locally.",
+  "reference_assets_and_implementation": [
+    {
+      "id": "standard-master",
+      "basename": "核真录制图规范.ai",
+      "inspection": "PDF-compatible text and page extraction; rendered preview visually checked; no new native Illustrator run",
+      "redistributed": false
+    },
+    {
+      "id": "title-font-metadata",
+      "basename": "标题——汉仪魏碑简.ttf",
+      "inspection": "Read name table IDs 1, 2, 4 and 6; HYh1gj maps to 汉仪魏碑简",
+      "redistributed": false
+    },
+    {
+      "id": "body-font-metadata",
+      "basename": "SourceHanSansSC-Normal.otf",
+      "inspection": "Read name table; compared distinct Regular font PostScript name",
+      "redistributed": false
+    },
+    {
+      "id": "quantity-sample",
+      "basename": "简单的数量图 样图.ai",
+      "inspection": "PDF font/text extraction and rendered preview visually checked",
+      "redistributed": false
+    },
+    {
+      "id": "proportion-sample",
+      "basename": "简单的比例图样图.ai",
+      "inspection": "PDF font/text extraction and rendered preview visually checked",
+      "redistributed": false
+    },
+    {
+      "id": "native-asset-structure",
+      "basename": "asset_structure.txt",
+      "inspection": "Read historical native object audit: three watermark groups at 5%, children 100%, complete lockup 23 direct children",
+      "redistributed": false
+    },
+    {
+      "id": "museum-render-20261024",
+      "basename": "render.jsx",
+      "inspection": "Read implementation without execution; watermark width, position and opacity",
+      "redistributed": false
+    },
+    {
+      "id": "centered-layout-20261114",
+      "basename": "layout-common.jsx",
+      "inspection": "Read implementation without execution; watermark clipping and complete header composition",
+      "redistributed": false
+    },
+    {
+      "id": "scatter-layout-20261204",
+      "basename": "build_layout.py",
+      "inspection": "Read implementation without execution; opacity 1.2, resize 33, center and clip",
+      "redistributed": false
+    },
+    {
+      "id": "definitions-layout-20261205",
+      "basename": "build_chart.py",
+      "inspection": "Read implementation without execution; opacity 4, right-side clip",
+      "redistributed": false
+    },
+    {
+      "id": "editable-text-alignment",
+      "basename": "create_chart.jsx",
+      "inspection": "Read implementation without execution; outline temporary duplicate, measure bounds, move original text",
+      "redistributed": false
+    },
+    {
+      "id": "standalone-logo",
+      "basename": "核真录logo.ai",
+      "inspection": "Rendered PDF-compatible preview visually checked: eye symbol alone; hidden content checked using historical native object audit.",
+      "redistributed": false
+    }
+  ],
+  "current_application_validation": {
+    "illustrator_launched": false,
+    "new_chart_rendered": false,
+    "reference_previews_checked": [
+      "standard-master",
+      "quantity-sample",
+      "proportion-sample",
+      "standalone-logo"
+    ],
+    "font_metadata_checked": true,
+    "historical_object_audits_reused": true
+  },
+  "corrections": [
+    "HYh1gj is 汉仪魏碑简; old assistant called it 汉仪楷体简 incorrectly.",
+    "Watermark 5% is the inspected master value; later scoped implementations used 1.2% and 4%.",
+    "SourceHanSansSC-Normal and SourceHanSansSC-Regular have different PostScript names."
+  ],
+  "raw_conversations_and_brand_assets_published": false
+}

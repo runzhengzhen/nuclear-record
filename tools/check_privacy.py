@@ -1,0 +1,70 @@
+"""Conservative text checks for a public tree; results never print matched values.
+
+This is a release aid, not proof that content or Git history is safe to publish.
+Run verify_public_files.py as well, then review meaning and historical exposure.
+"""
+import argparse
+import json
+import re
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[1]
+RULES = {
+    "personal_home_path": re.compile(r"/(?:Users|home)/[A-Za-z0-9_][A-Za-z0-9_.-]*(?:/|\b)"),
+    "credential": re.compile(r"(?:gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|sk-[A-Za-z0-9_-]{20,}|AKIA[A-Z0-9]{16}|-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----)"),
+    "private_inventory": re.compile(r'"(?:private_audit_artifact_sha256|record_sha256|original_sha256s?|historical_audit_sha256|source_bytes_at_capture|wechat_message_rows|projection_threads_at_transaction)"\s*:'),
+    "personal_contact": re.compile(r"(?<![\w.+-])([\w.+-]+)@([\w-]+(?:\.[\w-]+)+)"),
+    "phone_candidate": re.compile(r"(?<![\w])(?:\+86[- ]?)?1[3-9]\d{9}(?![\w])"),
+    "private_chat_id": re.compile(r"\bwxid_[A-Za-z0-9_-]{6,}\b"),
+}
+TEXT_SUFFIXES = {".md", ".json", ".py", ".jsx", ".jsxinc", ".swift", ".sh", ".cjs", ".mjs", ".yaml", ".yml", ".csv", ".svg", ".txt"}
+
+
+def scan_text(text):
+    findings = []
+    for rule, pattern in RULES.items():
+        for match in pattern.finditer(text):
+            if rule == "personal_contact":
+                domain = match.group(2).lower()
+                if domain in {"example.com", "example.org", "example.net"} or domain.endswith(".example"):
+                    continue
+            findings.append({"rule": rule, "line": text.count("\n", 0, match.start()) + 1})
+    return findings
+
+
+def scan_tree(root):
+    root = Path(root)
+    findings = []
+    for path in sorted(root.rglob("*")):
+        relative = path.relative_to(root)
+        if any(part in {".git", "__pycache__", "node_modules", ".venv"} for part in relative.parts):
+            continue
+        if path.is_symlink():
+            findings.append({"path": relative.as_posix(), "rule": "symlink_requires_review"})
+            continue
+        if not path.is_file():
+            continue
+        if path.suffix not in TEXT_SUFFIXES and path.name not in {"LICENSE", "NOTICE", ".gitignore"}:
+            findings.append({"path": relative.as_posix(), "rule": "unreviewed_file_type"})
+            continue
+        try:
+            text = path.read_text(encoding="utf-8")
+        except (UnicodeDecodeError, OSError):
+            findings.append({"path": relative.as_posix(), "rule": "unreadable_text"})
+            continue
+        findings.extend({"path": relative.as_posix(), **finding} for finding in scan_text(text))
+    return findings
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--root", type=Path, default=ROOT)
+    args = parser.parse_args()
+    findings = scan_tree(args.root)
+    print(json.dumps({"scope": "current files only; no Git history or remote cache", "findings": findings}, ensure_ascii=False, indent=2))
+    return 1 if findings else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

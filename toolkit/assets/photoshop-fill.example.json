@@ -1,0 +1,15 @@
+{
+  "example_notice": "Fictional selection only; content-aware fill changes image content and requires visual review.",
+  "base_image": "./input/illustration.png",
+  "patches": [],
+  "fill_regions": [
+    {
+      "layer_name": "Local content-aware edit",
+      "polygon_px": [[10, 10], [50, 10], [50, 50], [10, 50]],
+      "expand_px": 4,
+      "feather_px": 2
+    }
+  ],
+  "output_psd": "./output/illustration-v1.psd",
+  "output_png": "./output/illustration-v1.png"
+}

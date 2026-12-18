@@ -1,0 +1,107 @@
+{
+  "review_date": "2026-12-09",
+  "sources": [
+    {
+      "id": "reference-dunhuang",
+      "kind": "recovered_reference_image",
+      "label": "2026-11-13 用户提供的敦煌壁画风配色卡；从既有会话工具返回图像恢复。原图署名：小蒙的代码美学。"
+    },
+    {
+      "id": "reference-pastel-six",
+      "kind": "recovered_user_image",
+      "label": "2026-11-13 用户明确指定的六色参考图；图上标注 Microbiome 及 DOI 10.1186/s40168-026-02356-2。"
+    },
+    {
+      "id": "reference-six-implementation",
+      "kind": "recovered_script_from_session",
+      "label": "2026-11-13 revise_palette_borders.py：指定六色与独立浅灰的实际应用。",
+      "lines": [
+        8,
+        8
+      ]
+    },
+    {
+      "id": "native-cmyk-pair",
+      "kind": "historical_script",
+      "label": "2026-10-24 render.jsx 的成熟样图原始蓝粉颜色。",
+      "lines": [
+        8,
+        8
+      ]
+    },
+    {
+      "id": "november-redesign",
+      "kind": "recovered_script_from_session",
+      "label": "2026-11-13 build_redesign.py 的历史执行输入；只恢复到私有复查目录，未重跑。"
+    },
+    {
+      "id": "november-publication",
+      "kind": "recovered_script_from_session",
+      "label": "2026-11-13 refine_for_publication.py 的历史执行输入；未重跑。",
+      "lines": [
+        23,
+        23
+      ]
+    },
+    {
+      "id": "confirmed-count-palettes",
+      "kind": "published_palette",
+      "label": "2026-11-19 双组数量色阶及原制作核对记录；用户明确按每个分段项数选择深浅。"
+    },
+    {
+      "id": "script-build_visuals",
+      "kind": "historical_script",
+      "label": "build_visuals.py 中的原配色常量；未重跑旧分析。"
+    },
+    {
+      "id": "script-build_second_order_current",
+      "kind": "historical_script",
+      "label": "build_second_order_current.py 中的原配色常量；未重跑旧分析。"
+    },
+    {
+      "id": "script-render_chart16_pil",
+      "kind": "historical_script",
+      "label": "render_chart16_pil.py 中的原配色常量；未重跑旧分析。"
+    },
+    {
+      "id": "script-build_term_penetration",
+      "kind": "historical_script",
+      "label": "build_term_penetration.py 中的原配色常量；未重跑旧分析。"
+    },
+    {
+      "id": "script-render_frequency_pil",
+      "kind": "historical_script",
+      "label": "render_frequency_pil.py 中的原配色常量；未重跑旧分析。"
+    },
+    {
+      "id": "script-build_term_lifespan_quadrant",
+      "kind": "historical_script",
+      "label": "build_term_lifespan_quadrant.py 中的原配色常量；未重跑旧分析。"
+    },
+    {
+      "id": "script-render_chart55_pil",
+      "kind": "historical_script",
+      "label": "render_chart55_pil.py 中的原配色常量；未重跑旧分析。"
+    },
+    {
+      "id": "script-build_vocab_structure",
+      "kind": "historical_script",
+      "label": "build_vocab_structure.py 中的原配色常量；未重跑旧分析。"
+    },
+    {
+      "id": "script-build_complexity_visual",
+      "kind": "historical_script",
+      "label": "build_complexity_visual.py 中的原配色常量；未重跑旧分析。"
+    },
+    {
+      "id": "scatter-december",
+      "kind": "historical_script",
+      "label": "2026-12-04 散点精修版 build_layout.py；用户要求保持此前配色风格，具体色值来自实现。",
+      "lines": [
+        5,
+        5
+      ]
+    }
+  ],
+  "privacy": "只发布色彩参数、来源类别、适用范围和必要署名；原图、原聊天、私人来源文件指纹和整套研究脚本仅留本地。"
+}

@@ -1,0 +1,435 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-09",
+  "count": 22,
+  "counting_rule": "22 条具名配色记录，含不同用途和历史版本；不宣称是 22 套用户定稿，不按每个对象颜色或每个微调重复计数。",
+  "default_policy": "本库不会改变当前图表默认颜色；按当前稿、图例语义和最新用户决定选择。",
+  "palettes": [
+    {
+      "id": "dunhuang-reference",
+      "name": "敦煌壁画六色参考",
+      "color_space": "RGB",
+      "colors": [
+        "#497987",
+        "#184D77",
+        "#E1BD89",
+        "#D48448",
+        "#858D7E",
+        "#BE4A36"
+      ],
+      "status": "user_reference_not_final",
+      "scope": "参考色卡；先前机械套色版本被用户要求继续改进。",
+      "evidence": [
+        "reference-dunhuang"
+      ],
+      "note": "按原图印出的 HEX 与 RGB 抄录；保留参考，不恢复成全套图的默认定稿。"
+    },
+    {
+      "id": "pastel-six",
+      "name": "期刊参考浅色六色",
+      "color_space": "RGB",
+      "colors": [
+        "#F9EBA7",
+        "#FBD6BE",
+        "#F6C0CE",
+        "#CAC0E3",
+        "#ABDAEC",
+        "#97D1A0"
+      ],
+      "status": "user_selected_for_chart",
+      "scope": "特定类型结构图的六个具体类别。",
+      "evidence": [
+        "reference-pastel-six",
+        "reference-six-implementation"
+      ],
+      "note": "按参考图片从左到右记录。此顺序不等于全部图的通用类别映射；原图的独立其他类使用 #D8DCE2。",
+      "auxiliary_colors": {
+        "other": "#D8DCE2"
+      }
+    },
+    {
+      "id": "native-cmyk-pair",
+      "name": "成熟样图原始 CMYK 蓝粉",
+      "color_space": "CMYK",
+      "colors": [
+        {
+          "role": "blue",
+          "cmyk": [
+            87.5120163,
+            69.2561209,
+            25.8060575,
+            0
+          ]
+        },
+        {
+          "role": "pink",
+          "cmyk": [
+            4.19317894,
+            43.5767144,
+            18.1490794,
+            0
+          ]
+        }
+      ],
+      "status": "historical_implementation",
+      "scope": "当轮文博规范制作的蓝粉比较色。",
+      "evidence": [
+        "native-cmyk-pair"
+      ],
+      "note": "不以无 ICC 的公式换算冒充精确 RGB；与后续 RGB 蓝粉版本分别保存。"
+    },
+    {
+      "id": "redesign-blue-pink",
+      "name": "重排版 RGB 蓝粉与强调色",
+      "color_space": "RGB",
+      "colors": [
+        "#456696",
+        "#E9A0AC",
+        "#BD7088"
+      ],
+      "status": "historical_implementation",
+      "scope": "11 月重排版的比较图及强调色。",
+      "evidence": [
+        "november-redesign"
+      ],
+      "note": "三色角色不同；不是三档数量色阶。"
+    },
+    {
+      "id": "map-rose-five",
+      "name": "地理分布玫瑰五档",
+      "color_space": "RGB",
+      "colors": [
+        "#F8E7EB",
+        "#EDC4CF",
+        "#DCA1B3",
+        "#BD7088",
+        "#884359"
+      ],
+      "status": "historical_implementation",
+      "scope": "博物馆展览地理分布的历史分段填色。",
+      "evidence": [
+        "november-redesign"
+      ],
+      "note": "按原地图分段使用，未恢复通用阈值；不是后来 1—5 项的常设展色阶。",
+      "auxiliary_colors": {
+        "zero_or_unselected": "#E3E5E8"
+      }
+    },
+    {
+      "id": "map-blue-five",
+      "name": "省域地图灰蓝五档",
+      "color_space": "RGB",
+      "colors": [
+        "#E7EDF5",
+        "#BECDE2",
+        "#93ACCB",
+        "#6786AF",
+        "#456696"
+      ],
+      "status": "historical_implementation",
+      "scope": "考古类博物馆省域分布历史分段填色。",
+      "evidence": [
+        "november-redesign"
+      ],
+      "note": "分段随原图定义；不能直接套用 1—5 项数量刻度。",
+      "auxiliary_colors": {
+        "zero_or_unselected": "#E3E5E8"
+      }
+    },
+    {
+      "id": "type-seven-redesign",
+      "name": "类型结构七色·重排版",
+      "color_space": "RGB",
+      "colors": [
+        "#456696",
+        "#BD7088",
+        "#C3AC80",
+        "#879D7C",
+        "#83A6B1",
+        "#B47A60",
+        "#CFD4DB"
+      ],
+      "status": "historical_superseded_for_reference_six",
+      "scope": "六色色卡修订前的类型结构版本。",
+      "evidence": [
+        "november-redesign"
+      ],
+      "note": "保留历史次序，不发布真实类别表；不能覆盖后来的指定六色。"
+    },
+    {
+      "id": "type-seven-publication",
+      "name": "类型结构七色·精修版",
+      "color_space": "RGB",
+      "colors": [
+        "#456696",
+        "#BD7088",
+        "#B59A6D",
+        "#788F6C",
+        "#749AA7",
+        "#AA6D54",
+        "#B7BDC5"
+      ],
+      "status": "historical_superseded_for_reference_six",
+      "scope": "后续精修版的类别基色。",
+      "evidence": [
+        "november-publication"
+      ],
+      "note": "历史代码还按数值用 OKLab 生成深浅；这七个基色不代表每个条段的最终填色。"
+    },
+    {
+      "id": "permanent-count-five",
+      "name": "常设展数量五档",
+      "color_space": "RGB",
+      "colors": [
+        "#EBBCC9",
+        "#D59FAC",
+        "#BE8295",
+        "#A7657B",
+        "#914860"
+      ],
+      "status": "user_encoding_with_historical_palette",
+      "scope": "每个分段项数 1—5，共同刻度，多深少浅。",
+      "evidence": [
+        "confirmed-count-palettes"
+      ],
+      "note": "用户确认编码方式；精确色值来自当轮制作记录，不等于用户逐个输入 HEX。"
+    },
+    {
+      "id": "thematic-count-five",
+      "name": "专题展数量五档",
+      "color_space": "RGB",
+      "colors": [
+        "#B8CCEA",
+        "#9BB2D5",
+        "#7E98BF",
+        "#607EA8",
+        "#436494"
+      ],
+      "status": "user_encoding_with_historical_palette",
+      "scope": "每个分段项数 1—5，共同刻度，多深少浅。",
+      "evidence": [
+        "confirmed-count-palettes"
+      ],
+      "note": "用户确认编码方式；精确色值来自当轮制作记录，不等于用户逐个输入 HEX。"
+    },
+    {
+      "id": "early-comparison",
+      "name": "早期分析蓝与赭红",
+      "color_space": "RGB",
+      "colors": [
+        "#153E5C",
+        "#B44A3A"
+      ],
+      "status": "historical_code_not_user_final",
+      "scope": "两类材料的比较色。",
+      "evidence": [
+        "script-build_visuals"
+      ],
+      "note": "原代码可证实曾设定此组合；未找到逐套用户终审证据，不列为统一品牌默认。"
+    },
+    {
+      "id": "early-four",
+      "name": "早期四维分析四色",
+      "color_space": "RGB",
+      "colors": [
+        "#153E5C",
+        "#2F7F8F",
+        "#B44A3A",
+        "#C8943E"
+      ],
+      "status": "historical_code_not_user_final",
+      "scope": "历史四组分类的区分色；不继承分类内容。",
+      "evidence": [
+        "script-build_visuals"
+      ],
+      "note": "原代码可证实曾设定此组合；未找到逐套用户终审证据，不列为统一品牌默认。"
+    },
+    {
+      "id": "early-six",
+      "name": "早期主题六色",
+      "color_space": "RGB",
+      "colors": [
+        "#B44A3A",
+        "#153E5C",
+        "#C9943D",
+        "#3B8C99",
+        "#6D7890",
+        "#8B6C9C"
+      ],
+      "status": "historical_code_not_user_final",
+      "scope": "历史主题分类及网络图的类别色集合。",
+      "evidence": [
+        "script-build_second_order_current"
+      ],
+      "note": "原代码可证实曾设定此组合；未找到逐套用户终审证据，不列为统一品牌默认。"
+    },
+    {
+      "id": "early-rose-heat",
+      "name": "早期热图赭红五档",
+      "color_space": "RGB",
+      "colors": [
+        "#F7E2DC",
+        "#EBC3B9",
+        "#DB9F94",
+        "#C9776B",
+        "#B94C3E"
+      ],
+      "status": "historical_code_not_user_final",
+      "scope": "早期热图分段颜色；阈值需按新输入重新定义。",
+      "evidence": [
+        "script-render_chart16_pil"
+      ],
+      "note": "原代码可证实曾设定此组合；未找到逐套用户终审证据，不列为统一品牌默认。"
+    },
+    {
+      "id": "early-green-eight",
+      "name": "词条分组青绿八色",
+      "color_space": "RGB",
+      "colors": [
+        "#147D7B",
+        "#2C8D8A",
+        "#3F9D9A",
+        "#55AAA7",
+        "#6AB7B4",
+        "#2E777A",
+        "#78C0BC",
+        "#0E6260"
+      ],
+      "status": "historical_code_not_user_final",
+      "scope": "历史组内词条的区分色；次序不是数量刻度。",
+      "evidence": [
+        "script-build_term_penetration"
+      ],
+      "note": "原代码可证实曾设定此组合；未找到逐套用户终审证据，不列为统一品牌默认。"
+    },
+    {
+      "id": "early-coral-eight",
+      "name": "词条分组珊瑚八色",
+      "color_space": "RGB",
+      "colors": [
+        "#C65D43",
+        "#D06D53",
+        "#B94D3A",
+        "#DA8066",
+        "#A94231",
+        "#E09275",
+        "#C46B52",
+        "#9F3F30"
+      ],
+      "status": "historical_code_not_user_final",
+      "scope": "另一组词条的区分色；并非单调亮度色阶。",
+      "evidence": [
+        "script-build_term_penetration"
+      ],
+      "note": "原代码可证实曾设定此组合；未找到逐套用户终审证据，不列为统一品牌默认。"
+    },
+    {
+      "id": "early-frequency-four",
+      "name": "频次分组四色",
+      "color_space": "RGB",
+      "colors": [
+        "#0F766E",
+        "#D97706",
+        "#B44A3A",
+        "#6B7280"
+      ],
+      "status": "historical_code_not_user_final",
+      "scope": "历史频次类别区分。",
+      "evidence": [
+        "script-render_frequency_pil"
+      ],
+      "note": "原代码可证实曾设定此组合；未找到逐套用户终审证据，不列为统一品牌默认。"
+    },
+    {
+      "id": "early-lifespan-four",
+      "name": "词条寿命象限四色",
+      "color_space": "RGB",
+      "colors": [
+        "#0F766E",
+        "#B44A3A",
+        "#527D91",
+        "#C9943D"
+      ],
+      "status": "historical_code_not_user_final",
+      "scope": "历史二维分类的四类区分色。",
+      "evidence": [
+        "script-build_term_lifespan_quadrant"
+      ],
+      "note": "原代码可证实曾设定此组合；未找到逐套用户终审证据，不列为统一品牌默认。"
+    },
+    {
+      "id": "early-turnover-three",
+      "name": "词条延续状态三色",
+      "color_space": "RGB",
+      "colors": [
+        "#D97706",
+        "#153E5C",
+        "#0F766E"
+      ],
+      "status": "historical_code_not_user_final",
+      "scope": "历史首次、延续与再出现三类状态区分。",
+      "evidence": [
+        "script-render_chart55_pil"
+      ],
+      "note": "原代码可证实曾设定此组合；未找到逐套用户终审证据，不列为统一品牌默认。"
+    },
+    {
+      "id": "early-vocab-four",
+      "name": "词汇结构灰蓝与赭红",
+      "color_space": "RGB",
+      "colors": [
+        "#CBD5DB",
+        "#A7BBC6",
+        "#5E8C9C",
+        "#B44A3A"
+      ],
+      "status": "historical_code_not_user_final",
+      "scope": "历史结构图的四类颜色；不自动视为连续色阶。",
+      "evidence": [
+        "script-build_vocab_structure"
+      ],
+      "note": "原代码可证实曾设定此组合；未找到逐套用户终审证据，不列为统一品牌默认。"
+    },
+    {
+      "id": "early-complexity-three",
+      "name": "复杂度分组灰蓝赭红",
+      "color_space": "RGB",
+      "colors": [
+        "#D9E2E8",
+        "#527D91",
+        "#B44A3A"
+      ],
+      "status": "historical_code_not_user_final",
+      "scope": "历史分组图的三档类别颜色。",
+      "evidence": [
+        "script-build_complexity_visual"
+      ],
+      "note": "原代码可证实曾设定此组合；未找到逐套用户终审证据，不列为统一品牌默认。"
+    },
+    {
+      "id": "scatter-blue-pink-neutral",
+      "name": "散点图蓝粉主色与中性色",
+      "color_space": "RGB",
+      "colors": [
+        "#607EA8",
+        "#436494",
+        "#BE8295",
+        "#914860",
+        "#9299A4"
+      ],
+      "status": "historical_implementation",
+      "scope": "双领域散点图的主色、深色强调与中性点。",
+      "evidence": [
+        "scatter-december"
+      ],
+      "note": "不是五档顺序色阶。",
+      "auxiliary_colors": {
+        "ink": "#303640",
+        "muted": "#747E8B",
+        "grid": "#EDF0F4",
+        "leader": "#AAB3BF",
+        "background": "#FFFFFF"
+      }
+    }
+  ]
+}

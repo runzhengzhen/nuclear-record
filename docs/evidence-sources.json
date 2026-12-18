@@ -1,0 +1,26 @@
+{
+  "reference_assets": [
+    {
+      "asset_basename": "核真录制图规范.ai",
+      "redistributed": false,
+      "use": "local reference for project handbook and standards"
+    },
+    {
+      "asset_basename": "核真录logo.ai",
+      "redistributed": false,
+      "use": "local reference for project handbook and standards"
+    },
+    {
+      "asset_basename": "简单的数量图 样图.ai",
+      "redistributed": false,
+      "use": "local reference for project handbook and standards"
+    },
+    {
+      "asset_basename": "核真录编辑手册_1.docx",
+      "redistributed": false,
+      "use": "local reference for project handbook and standards"
+    }
+  ],
+  "history_policy": "Only reusable methods are public; raw records, personal inventories and private-source fingerprints remain local.",
+  "version_note": "October and November/December refinements are scoped, not universal replacements."
+}

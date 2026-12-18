@@ -1,0 +1,28 @@
+{
+  "project_name": "替换为实际选题",
+  "chart_name": "替换为实际图名",
+  "source_svg": "source/chart.svg",
+  "output_ai": "deliverables/chart-v1.ai",
+  "output_png": "deliverables/chart-v1.png",
+  "master_ai": "local-assets/logo-master.ai",
+  "standard_ai": "local-assets/核真录制图规范.ai",
+  "reference_samples": [
+    "local-assets/成熟样图.ai"
+  ],
+  "logo_group_name": "核真录Logo",
+  "watermark_group_name": "",
+  "logo_position_pt": {
+    "x": 72,
+    "y": -30
+  },
+  "expected_artboard_pt": {
+    "width": 1667,
+    "height": 2500
+  },
+  "font_name": "HYh1gj",
+  "body_font_name": "SourceHanSansSC-Normal",
+  "data_source": "data/observations.csv",
+  "source_note": "替换为实际来源与口径",
+  "allow_overwrite": false,
+  "png_scale": 2
+}
