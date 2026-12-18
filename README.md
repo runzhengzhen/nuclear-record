@@ -12,144 +12,56 @@
   <a href="https://github.com/runzhengzhen/nuclear-record/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-64A58B?style=flat-square" alt="License: MIT"></a>
 </p>
 
-核真录是一套用于**事实核查与数据新闻的 AI 辅助工具箱**。从[确定选题](templates/brief.md)、[查找和核对来源](handbook/data-and-evidence.md)，到[分析数据](handbook/research-methods.md)、[修改稿件](handbook/writing-and-review.md)、[制作图表](standards/visual-standard.md)，都能找到对应的方法、模板和工具。
+核真录是一套用于**事实核查与数据新闻的 AI 辅助工具箱**：帮你整理资料、核对来源、分析数据、修改稿件和制作图表，也让同事能接着你的当前稿一起做。
 
-可以直接阅读[工作手册](handbook/README.md)，使用[命令行工具](docs/cli.md)，也可以通过 [Skill](skills/nuclear-record-workflow/SKILL.md) 让 AI 助手按同一套规范参与。每个选题有独立的[本地工作目录](handbook/project-lifecycle.md)，记录资料、当前稿、进度和[交接事项](handbook/handoff-template.md)，方便多人接着做。
+可以直接阅读手册、使用模板，也可以把项目交给 Agent。**做图支持直接编写 SVG 和离线合成，不必先安装 Adobe。**
 
-做图可以让 Agent [直接编写 SVG](handbook/svg-and-code-charts.md)，也能使用离线合成工具，或按需要接入 [Illustrator](handbook/illustrator-and-mcp.md) 与 [Photoshop](handbook/photoshop-and-mcp.md)。没有 Adobe 也能开始。
-
-[快速开始](#快速开始) · [功能](#功能) · [文档导航](#文档导航) · [报道案例](#报道案例) · [参与改进](#参与改进) · [愿景](#愿景) · [使用许可](LICENSE)
+[快速开始](#快速开始) · [能做什么](#能做什么) · [报道案例](#报道案例) · [参与改进](#参与改进) · [工作手册](handbook/README.md)
 
 ## 快速开始
 
-### 最快的方法：让 Agent 带你做一次
+打开 **Codex、WorkBuddy 等 Agent**，把这句话发给它：
 
-打开你正在用的 **Codex、WorkBuddy 等 Agent**，把项目链接发给它，说一句：
+> 我想用核真录：https://github.com/runzhengzhen/nuclear-record 。请先读项目说明，带我做一次。我不懂代码，每次只教我一步，能替我操作的请直接完成。
 
-> 我想用一下这个，带我开始：https://github.com/runzhengzhen/nuclear-record
+从手头的一件事开始就行：“帮我核对这段话的出处”“按批注改这段稿子”，或“用示例数据带我做一张图”。先得到一个能检查的结果，再跟着 Agent 补材料、看结果、学会下一步。无需先学 Git 或命令行。
 
-也可以直接复制下面这段：
+[给 Agent 的新手引导](handbook/getting-started-with-ai.md)
 
-```text
-我想用核真录：https://github.com/runzhengzhen/nuclear-record
-请先阅读项目说明和 handbook/getting-started-with-ai.md，
-像带新同事一样带我做一次。我不懂代码，先问我想查证、写稿还是做图，
-每次只带我完成一步。能由你完成的下载、配置和运行，请你帮我完成；
-需要我操作的地方，再告诉我具体怎么做。
-```
+### 先看一张示例图
 
-你可以从手头的一件小事开始：“帮我核对这段话的出处”“帮我按批注改这段稿子”，或者“用示例数据带我做一张图”。Agent 先了解你想做什么，再带着你补材料、看结果、继续下一步。**不必先学会 Git、命令行或安装 Skill，再开始做报道。**
+这张图使用四行**虚构数据**，展示核真录的字体、配色、原版 Logo 和独立水印。
 
-项目给 Agent 准备了[新手引导](handbook/getting-started-with-ai.md)。你做一件事，它解释一步：这一步为什么要做、结果怎么看、下次可以怎么问。通过 AI 学会使用 AI，也逐渐学会整理资料、保留版本和协作。
+![核真录规范虚构示例](docs/assets/example-chart-branded.png)
 
-所用 Agent 需要能读取网页或项目文件；下载、运行工具和操作设计软件取决于它的权限与本机环境。它暂时做不了时，可以先带你查方法、看示例或改一小段文字，并说明接下来还需要什么。
-
-### 先看看能做出什么
-
-下面是一张按核真录规范完成的示例图：原版 Logo、独立水印、汉仪魏碑标题、思源黑体正文，以及共用数量刻度的玫瑰色与灰蓝色色阶。它使用仓库内四行**虚构数据**，机构名与数量均为虚构。
-
-![按核真录规范制作的虚构示例：原版 Logo、水印、汉仪魏碑标题和思源黑体正文](docs/assets/example-chart-branded.png)
-
-[查看示例大图](docs/assets/example-chart-branded.png) · [四行示例数据](toolkit/assets/chart-data.example.csv) · [可编辑的数据层 SVG](docs/assets/example-chart.svg) · [制图规范](standards/visual-standard.md)
+[示例数据](toolkit/assets/chart-data.example.csv) · [可编辑 SVG 数据层](docs/assets/example-chart.svg) · [视觉规范](standards/visual-standard.md)
 
 <details>
-<summary>想自己下载或运行命令？展开这里</summary>
-
-只想查方法或用一张表格，可以直接打开[工作手册](handbook/README.md)与[模板目录](templates/)。需要在自己的电脑上运行工具，再下载项目：
+<summary>自行下载与运行</summary>
 
 ```bash
 git clone https://github.com/runzhengzhen/nuclear-record.git
 cd nuclear-record
-```
-
-也可以[下载 ZIP](https://github.com/runzhengzhen/nuclear-record/archive/refs/heads/main.zip)，解压后进入项目文件夹。核心命令需要 **Python 3.10+**，使用 Python 标准库，无需先安装 Adobe 软件或配置 AI。
-
-建立一个选题，并查看已记录的状态：
-
-```bash
 python3 nr.py new ../my-story --title "我的选题"
-python3 nr.py status ../my-story
 ```
 
-仓库旁会生成独立的 `my-story` 文件夹，放好资料、数据、稿件、图表和交付目录，以及空白模板。接下来填写[选题简报](templates/brief.md)，已有选题可以从[当前稿与交接记录](handbook/project-lifecycle.md)继续。
+也可以[下载 ZIP](https://github.com/runzhengzhen/nuclear-record/archive/refs/heads/main.zip)。核心命令需要 **Python 3.10+**，无需第三方库；离线图片合成另需 Pillow，Adobe 接口按需配置。
 
-用示例数据生成可编辑的 SVG 数据层：
-
-```bash
-python3 nr.py chart \
-  --data toolkit/assets/chart-data.example.csv \
-  --output ../first-chart.svg \
-  --title "虚构示例：两家机构的分段项数" \
-  --source-note "来源：仓库内虚构示例数据，仅用于演示工具。"
-```
-
-输出位于仓库旁的 `first-chart.svg`。这是数据层草图；上面的完整展示图是在同一组数据基础上，在 Illustrator 中按规范完成的。该命令支持“常设展／专题展”两组、1–5 的整数。其他图形可让 Agent 直接编写 SVG；要做规范成图，还需准备字体、原版 Logo 与水印。已有输出不会被覆盖。
-
-[完整命令](docs/cli.md) · [SVG 与代码制图](handbook/svg-and-code-charts.md) · [运行条件](docs/code-map.md)
+[命令行](docs/cli.md) · [工具与环境](docs/code-map.md) · [Skill 接口](skills/nuclear-record-workflow/SKILL.md)
 
 </details>
 
-## 功能
+## 能做什么
 
-### 从选题开始，把要查的问题写清楚
-
-用选题简报记录要核查的说法、已有线索和还缺的证据。资料收集工具可以按给定的链接清单保存网页原始内容和抓取记录，方便之后回看出处；手册说明如何评估信源、比对不同说法，以及处理证据不足的情况。
-
-[选题简报](templates/brief.md) · [资料与来源](handbook/data-and-evidence.md) · [研究方法](handbook/research-methods.md)
-
-### 检查数据，再决定怎么分析
-
-数据检查工具核对观察表与来源表的引用关系，检查空值、非有限数值等问题。数据手册说明怎样处理年份、单位、样本范围与统计口径的差异，避免把不能直接比较的数据放在一起。
-
-需要做内容分类或多人编码时，可以使用三级编码和六表协作模板，把分类定义、逐项记录与来源分开记清楚。
-
-[数据检查命令](docs/cli.md#研究与制图) · [编码与协作模板](handbook/coding-and-collaboration.md)
-
-### 写稿、审稿，逐条落实修改
-
-从大纲、正文到图表说明，写作手册提供编辑规则和审阅方法。收到批注后，可以用修改记录表对应原文位置，记录处理方式、完成情况和仍需确认的问题。
-
-原稿、修订稿和当前稿分开保留；下一位参与者能看到改到了哪里、为什么改，以及接下来需要处理什么。
-
-[写稿与审阅](handbook/writing-and-review.md) · [文字规范](standards/editorial-style.md) · [批注修改表](templates/comment-resolution.csv)
-
-### 不用 Adobe，也能把数据做成图
-
-可以从 CSV 生成 SVG 数据层，也可以让 Agent 根据你的数据直接编写 SVG，继续调整图形、文字、配色和布局。SVG 能在浏览器里预览、用编辑器修改，正式图按规范加入原版 Logo 和水印。
-
-图片与文字合成可以用离线工具输出 SVG、PNG 和分层 PSD；需要编辑 AI 或使用专业图像功能时，再接入 Illustrator、Photoshop。各路线所需素材、依赖与编辑能力分别说明。
-
-[SVG 与代码制图](handbook/svg-and-code-charts.md) · [制图规范](standards/visual-standard.md) · [色卡](standards/palette-library.md) · [Adobe 与离线工具](docs/code-map.md)
-
-### 把选题接着做下去
-
-新建选题命令生成独立工作目录和空白模板，将资料、数据、稿件、图表与交付文件分开放置。状态命令读取已记录的进度；交接命令另存当前任务完成事项、未解决问题、当前输入和下一步。
-
-多人参与或隔一段时间再回来时，可以从当前稿继续，不必重新翻找整个过程。交付工具还可为选定文件生成清单，便于核对收到的是哪一版。
-
-[新建选题与交接](docs/cli.md#新建与接续) · [协作方法](handbook/collaboration-playbook.md) · [交付检查](handbook/delivery.md)
-
-## 文档导航
-
-| 你要做什么 | 从这里开始 |
+| 工作 | 方法与工具 |
 |---|---|
-| 了解项目内容、选题阶段和日常流程 | [项目说明](docs/project.md) · [选题与接续](handbook/project-lifecycle.md) · [工作手册](handbook/README.md) |
-| 收集资料、评估来源、核对说法 | [资料与来源](handbook/data-and-evidence.md) · [研究方法](handbook/research-methods.md) · [不同选题的口径](handbook/topic-methods.md) |
-| 检查数据、分类编码、填写协作表 | [数据检查工具](toolkit/scripts/validate_dataset.py) · [编码与六表结构](handbook/coding-and-collaboration.md) |
-| 写作、审稿、落实批注 | [写稿与审阅](handbook/writing-and-review.md) · [文字规范](standards/editorial-style.md) · [批注修改表](templates/comment-resolution.csv) |
-| 做图、调颜色、设置字体和水印 | [视觉规范](standards/visual-standard.md) · [色卡](standards/palette-library.md) · [配色与布局](standards/color-and-layout.md) |
-| 直接画 SVG、合成图片或配置 Adobe | [SVG 与代码制图](handbook/svg-and-code-charts.md) · [Illustrator](handbook/illustrator-and-mcp.md) · [Photoshop](handbook/photoshop-and-mcp.md) |
-| 管理版本、交付文件、留下交接说明 | [版本与归档](handbook/versions-and-delivery.md) · [交付检查](handbook/delivery.md) · [交接模板](handbook/handoff-template.md) |
-| 让 AI 助手参与任务 | [Skill 入口](skills/nuclear-record-workflow/SKILL.md) · [协作方法](handbook/collaboration-playbook.md) |
-| 查看代码、运行条件与已验证范围 | [代码地图](docs/code-map.md) · [命令行](docs/cli.md) · [检查方法](docs/verification.md) |
+| 查证与整理资料 | 保存指定来源，定位原文，记录证据与缺口：[资料与分析](handbook/research-methods.md) |
+| 检查与分析数据 | 核对来源引用、缺失值、单位、分母和分类，使用编码与协作表：[数据工具](docs/code-map.md#核心工具) |
+| 写稿与审阅 | 组织大纲、修改正文、逐条落实批注，保留版本：[写作与审阅](handbook/writing-and-review.md) |
+| 做图与处理图片 | 直接编写 SVG、离线合成，或使用 Illustrator／Photoshop：[制图方法](handbook/svg-and-code-charts.md) |
+| 和同事一起推进 | 管理当前稿、分工、修改记录与交付，通过 Fork 和 PR 改进项目：[协作与交付](handbook/collaboration-playbook.md) |
 
-## 工具与运行条件
-
-阅读手册和使用空表不需要安装软件。新建选题、检查数据和生成 SVG 需要 **Python 3.10+**，核心只用标准库；离线合成另需 Pillow。Adobe 接口按所选软件配置。
-
-需要长期接入 Agent，可使用同源的 [Skill](skills/nuclear-record-workflow/SKILL.md)，由它按任务读取手册、规范和工具。第一次使用仍可直接从上面的对话开始。
-
-[全部工具与依赖](docs/code-map.md) · [命令行](docs/cli.md) · [检查方法](docs/verification.md) · [公开协作范围](docs/publication-scope.md)
+正式图使用规定字体、原版 Logo 和水印。仓库的 CSV 制图命令专用于两组 1–5 项数量色阶；其他图表可以让 Agent 直接编写 SVG。字体与品牌素材由使用者合法提供。
 
 ## 报道案例
 
@@ -172,15 +84,11 @@ python3 nr.py chart \
 
 ## 参与改进
 
-可以帮忙修改说明、完善表格、补充示例、测试工具，也可以提出新的做法。
+欢迎修改说明、完善模板、补充虚构示例或改进工具。发现问题可提 [Issue](https://github.com/runzhengzhen/nuclear-record/issues)；改好后通过 **Fork → 分支 → PR** 交给大家审阅。
 
-发现问题时，在 [Issue](https://github.com/runzhengzhen/nuclear-record/issues) 中写清楚正在做什么、卡在哪一步；已经改好内容，可以 **Fork → 新建分支 → 修改并检查 → 提交 PR**，说明改动和检查结果。
+真实稿件、私人信源与采访资料放在约定可见范围的独立工作区，公开仓库维护方法、模板和工具。
 
-公开仓库共同维护方法、模板和工具。具体稿件需要共同研究、写作或审阅时，先约定参与者与可见范围，在独立工作区中进行；未发表稿件、采访记录和私人资料不放进公开讨论。
-
-[贡献说明](CONTRIBUTING.md) · [社区行为准则](CODE_OF_CONDUCT.md) · [安全政策](SECURITY.md) · [协作方法](handbook/collaboration-playbook.md) · [全部工具](docs/code-map.md)
-
-[查看项目动态](https://github.com/runzhengzhen/nuclear-record/activity) · [Stars](https://github.com/runzhengzhen/nuclear-record/stargazers) · [Watchers](https://github.com/runzhengzhen/nuclear-record/watchers) · [Forks](https://github.com/runzhengzhen/nuclear-record/forks)
+[贡献说明](CONTRIBUTING.md) · [行为准则](CODE_OF_CONDUCT.md) · [安全政策](SECURITY.md) · [检查方法](docs/verification.md) · [项目动态](https://github.com/runzhengzhen/nuclear-record/activity)
 
 ## 愿景
 
