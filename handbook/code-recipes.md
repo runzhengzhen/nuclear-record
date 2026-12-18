@@ -7,6 +7,7 @@
 | 新建完整本地选题／接续记录 | nr.py new、status、handoff、delivery；旧 init_project.py 保留为单个图表作业骨架 |
 | 用户指定公开来源的快照 | collect_sources.py；使用者自己的 URL 清单保留在项目本地 |
 | 数据引用与缺失值检查 | validate_dataset.py |
+| 直接编写 SVG、运行示例与离线合成 | [SVG 与代码制图](svg-and-code-charts.md) |
 | 双组数量色阶 SVG 草图 | build_chart.py；assets 仅有虚构示例和色板参数 |
 | Illustrator 作业保护 | preflight_chart_job.py、job_helpers.jsxinc |
 | 导入母版与导出预览 | run_illustrator_jsx.sh、import_svg_to_ai.jsx、export_ai_to_png.jsx |

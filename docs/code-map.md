@@ -1,6 +1,6 @@
 # 公开通用代码地图
 
-仅保留无真实项目记录的核心工具、通用 OCR 和函数摘录。原研究工程里的整套代码含有项目数据、正文或逐项决定，已撤回本地；这里不再提供这些工程的全量源码或数据索引。
+仅保留无真实项目记录的核心工具、通用 OCR 和函数摘录。含有实际项目数据、正文或逐项决定的研究工程保存在各自工作区，不随工具分发。
 
 ## 项目工作区与接续
 
@@ -29,7 +29,7 @@
 
 ## Photoshop MCP 与分层合成
 
-从当天实际本机接入代码整理而来，安装及调用见 [Photoshop 手册](../handbook/photoshop-and-mcp.md)。Node.js 18+，包内原生通道需 macOS Photoshop；原应用和第三方包不随项目分发。
+安装及调用见 [Photoshop 手册](../handbook/photoshop-and-mcp.md)。Node.js 18+，包内原生通道需 macOS Photoshop；原应用和第三方包不随项目分发。
 
 | 代码／资源 | 输入 → 输出 | 关键限制 |
 |---|---|---|
@@ -39,8 +39,8 @@
 | [photoshop_patches.py](../toolkit/scripts/photoshop_patches.py) | 自有图像、供体区域、目标区域、蒙版、镜像与羽化 → 透明 PNG 补片及预览 | Pillow 可选依赖；原件只读、不覆盖输出；真实坐标不内置 |
 | [layered_artwork.py](../toolkit/scripts/layered_artwork.py) | 同尺寸 PNG／JPEG 图层、本地字体和文字参数 → PSD、SVG、PNG、缩略图与清单 | 离线 Pillow；PSD 是栅格图层，SVG 保留文字；不附字体、不内嵌 ICC；应用内验收另做 |
 | [离线作业结构](../toolkit/assets/layered-artwork.example.json) | 虚构画布、层名与字体占位 → 本地作业 | 自备合法素材，文字在全部图层上方；不固化其他作品配色 |
-| [配置](../toolkit/assets/photoshop-config.example.json)、[调用](../toolkit/assets/photoshop-ping.example.json)、[合成作业](../toolkit/assets/photoshop-compose.example.json) | 空泛用结构与虚构文件名 | 全部真实素材与路径在本地配置 |
-| [运行依赖清单](../toolkit/assets/photoshop-runtime/package.json)、[锁文件](../toolkit/assets/photoshop-runtime/package-lock.json) | 复制到本地运行目录后 npm ci | 固定当天 photoshop-mcp 1.7.38 及依赖树；安装会联网，无捆绑 node_modules |
+| [配置](../toolkit/assets/photoshop-config.example.json)、[调用](../toolkit/assets/photoshop-ping.example.json)、[合成作业](../toolkit/assets/photoshop-compose.example.json) | 通用结构与虚构文件名 | 全部真实素材与路径在本地配置 |
+| [运行依赖清单](../toolkit/assets/photoshop-runtime/package.json)、[锁文件](../toolkit/assets/photoshop-runtime/package-lock.json) | 复制到本地运行目录后 npm ci | 固定 photoshop-mcp 1.7.38 及依赖树；安装会联网，无捆绑 node_modules |
 
 内容识别填充与补片示例分别见 [填充作业](../toolkit/assets/photoshop-fill.example.json)、[纹理补片作业](../toolkit/assets/photoshop-patches.example.json)；填充与叠加在独立工作副本上执行，图像含义与结果需目视核对。
 

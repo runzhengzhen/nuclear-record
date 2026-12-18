@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "purpose": "Historical design parameters and source observations; choose the applicable profile for each chart. Not an automatic renderer or institutional release.",
+  "purpose": "Design parameters by layout; choose the profile appropriate for the chart and canvas. Not an automatic renderer.",
   "units": {
     "sizes": "pt",
     "illustrator_opacity": "percent, 0..100",
@@ -23,20 +23,18 @@
       ],
       "evidence": "body-font-metadata"
     },
-    "historical_numeric_sample": {
+    "numeric_sample": {
       "postscript_name": "HYc1gj",
       "family_zh": null,
-      "family_status": "not verified in this review",
+      "family_status": "Chinese family name unspecified; inspect installed font before use.",
       "size_pt": 25,
       "scope": "quantity and proportion mature samples only",
       "evidence": "quantity-sample"
     },
-    "historical_kaiti_request": {
-      "date": "2026-10-14",
+    "kaiti_variant": {
       "family_zh": "汉仪楷体简",
       "postscript_name": null,
-      "scope": "local missing-font repair request; HYh1gj is not a verified mapping for this family",
-      "evidence": "historical-font-request"
+      "scope": "Only use when explicitly specified; HYh1gj is not this family."
     }
   },
   "base_typography": {
@@ -81,25 +79,25 @@
       "evidence": "native-asset-structure"
     },
     {
-      "id": "museum-20261024",
-      "status": "historical implementation",
+      "id": "proportional",
+      "status": "optional scoped layout; adapt to actual canvas",
       "group_opacity_percent": 5,
       "width_fraction_of_canvas": 0.85,
       "left_fraction_of_canvas": 0.075,
       "top_fraction_of_canvas_height": 0.31,
       "source": "one original watermark group",
-      "evidence": "museum-render-20261024"
+      "evidence": "proportional-layout"
     },
     {
-      "id": "centered-20261114",
-      "status": "historical implementation",
+      "id": "centered",
+      "status": "optional scoped layout; adapt to actual canvas",
       "opacity": "preserve source group opacity",
       "clip": "body area measured separately for each chart",
-      "evidence": "centered-layout-20261114"
+      "evidence": "centered-layout"
     },
     {
-      "id": "scatter-refined-20261204",
-      "status": "historical implementation, not a universal user approval",
+      "id": "scatter-refined",
+      "status": "optional scoped layout; adapt to actual canvas",
       "group_opacity_percent": 1.2,
       "resize_percent_of_input": 33,
       "center_pt": [
@@ -116,11 +114,11 @@
         1960,
         1184
       ],
-      "evidence": "scatter-layout-20261204"
+      "evidence": "scatter-layout"
     },
     {
-      "id": "theme-definitions-20261205",
-      "status": "historical implementation, not a universal user approval",
+      "id": "theme-definitions",
+      "status": "optional scoped layout; adapt to actual canvas",
       "group_opacity_percent": 4,
       "resize_percent_of_input": 100,
       "center_pt": [
@@ -137,7 +135,7 @@
         1667,
         1600
       ],
-      "evidence": "definitions-layout-20261205"
+      "evidence": "definitions-layout"
     }
   ],
   "opacity_caution": "Nested group opacities multiply. Do not add a 5% parent to a source group already at 5%.",

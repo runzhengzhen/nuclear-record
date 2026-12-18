@@ -9,9 +9,9 @@
 | 检查 AI、混合字体、颜色、Logo／水印对象 | [inspect_illustrator.jsx](../toolkit/scripts/inspect_illustrator.jsx)、[配置](../toolkit/assets/illustrator-inspect.example.json) | 只输出对象清单，不能自动认定品牌合规；实际报告含作品文字，留本地 |
 | 核实字体后另存修复副本 | [replace_illustrator_fonts.jsx](../toolkit/scripts/replace_illustrator_fonts.jsx)、[映射配置](../toolkit/assets/illustrator-font-map.example.json) | 按实际 PostScript 名称逐字替换；未映射字体保留，版式变化需复核 |
 | 多张图的总览、顺序、标签与选图理由 | [contact_sheet.py](../toolkit/scripts/contact_sheet.py)、[配置](../toolkit/assets/contact-sheet.example.json) | 按明确输入生成总览及本地清单，不自动挑图，不运行旧打包／复制／压缩流程 |
-| 原模板预检、导入、导出及 runner | [代码地图](code-map.md)、[来源哈希](source-catalog.json) | 本轮对照确认现行实现已覆盖，不拿旧版覆盖新保护 |
+| 模板预检、导入、导出及 runner | [代码地图](code-map.md)、[源码清单](source-catalog.json) | 检查输入、输出和应用状态，保留原件 |
 
-本轮 Illustrator 新代码只通过虚构应用对象测试，没有启动 Illustrator 做实机验收；图集工具以虚构图片执行像素与文件保护检查。旧 Photoshop 与离线 PSD 代码的既有检查范围见 [Photoshop 手册](../handbook/photoshop-and-mcp.md)，不因本轮通过代码测试而扩大应用验收结论。
+工具测试与实际应用验收分开。复用前检查运行条件，以当前输入验证输出；检查方法见[验证范围](verification.md)。
 
 ## 怎样登记后续复用
 

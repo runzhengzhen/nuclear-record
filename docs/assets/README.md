@@ -1,6 +1,6 @@
 # 首页头图
 
-`nuclear-record-hero.png` 为用户确认的 1280 × 358 像素首页展示图，包含小甄个人形象、核真录原版 Logo 和“用数据，讲故事”。由 Photoshop 分层稿导出；公开副本仅含像素，不含文件元数据。
+`nuclear-record-hero.png` 为 1280 × 358 像素首页展示图，包含小甄个人形象、核真录原版 Logo 和“用数据，讲故事”。由 Photoshop 分层稿导出；公开副本仅含像素，不含文件元数据。
 
 人物原画、品牌母版、PSD、字体与制作记录保留在本地，不随仓库分发。此展示图不构成个人形象或 Logo 的再使用授权，见 [NOTICE](../../NOTICE)。更换图片须重新目视审阅并更新图片审核哈希与公开文件清单。
 
@@ -14,6 +14,6 @@ PNG 为 2000 × 1500 像素、无文件元数据的展示副本；可编辑 AI�
 
 ## 机场报道配图
 
-`airport-public-transport.png`、`airport-taxi-fare.png`、`airport-transport-comparison.png` 来自 README 所链接机场报道的原版网页归档，经用户本轮指定公开展示。均为原图像素的无元数据 PNG 副本，没有重画、改数据、裁切或移除原图 Logo／水印。
+`airport-public-transport.png`、`airport-taxi-fare.png`、`airport-transport-comparison.png` 来自 README 所链接机场报道的原版网页归档，用于项目案例展示。均为原图像素的无元数据 PNG 副本，没有重画、改数据、裁切或移除原图 Logo／水印。
 
 文字｜万辉辉、甄润铮；制图｜甄润铮、万辉辉；编辑｜王新、蔡翌希；排版｜万辉辉。它们展示原报道当时的结果，不代表实时交通信息。图片和品牌素材不因软件采用 MIT 而改变原有权利，见 [NOTICE](../../NOTICE)。

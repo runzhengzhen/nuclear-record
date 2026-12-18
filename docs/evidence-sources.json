@@ -22,5 +22,5 @@
     }
   ],
   "history_policy": "Only reusable methods are public; raw records, personal inventories and private-source fingerprints remain local.",
-  "version_note": "October and November/December refinements are scoped, not universal replacements."
+  "version_note": "Choose parameters by layout scope; optional variants do not replace the base standard."
 }

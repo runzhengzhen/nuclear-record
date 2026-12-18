@@ -1,24 +1,22 @@
 {
   "schema_version": 1,
-  "scheme_version": "historical-three-level-2026-10",
-  "status": "historical_scheme_not_current_default_or_validated_classifier",
-  "provenance": "Only generic definitions, keyword hints and output hierarchy extracted from surviving historical source; no project assignments or positive examples.",
+  "scheme_version": "three-level-v1",
+  "status": "optional_coding_scheme_not_an_automatic_classifier",
+  "provenance": "Generic definitions, keyword hints and hierarchy; no real project assignments.",
   "limitations": [
-    "terms are historical keyword hints, not sufficient classification rules",
-    "Original keyword fallback is not retained; insufficient evidence remains pending review",
-    "Hierarchy follows persisted output and THEMES, not inconsistent per-rule theme fields",
-    "Historical axial condition/action/result strings do not establish causal relations",
-    "The later nine-category scheme is a separate version; recalculate linked outputs when changing scheme"
+    "Keywords suggest candidates but are not sufficient classification rules.",
+    "Insufficient evidence remains pending review; no automatic fallback category.",
+    "Hierarchy follows second_order_themes and aggregate_dimensions.",
+    "Causal statements require source evidence.",
+    "The nine-category scheme is separate; recalculate linked outputs when changing schemes."
   ],
   "hierarchy_corrections": [
     {
       "code": "权力制度与身份",
-      "unused_rule_theme": "权力制度与身份",
       "output_theme": "社会组织与国家形成"
     },
     {
       "code": "生产生活与技术",
-      "unused_rule_theme": "生产生活与技术",
       "output_theme": "生产技术与生活世界"
     }
   ],

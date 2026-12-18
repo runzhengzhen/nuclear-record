@@ -1,7 +1,6 @@
 {
   "schema_version": 1,
   "purpose": "Blank six-sheet collaboration structure; no historical observations or fixed row counts",
-  "source_requirement_date": "2026-10-10",
   "sheets": [
     {
       "name": "项目清单",
@@ -126,7 +125,7 @@
     "重复来源说明、后续版本和考古指标明细"
   ],
   "validation": [
-    "按本轮源表核对项目与活动行数，不硬编码历史行数",
+    "按当前源表核对项目与活动行数，不硬编码固定行数",
     "检查主键空白、重复项目及关系回链；不能只按名称去重",
     "检查项目活动ID和关系活动ID的一致性，考古项目ID回链项目ID",
     "检查名单来源ID、详情来源ID、主来源ID和关系来源ID回链来源索引；允许为空须在字段说明解释",

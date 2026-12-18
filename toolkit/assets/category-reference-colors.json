@@ -1,6 +1,6 @@
 {
   "scope": "文博参考六色版，类别色集合；顺序不代表通用类别映射",
-  "source": "layout-20261114/audit/07-after.json",
+  "source": "Reference six-color category palette; map colors to the current chart legend.",
   "colors": [
     {
       "hex": "#97D1A0",

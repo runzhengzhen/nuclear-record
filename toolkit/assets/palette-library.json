@@ -1,9 +1,8 @@
 {
   "schema_version": 1,
-  "review_date": "2026-12-09",
   "count": 22,
-  "counting_rule": "22 条具名配色记录，含不同用途和历史版本；不宣称是 22 套用户定稿，不按每个对象颜色或每个微调重复计数。",
-  "default_policy": "本库不会改变当前图表默认颜色；按当前稿、图例语义和最新用户决定选择。",
+  "counting_rule": "22 条按用途收录的配色方案；相同色集的重复使用不另计。",
+  "default_policy": "按当前图例语义与任务要求选用，库中顺序不代表默认类别映射。",
   "palettes": [
     {
       "id": "dunhuang-reference",
@@ -17,12 +16,12 @@
         "#858D7E",
         "#BE4A36"
       ],
-      "status": "user_reference_not_final",
-      "scope": "参考色卡；先前机械套色版本被用户要求继续改进。",
+      "status": "reference_only",
+      "scope": "风格参考，按当前图表选择和调整。",
       "evidence": [
         "reference-dunhuang"
       ],
-      "note": "按原图印出的 HEX 与 RGB 抄录；保留参考，不恢复成全套图的默认定稿。"
+      "note": "按参考图标注的 HEX 与 RGB 保存，仅作选色参考。"
     },
     {
       "id": "pastel-six",
@@ -36,7 +35,7 @@
         "#ABDAEC",
         "#97D1A0"
       ],
-      "status": "user_selected_for_chart",
+      "status": "scoped_category_palette",
       "scope": "特定类型结构图的六个具体类别。",
       "evidence": [
         "reference-pastel-six",
@@ -71,12 +70,12 @@
           ]
         }
       ],
-      "status": "historical_implementation",
-      "scope": "当轮文博规范制作的蓝粉比较色。",
+      "status": "optional_layout_palette",
+      "scope": "文博比较图的蓝粉比较色。",
       "evidence": [
         "native-cmyk-pair"
       ],
-      "note": "不以无 ICC 的公式换算冒充精确 RGB；与后续 RGB 蓝粉版本分别保存。"
+      "note": "不以无 ICC 的公式换算冒充精确 RGB；与 RGB 蓝粉版本分别保存。"
     },
     {
       "id": "redesign-blue-pink",
@@ -87,10 +86,10 @@
         "#E9A0AC",
         "#BD7088"
       ],
-      "status": "historical_implementation",
-      "scope": "11 月重排版的比较图及强调色。",
+      "status": "optional_layout_palette",
+      "scope": "重排版的比较图及强调色。",
       "evidence": [
-        "november-redesign"
+        "comparison-layout"
       ],
       "note": "三色角色不同；不是三档数量色阶。"
     },
@@ -105,12 +104,12 @@
         "#BD7088",
         "#884359"
       ],
-      "status": "historical_implementation",
-      "scope": "博物馆展览地理分布的历史分段填色。",
+      "status": "optional_layout_palette",
+      "scope": "博物馆展览地理分布的分段填色。",
       "evidence": [
-        "november-redesign"
+        "comparison-layout"
       ],
-      "note": "按原地图分段使用，未恢复通用阈值；不是后来 1—5 项的常设展色阶。",
+      "note": "按原地图分段使用，未恢复通用阈值；不是 1—5 项的常设展色阶。",
       "auxiliary_colors": {
         "zero_or_unselected": "#E3E5E8"
       }
@@ -126,10 +125,10 @@
         "#6786AF",
         "#456696"
       ],
-      "status": "historical_implementation",
-      "scope": "考古类博物馆省域分布历史分段填色。",
+      "status": "optional_layout_palette",
+      "scope": "考古类博物馆省域分布分段填色。",
       "evidence": [
-        "november-redesign"
+        "comparison-layout"
       ],
       "note": "分段随原图定义；不能直接套用 1—5 项数量刻度。",
       "auxiliary_colors": {
@@ -149,12 +148,12 @@
         "#B47A60",
         "#CFD4DB"
       ],
-      "status": "historical_superseded_for_reference_six",
-      "scope": "六色色卡修订前的类型结构版本。",
+      "status": "alternative_category_palette",
+      "scope": "类型结构的七色备选方案。",
       "evidence": [
-        "november-redesign"
+        "comparison-layout"
       ],
-      "note": "保留历史次序，不发布真实类别表；不能覆盖后来的指定六色。"
+      "note": "保留方案次序，不发布真实类别表；不能覆盖的指定六色。"
     },
     {
       "id": "type-seven-publication",
@@ -169,12 +168,12 @@
         "#AA6D54",
         "#B7BDC5"
       ],
-      "status": "historical_superseded_for_reference_six",
-      "scope": "后续精修版的类别基色。",
+      "status": "alternative_category_palette",
+      "scope": "精修版的类别基色。",
       "evidence": [
-        "november-publication"
+        "category-layout"
       ],
-      "note": "历史代码还按数值用 OKLab 生成深浅；这七个基色不代表每个条段的最终填色。"
+      "note": "配色实现还按数值用 OKLab 生成深浅；这七个基色不代表每个条段的最终填色。"
     },
     {
       "id": "permanent-count-five",
@@ -187,12 +186,12 @@
         "#A7657B",
         "#914860"
       ],
-      "status": "user_encoding_with_historical_palette",
+      "status": "shared_count_scale",
       "scope": "每个分段项数 1—5，共同刻度，多深少浅。",
       "evidence": [
         "confirmed-count-palettes"
       ],
-      "note": "用户确认编码方式；精确色值来自当轮制作记录，不等于用户逐个输入 HEX。"
+      "note": "两组使用同一 1–5 项数量刻度，各自按分段项数选色。"
     },
     {
       "id": "thematic-count-five",
@@ -205,12 +204,12 @@
         "#607EA8",
         "#436494"
       ],
-      "status": "user_encoding_with_historical_palette",
+      "status": "shared_count_scale",
       "scope": "每个分段项数 1—5，共同刻度，多深少浅。",
       "evidence": [
         "confirmed-count-palettes"
       ],
-      "note": "用户确认编码方式；精确色值来自当轮制作记录，不等于用户逐个输入 HEX。"
+      "note": "两组使用同一 1–5 项数量刻度，各自按分段项数选色。"
     },
     {
       "id": "early-comparison",
@@ -220,12 +219,12 @@
         "#153E5C",
         "#B44A3A"
       ],
-      "status": "historical_code_not_user_final",
+      "status": "optional_palette_not_brand_default",
       "scope": "两类材料的比较色。",
       "evidence": [
         "script-build_visuals"
       ],
-      "note": "原代码可证实曾设定此组合；未找到逐套用户终审证据，不列为统一品牌默认。"
+      "note": "可选分析配色，不是统一品牌默认值；使用前核对图例、对比度与数据含义。"
     },
     {
       "id": "early-four",
@@ -237,12 +236,12 @@
         "#B44A3A",
         "#C8943E"
       ],
-      "status": "historical_code_not_user_final",
-      "scope": "历史四组分类的区分色；不继承分类内容。",
+      "status": "optional_palette_not_brand_default",
+      "scope": "四组分类的区分色；不继承分类内容。",
       "evidence": [
         "script-build_visuals"
       ],
-      "note": "原代码可证实曾设定此组合；未找到逐套用户终审证据，不列为统一品牌默认。"
+      "note": "可选分析配色，不是统一品牌默认值；使用前核对图例、对比度与数据含义。"
     },
     {
       "id": "early-six",
@@ -256,12 +255,12 @@
         "#6D7890",
         "#8B6C9C"
       ],
-      "status": "historical_code_not_user_final",
-      "scope": "历史主题分类及网络图的类别色集合。",
+      "status": "optional_palette_not_brand_default",
+      "scope": "主题分类及网络图的类别色集合。",
       "evidence": [
         "script-build_second_order_current"
       ],
-      "note": "原代码可证实曾设定此组合；未找到逐套用户终审证据，不列为统一品牌默认。"
+      "note": "可选分析配色，不是统一品牌默认值；使用前核对图例、对比度与数据含义。"
     },
     {
       "id": "early-rose-heat",
@@ -274,12 +273,12 @@
         "#C9776B",
         "#B94C3E"
       ],
-      "status": "historical_code_not_user_final",
+      "status": "optional_palette_not_brand_default",
       "scope": "早期热图分段颜色；阈值需按新输入重新定义。",
       "evidence": [
         "script-render_chart16_pil"
       ],
-      "note": "原代码可证实曾设定此组合；未找到逐套用户终审证据，不列为统一品牌默认。"
+      "note": "可选分析配色，不是统一品牌默认值；使用前核对图例、对比度与数据含义。"
     },
     {
       "id": "early-green-eight",
@@ -295,12 +294,12 @@
         "#78C0BC",
         "#0E6260"
       ],
-      "status": "historical_code_not_user_final",
-      "scope": "历史组内词条的区分色；次序不是数量刻度。",
+      "status": "optional_palette_not_brand_default",
+      "scope": "组内词条的区分色；次序不是数量刻度。",
       "evidence": [
         "script-build_term_penetration"
       ],
-      "note": "原代码可证实曾设定此组合；未找到逐套用户终审证据，不列为统一品牌默认。"
+      "note": "可选分析配色，不是统一品牌默认值；使用前核对图例、对比度与数据含义。"
     },
     {
       "id": "early-coral-eight",
@@ -316,12 +315,12 @@
         "#C46B52",
         "#9F3F30"
       ],
-      "status": "historical_code_not_user_final",
+      "status": "optional_palette_not_brand_default",
       "scope": "另一组词条的区分色；并非单调亮度色阶。",
       "evidence": [
         "script-build_term_penetration"
       ],
-      "note": "原代码可证实曾设定此组合；未找到逐套用户终审证据，不列为统一品牌默认。"
+      "note": "可选分析配色，不是统一品牌默认值；使用前核对图例、对比度与数据含义。"
     },
     {
       "id": "early-frequency-four",
@@ -333,12 +332,12 @@
         "#B44A3A",
         "#6B7280"
       ],
-      "status": "historical_code_not_user_final",
-      "scope": "历史频次类别区分。",
+      "status": "optional_palette_not_brand_default",
+      "scope": "频次类别区分。",
       "evidence": [
         "script-render_frequency_pil"
       ],
-      "note": "原代码可证实曾设定此组合；未找到逐套用户终审证据，不列为统一品牌默认。"
+      "note": "可选分析配色，不是统一品牌默认值；使用前核对图例、对比度与数据含义。"
     },
     {
       "id": "early-lifespan-four",
@@ -350,12 +349,12 @@
         "#527D91",
         "#C9943D"
       ],
-      "status": "historical_code_not_user_final",
-      "scope": "历史二维分类的四类区分色。",
+      "status": "optional_palette_not_brand_default",
+      "scope": "二维分类的四类区分色。",
       "evidence": [
         "script-build_term_lifespan_quadrant"
       ],
-      "note": "原代码可证实曾设定此组合；未找到逐套用户终审证据，不列为统一品牌默认。"
+      "note": "可选分析配色，不是统一品牌默认值；使用前核对图例、对比度与数据含义。"
     },
     {
       "id": "early-turnover-three",
@@ -366,12 +365,12 @@
         "#153E5C",
         "#0F766E"
       ],
-      "status": "historical_code_not_user_final",
-      "scope": "历史首次、延续与再出现三类状态区分。",
+      "status": "optional_palette_not_brand_default",
+      "scope": "首次、延续与再出现三类状态区分。",
       "evidence": [
         "script-render_chart55_pil"
       ],
-      "note": "原代码可证实曾设定此组合；未找到逐套用户终审证据，不列为统一品牌默认。"
+      "note": "可选分析配色，不是统一品牌默认值；使用前核对图例、对比度与数据含义。"
     },
     {
       "id": "early-vocab-four",
@@ -383,12 +382,12 @@
         "#5E8C9C",
         "#B44A3A"
       ],
-      "status": "historical_code_not_user_final",
-      "scope": "历史结构图的四类颜色；不自动视为连续色阶。",
+      "status": "optional_palette_not_brand_default",
+      "scope": "结构图的四类颜色；不自动视为连续色阶。",
       "evidence": [
         "script-build_vocab_structure"
       ],
-      "note": "原代码可证实曾设定此组合；未找到逐套用户终审证据，不列为统一品牌默认。"
+      "note": "可选分析配色，不是统一品牌默认值；使用前核对图例、对比度与数据含义。"
     },
     {
       "id": "early-complexity-three",
@@ -399,12 +398,12 @@
         "#527D91",
         "#B44A3A"
       ],
-      "status": "historical_code_not_user_final",
-      "scope": "历史分组图的三档类别颜色。",
+      "status": "optional_palette_not_brand_default",
+      "scope": "分组图的三档类别颜色。",
       "evidence": [
         "script-build_complexity_visual"
       ],
-      "note": "原代码可证实曾设定此组合；未找到逐套用户终审证据，不列为统一品牌默认。"
+      "note": "可选分析配色，不是统一品牌默认值；使用前核对图例、对比度与数据含义。"
     },
     {
       "id": "scatter-blue-pink-neutral",
@@ -417,10 +416,10 @@
         "#914860",
         "#9299A4"
       ],
-      "status": "historical_implementation",
+      "status": "optional_layout_palette",
       "scope": "双领域散点图的主色、深色强调与中性点。",
       "evidence": [
-        "scatter-december"
+        "scatter-palette"
       ],
       "note": "不是五档顺序色阶。",
       "auxiliary_colors": {

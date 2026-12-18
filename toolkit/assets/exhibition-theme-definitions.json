@@ -1,6 +1,6 @@
 {
-  "scope": "historical_exhibition_theme_scheme_2026-12-05",
-  "note": "Historical definitions and included content only; no project records or statistical results. Reassess applicability for a new study.",
+  "scope": "exhibition-nine-themes-v1",
+  "note": "Definitions and included content only; no project records or statistical results. Assess applicability before use.",
   "categories": [
     {
       "name": "通史与历史专题",

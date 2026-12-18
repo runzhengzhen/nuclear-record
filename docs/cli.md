@@ -7,7 +7,7 @@
 ```bash
 python3 nr.py new /path/to/my-story --title '我的选题'
 python3 nr.py status /path/to/my-story
-python3 nr.py handoff /path/to/my-story --done '完成本轮要求' --next '从当前稿继续处理待核项' --unresolved '仍需核对的内容' --input '本地当前稿版本'
+python3 nr.py handoff /path/to/my-story --done '完成当前任务要求' --next '从当前稿继续处理待核项' --unresolved '仍需核对的内容' --input '本地当前稿版本'
 ```
 
 `new` 只接受不存在的新目录，现有项目拒绝覆盖。它创建数字前缀分区、空表头模板、作业配置和 `.nr/project.json`。状态记录初始待开始；使用者根据实际完成情况填写状态和依据，工具不推断用户已经确认。
@@ -25,14 +25,14 @@ python3 nr.py chart --data /path/to/chart-data.csv --output /path/to/chart.svg -
 python3 nr.py preflight --job /path/to/chart-job.json
 ```
 
-这些命令转交 `toolkit/scripts/` 的已有接口，`--help` 查看精确参数。collect 会联网，只抓指定清单；其他命令不自动采集。SVG 是数据层草图，不是完整品牌成品。新工作区的字段模板没有真实观察表，要先准备并核验本轮数据。
+这些命令转交 `toolkit/scripts/` 的已有接口，`--help` 查看精确参数。collect 会联网，只抓指定清单；其他命令不自动采集。`chart` 输出可编辑 SVG 数据层，限“常设展／专题展”两组和 1–5 的整数；不自动加入品牌素材。其他图形可让 Agent 直接编写 SVG，见[SVG 与代码制图](../handbook/svg-and-code-charts.md)。新工作区的字段模板没有真实观察表，要先准备并核验当前任务数据。
 
-macOS Illustrator 使用独立 runner，应用路径显式指定：
+需要 Adobe 编辑时，macOS Illustrator 使用独立 runner，应用路径显式指定：
 
 ```bash
-ILLUSTRATOR_APP='/Applications/Adobe Illustrator 2022/Adobe Illustrator.app' toolkit/scripts/run_illustrator_jsx.sh toolkit/scripts/import_svg_to_ai.jsx /path/to/chart-job.json
+ILLUSTRATOR_APP='/path/to/Illustrator.app' toolkit/scripts/run_illustrator_jsx.sh toolkit/scripts/import_svg_to_ai.jsx /path/to/chart-job.json
 python3 nr.py preflight --job /path/to/chart-job.json --stage export
-ILLUSTRATOR_APP='/Applications/Adobe Illustrator 2022/Adobe Illustrator.app' toolkit/scripts/run_illustrator_jsx.sh toolkit/scripts/export_ai_to_png.jsx /path/to/chart-job.json
+ILLUSTRATOR_APP='/path/to/Illustrator.app' toolkit/scripts/run_illustrator_jsx.sh toolkit/scripts/export_ai_to_png.jsx /path/to/chart-job.json
 ```
 
 ## 交付清单

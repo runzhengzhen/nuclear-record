@@ -1,20 +1,19 @@
 {
-  "review_date": "2026-12-09",
   "sources": [
     {
       "id": "reference-dunhuang",
-      "kind": "recovered_reference_image",
-      "label": "2026-11-13 用户提供的敦煌壁画风配色卡；从既有会话工具返回图像恢复。原图署名：小蒙的代码美学。"
+      "kind": "reference_image",
+      "label": "敦煌壁画风参考色卡。原图署名：小蒙的代码美学。"
     },
     {
       "id": "reference-pastel-six",
-      "kind": "recovered_user_image",
-      "label": "2026-11-13 用户明确指定的六色参考图；图上标注 Microbiome 及 DOI 10.1186/s40168-026-02356-2。"
+      "kind": "reference_image",
+      "label": "浅色六色参考图，图上标注 Microbiome 及 DOI 10.1186/s40168-026-02356-2。"
     },
     {
       "id": "reference-six-implementation",
-      "kind": "recovered_script_from_session",
-      "label": "2026-11-13 revise_palette_borders.py：指定六色与独立浅灰的实际应用。",
+      "kind": "palette_parameters",
+      "label": "六个类别色与独立浅灰的配色方案。",
       "lines": [
         8,
         8
@@ -22,22 +21,22 @@
     },
     {
       "id": "native-cmyk-pair",
-      "kind": "historical_script",
-      "label": "2026-10-24 render.jsx 的成熟样图原始蓝粉颜色。",
+      "kind": "palette_parameters",
+      "label": "成熟样图中保留原色彩空间的 CMYK 蓝粉。",
       "lines": [
         8,
         8
       ]
     },
     {
-      "id": "november-redesign",
-      "kind": "recovered_script_from_session",
-      "label": "2026-11-13 build_redesign.py 的历史执行输入；只恢复到私有复查目录，未重跑。"
+      "id": "comparison-layout",
+      "kind": "palette_parameters",
+      "label": "比较图、地图分段及类型结构的可选配色。"
     },
     {
-      "id": "november-publication",
-      "kind": "recovered_script_from_session",
-      "label": "2026-11-13 refine_for_publication.py 的历史执行输入；未重跑。",
+      "id": "category-layout",
+      "kind": "palette_parameters",
+      "label": "类型结构的可选类别基色。",
       "lines": [
         23,
         23
@@ -45,58 +44,58 @@
     },
     {
       "id": "confirmed-count-palettes",
-      "kind": "published_palette",
-      "label": "2026-11-19 双组数量色阶及原制作核对记录；用户明确按每个分段项数选择深浅。"
+      "kind": "palette_parameters",
+      "label": "双组数量色阶，按每个分段项数选择深浅。"
     },
     {
       "id": "script-build_visuals",
-      "kind": "historical_script",
-      "label": "build_visuals.py 中的原配色常量；未重跑旧分析。"
+      "kind": "palette_parameters",
+      "label": "两类比较色与四维分析类别色。"
     },
     {
       "id": "script-build_second_order_current",
-      "kind": "historical_script",
-      "label": "build_second_order_current.py 中的原配色常量；未重跑旧分析。"
+      "kind": "palette_parameters",
+      "label": "主题分类与网络图的类别色。"
     },
     {
       "id": "script-render_chart16_pil",
-      "kind": "historical_script",
-      "label": "render_chart16_pil.py 中的原配色常量；未重跑旧分析。"
+      "kind": "palette_parameters",
+      "label": "热图的分段颜色。"
     },
     {
       "id": "script-build_term_penetration",
-      "kind": "historical_script",
-      "label": "build_term_penetration.py 中的原配色常量；未重跑旧分析。"
+      "kind": "palette_parameters",
+      "label": "词条分组的区分色。"
     },
     {
       "id": "script-render_frequency_pil",
-      "kind": "historical_script",
-      "label": "render_frequency_pil.py 中的原配色常量；未重跑旧分析。"
+      "kind": "palette_parameters",
+      "label": "频次类别色。"
     },
     {
       "id": "script-build_term_lifespan_quadrant",
-      "kind": "historical_script",
-      "label": "build_term_lifespan_quadrant.py 中的原配色常量；未重跑旧分析。"
+      "kind": "palette_parameters",
+      "label": "词条寿命象限的区分色。"
     },
     {
       "id": "script-render_chart55_pil",
-      "kind": "historical_script",
-      "label": "render_chart55_pil.py 中的原配色常量；未重跑旧分析。"
+      "kind": "palette_parameters",
+      "label": "词条延续状态色。"
     },
     {
       "id": "script-build_vocab_structure",
-      "kind": "historical_script",
-      "label": "build_vocab_structure.py 中的原配色常量；未重跑旧分析。"
+      "kind": "palette_parameters",
+      "label": "词汇结构的类别色。"
     },
     {
       "id": "script-build_complexity_visual",
-      "kind": "historical_script",
-      "label": "build_complexity_visual.py 中的原配色常量；未重跑旧分析。"
+      "kind": "palette_parameters",
+      "label": "复杂度分组色。"
     },
     {
-      "id": "scatter-december",
-      "kind": "historical_script",
-      "label": "2026-12-04 散点精修版 build_layout.py；用户要求保持此前配色风格，具体色值来自实现。",
+      "id": "scatter-palette",
+      "kind": "palette_parameters",
+      "label": "双变量散点图的主色、强调色和中性色。",
       "lines": [
         5,
         5

@@ -6,4 +6,4 @@
 
 Photoshop 的配置、请求、合成作业示例及锁定依赖清单位于 assets/；不包含 node_modules、商业软件或真实图片。[安装与调用](../handbook/photoshop-and-mcp.md) 说明标准 MCP、direct JSX、分层 PSD／PNG 合成，以及离线 PSD／SVG／清单导出。
 
-项目入口为根目录 nr.py，工具也可单独调用。具体输入输出和依赖见 [代码地图](../docs/code-map.md)。真实输入和输出放在用户自己的本地工作区，原件保持不变。
+不依赖 Adobe 的方法见 [SVG 与代码制图](../handbook/svg-and-code-charts.md)。项目入口为根目录 nr.py，工具也可单独调用。具体输入输出和依赖见 [代码地图](../docs/code-map.md)。真实输入和输出放在用户自己的本地工作区，原件保持不变。

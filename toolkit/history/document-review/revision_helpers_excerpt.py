@@ -1,4 +1,4 @@
-"""Historical OOXML helper excerpt, 2026-12-06 (not a DOCX CLI).
+"""OOXML helper excerpt for plain-text paragraphs (not a DOCX CLI).
 Exact helper functions extracted from the original review script; article text,
 reviewer comments, source URLs, file paths and automatic file writes omitted.
 Caller must supply ps (original paragraph list), rid (unused revision ID), stamp

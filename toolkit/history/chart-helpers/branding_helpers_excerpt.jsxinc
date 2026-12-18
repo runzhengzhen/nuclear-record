@@ -1,4 +1,4 @@
-// Distilled from the 2026-12-05 chart text-alignment implementation.
+// Editable text alignment using a temporary outlined copy.
 // No project data, text, paths or automatic execution. Apply only to a working copy.
 // x and centerY are in pt, top-left origin with positive y down.
 function nrAlignEditableText(textFrame, x, centerY, align) {
