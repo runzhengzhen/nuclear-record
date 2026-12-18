@@ -87,7 +87,7 @@
     },
     {
       "path": "docs/assets/nuclear-record-features-zh.png",
-      "sha256": "f5a0ba5e2884696deb7de147b96eb59ab120748c21b57fce96230de7489a11f6"
+      "sha256": "25ac09c24439e7c6a1ceed33ca4a199a5e546ac387765b72dd9813291ccb9b07"
     },
     {
       "path": "docs/assets/nuclear-record-hero.png",
@@ -567,7 +567,7 @@
     },
     {
       "path": "tools/check_privacy.py",
-      "sha256": "b39fa1af2361855b50d1f37ff48f9ab4eac612dfe32028e5b209e5b294b5e3fa"
+      "sha256": "eaec27a7f2a46a14ff1654abaa9a6d0c5518988748c25b532f2d2d314f10220e"
     },
     {
       "path": "tools/index_code.py",
