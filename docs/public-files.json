@@ -39,11 +39,11 @@
     },
     {
       "path": "NOTICE",
-      "sha256": "f2808d21e9c46aff20eebd97903b2ef03741f4c1877879dc6c71a129faae86e5"
+      "sha256": "7e757814a7e43d76552864d8db99ae0cad5fc2908b39fcf05adb71316ce6314a"
     },
     {
       "path": "README.md",
-      "sha256": "d490a6dbae4fb7cdde286c910cea17ab891206e6474728975acfeaa76b03f56d"
+      "sha256": "378e6fd7b6aea7d07cf986a3b9c6f65d0a3e64509e16571e7812523ef461e0fb"
     },
     {
       "path": "SECURITY.md",

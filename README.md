@@ -180,9 +180,9 @@ python3 nr.py chart \
 
 ## 报道案例
 
-### 从家门口到登机口要花多少时间？25所机场便利度分析
+### [从家门口到登机口要花多少时间？25所机场便利度分析](https://mp.weixin.qq.com/s?__biz=MzI5NTkwOTU0Ng==&mid=2247495251&idx=1&sn=df4c5ec61cb68ba2f5c4178b1671410c&chksm=ed3c248bfd719681baefa8555fd8c26f9ccb17d900a6f8a01577591137a679946cb8edcfa72b#rd)
 
-**甄润铮参与写作与制图。** 报道以 25 座机场为样本，从中心城区火车站出发，比较公共交通、打车与自驾的时间和费用，再看通过安检后走到登机口需要多久。
+报道以 25 座机场为样本，从中心城区火车站出发，比较公共交通、打车与自驾的时间和费用，再看通过安检后走到登机口需要多久。
 
 下面三张图均来自当时的报道，使用 AI 辅助分析、脚本制图与 Illustrator 编辑流程完成。这些制图方法、字体配色和 Logo／水印规范，已经整理进本项目，可以用于自己的选题。
 
@@ -195,9 +195,7 @@ python3 nr.py chart \
   <tr><td align="center">公共交通耗时</td><td align="center">出租车估价</td><td align="center">公共交通与驾车对比</td></tr>
 </table>
 
-点击图片查看大图。[阅读完整报道](https://mp.weixin.qq.com/s?__biz=MzI5NTkwOTU0Ng==&mid=2247495251&idx=1&sn=df4c5ec61cb68ba2f5c4178b1671410c&chksm=ed3c248bfd719681baefa8555fd8c26f9ccb17d900a6f8a01577591137a679946cb8edcfa72b#rd) · [制图规范](standards/visual-standard.md) · [Illustrator 制图流程](handbook/illustrator-and-mcp.md)
-
-原报道署名：文字｜万辉辉、甄润铮；制图｜甄润铮、万辉辉；编辑｜王新、蔡翌希；排版｜万辉辉。图片保留原貌，展示的是报道当时的数据与查询条件。
+点击图片查看大图。[制图规范](standards/visual-standard.md) · [Illustrator 制图流程](handbook/illustrator-and-mcp.md)
 
 ## 参与改进
 
@@ -213,12 +211,12 @@ python3 nr.py chart \
 
 ## 愿景
 
-我们希望有一天，媒体人、记者们也能够像工程师使用 GitHub 管理项目一样，管理自己的案头工作、管理自己的信源，和自己的同事协作。
+我希望有一天，媒体人、记者们也能够像工程师使用 GitHub 管理项目一样，管理自己的案头工作、管理自己的信源，和自己的同事协作。
 
-随着 Agent 的普及，我们相信这一天终会到来。我们终将见证媒体真正系统性变革的一天。
+随着 Agent 的普及，我相信这一天终会到来。我终将见证媒体真正系统性变革的一天。
 
 ---
 
 [核真录](https://jc.nju.edu.cn/info/1031/6471.htm)是南京大学新闻传播学院的教学实验媒体，开展事实核查与数据新闻实践。本项目整理了相关实践中形成的方法与工具，感谢南京大学的培养。
 
-本项目采用 [MIT 开源许可](LICENSE)，允许使用、修改、商用与再分发，请保留版权和许可声明。项目非学院官方发行；第三方字体、Logo、品牌素材及报道图片的权利说明见 [NOTICE](NOTICE)。
+本项目采用 [MIT 开源许可](LICENSE)，允许使用、修改、商用与再分发，请保留版权和许可声明。第三方字体、Logo、品牌素材及报道图片的权利说明见 [NOTICE](NOTICE)。
