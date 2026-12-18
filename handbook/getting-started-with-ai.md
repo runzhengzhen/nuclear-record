@@ -1,5 +1,7 @@
 # 让 Agent 带你开始
 
+**简体中文** · [English](getting-started-with-ai.en.md)
+
 把项目链接发给 Codex、WorkBuddy 等能读取网页或文件的 Agent：
 
 > 我想用核真录：https://github.com/runzhengzhen/nuclear-record 。请先读项目说明，带我做一次。我不懂代码，每次只教我一步，能替我操作的请直接完成。

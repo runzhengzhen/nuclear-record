@@ -4,6 +4,8 @@
   <img src="docs/assets/nuclear-record-hero.png" alt="核真录：用数据，讲故事。" width="1280">
 </p>
 
+<p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
+
 <p align="center">
   <a href="https://github.com/runzhengzhen/nuclear-record/tags"><img src="https://img.shields.io/github/v/tag/runzhengzhen/nuclear-record?style=flat-square&amp;label=version&amp;color=7C83D4" alt="Version"></a>
   <a href="https://github.com/runzhengzhen/nuclear-record/blob/main/docs/cli.md"><img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python 3.10+"></a>

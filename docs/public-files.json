@@ -23,7 +23,7 @@
     },
     {
       "path": "AGENTS.md",
-      "sha256": "8912abc638cb18b1a6a8f0624e6f3160010105af9339771567452e344ee59d4f"
+      "sha256": "218d92dbb5f20905e5c12058a84c4c891fbf4dd772bd14daa74a3a3bf659b0ec"
     },
     {
       "path": "CODE_OF_CONDUCT.md",
@@ -42,8 +42,12 @@
       "sha256": "7a5dd152576743530a719cad3017f399bc91342e7dc234c04b9e64fca9b7b184"
     },
     {
+      "path": "README.en.md",
+      "sha256": "7b556eeff25daab2924fd676b2636d5bc9b17200f03626e3fed52da4ff4c304b"
+    },
+    {
       "path": "README.md",
-      "sha256": "a5cfb11a80a950f884aff9c380697db5e39c04b90863df07c1c28339a4492674"
+      "sha256": "f80053c034d9d1974a9b3ad20dc8fca868bcd76bc74a76784db0c7308cb950e3"
     },
     {
       "path": "SECURITY.md",
@@ -82,8 +86,12 @@
       "sha256": "683339df71fcc00840324e82389c68ddc933820db1790dc273ff09f9b69015ab"
     },
     {
+      "path": "docs/cli.en.md",
+      "sha256": "5b159a88e1e9278a91c47a626a112388030ce2e848e0e5f1a1af776547e97970"
+    },
+    {
       "path": "docs/cli.md",
-      "sha256": "55bb21e2f109e4d30be47b77c07dc16d3200006de27cc74dc73c61c964c012b2"
+      "sha256": "399cef4022a21aeb365298ef3dea7f931598f6f09334bd828d1fc82c4f3768bc"
     },
     {
       "path": "docs/code-index.json",
@@ -146,8 +154,12 @@
       "sha256": "b761e2bb2579f3897b29e3ca7e0f4a4c16f229064dcb7bdb242f4ef7153bfee4"
     },
     {
+      "path": "handbook/getting-started-with-ai.en.md",
+      "sha256": "1728d3c3c8874f3bd7b57c12706f65f0006a6af7155afdd131c06593dd38a06e"
+    },
+    {
       "path": "handbook/getting-started-with-ai.md",
-      "sha256": "a34e207925c2385f6ad18d02ca4e26c84e089a30de9132e7292a9416ce41c2e0"
+      "sha256": "7f24ac548ffa0900737a5698d3f5e6e55ef80249c5b5af71f3a7c875d8a1ef25"
     },
     {
       "path": "handbook/handoff-template.md",
@@ -238,8 +250,12 @@
       "sha256": "cff4901c8dd5cd102ae71731b8b626e80b240fc6269a364aeb3a67c029702378"
     },
     {
+      "path": "standards/palette-library.en.md",
+      "sha256": "7754bba9941671ab2940ceb61e76c7b0102701a98d6263f54f83a953d9f8da11"
+    },
+    {
       "path": "standards/palette-library.md",
-      "sha256": "c872a8a29aa629850509038da019ea88c9950a9a917c046fba799bd933b8e110"
+      "sha256": "713818f264c4c34c28ca2c8861df31406ec8df724feacad9eb8f96ef2b620712"
     },
     {
       "path": "standards/visual-standard.md",

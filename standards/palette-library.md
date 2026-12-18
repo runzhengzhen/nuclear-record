@@ -1,5 +1,7 @@
 # 核真录色卡库
 
+**简体中文** · [English](palette-library.en.md)
+
 收录 21 条按用途区分的配色方案：参考色卡、类别色、数量色阶、地图分段与散点图配色。选择时先看数据含义，再看颜色。
 
 [机器可读参数](../toolkit/assets/palette-library.json)包含色值、色彩空间、顺序和适用范围；参考来源与署名见项目 `docs/palette-evidence.json`。
