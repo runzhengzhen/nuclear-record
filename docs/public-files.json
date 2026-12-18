@@ -31,7 +31,7 @@
     },
     {
       "path": "CONTRIBUTING.md",
-      "sha256": "6971e79513b991c43ce50f6697e1eb135040fef34339678135726cabe96ce675"
+      "sha256": "a921ecc4fd280cbda0c20c975680e522fa15baf9c48bf9c86909820cc1bcd0f9"
     },
     {
       "path": "LICENSE",
@@ -43,11 +43,11 @@
     },
     {
       "path": "README.en.md",
-      "sha256": "29b25b35e1dfdaf704abab77d800fbd3cf4453955a6577c06f4852493129154a"
+      "sha256": "233b3e4160b1e05df67b228a75ec4c14f1155a4258e4736e8cd1d5f8dfbbd4d4"
     },
     {
       "path": "README.md",
-      "sha256": "d2fbb3e8004ed92eb5f235420395eb6bc444ae9f5f6a830abd378be926f74a86"
+      "sha256": "afdf278ff8c53865832c9c21f2f1fa4d34b3590b0a8bb514a7e5235f9e8d9e3e"
     },
     {
       "path": "SECURITY.md",

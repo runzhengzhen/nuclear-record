@@ -1,4 +1,4 @@
-# 参与核真录
+# 参与这个项目
 
 欢迎改进说明、模板、示例和工具，不必会写代码才可以参与。遇到问题可提交 [Issue](https://github.com/runzhengzhen/nuclear-record/issues/new/choose)，写清想完成什么、卡在哪一步。
 

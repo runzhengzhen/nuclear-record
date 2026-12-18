@@ -14,11 +14,11 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-64A58B?style=flat-square" alt="License: MIT"></a>
 </p>
 
-Nuclear Record (核真录) is an **AI-assisted toolkit for fact-checking and data journalism**. Use it to organize research, check sources, analyze data, revise drafts and make charts—and help colleagues pick up where you left off.
+This project is an **AI-assisted toolkit for fact-checking and data journalism**, developed from the practices of Nanjing University’s Nuclear Record (核真录) platform. Use it to organize research, check sources, analyze data, revise drafts and make charts—and help colleagues pick up where you left off.
 
 Read the guides, use the templates, or ask an AI agent to work through the project with you. **You can create SVG charts directly or compose images locally without installing Adobe software.**
 
-[Quick start](#-quick-start) · [Vision](#-vision) · [What you can do](#-what-you-can-do) · [Reporting in practice](#-reporting-in-practice) · [Contribute](#-contribute) · [Handbook](handbook/README.md)
+[Quick start](#-quick-start) · [Vision](#-vision) · [What you can do](#-what-you-can-do) · [Reporting in practice](#-reporting-in-practice) · [Contribute to this project](#-contribute-to-this-project) · [Handbook](handbook/README.md)
 
 This introduction, the [agent getting-started guide](handbook/getting-started-with-ai.en.md), [CLI guide](docs/cli.en.md) and [palette guide](standards/palette-library.en.md) are available in English. The remaining guides, templates, chart labels and CLI messages are currently in Chinese; your agent can translate and explain them as you work.
 
@@ -118,7 +118,7 @@ The three charts below appeared in the original report. They were made with AI-a
 
 Click a chart to view it at full size. [Visual standards](standards/visual-standard.md) · [Illustrator workflow](handbook/illustrator-and-mcp.md)
 
-## 🤝 Contribute
+## 🤝 Contribute to this project
 
 Help improve the guides, templates, fictional examples or tools. Report a problem in an [issue](https://github.com/runzhengzhen/nuclear-record/issues), or submit changes for review through **Fork → branch → pull request**.
 
@@ -129,6 +129,6 @@ Keep real drafts, confidential sources and interview material in separate worksp
 
 ---
 
-[Nuclear Record (核真录)](https://jc.nju.edu.cn/info/1031/6471.htm) is a teaching and experimental newsroom at Nanjing University's School of Journalism and Communication, where students practice fact-checking and data journalism. This project brings together methods and tools developed through that work. Thank you to Nanjing University for the education that made it possible.
+[Nuclear Record (核真录)](https://jc.nju.edu.cn/info/1031/6471.htm) is a teaching and experimental newsroom at Nanjing University's School of Journalism and Communication, where students practice fact-checking and data journalism. This toolkit is a separate project derived from that practice, bringing together its methods and tools. Thank you to Nanjing University for the education that made it possible.
 
 This project is released under the [MIT License](LICENSE), allowing use, modification, commercial use and redistribution with the copyright and license notices retained. See [NOTICE](NOTICE) for the rights covering third-party fonts, logos, brand assets and reporting images.

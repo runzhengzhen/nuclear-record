@@ -14,11 +14,11 @@
   <a href="https://github.com/runzhengzhen/nuclear-record/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-64A58B?style=flat-square" alt="License: MIT"></a>
 </p>
 
-核真录是一套用于**事实核查与数据新闻的 AI 辅助工具箱**：帮你整理资料、核对来源、分析数据、修改稿件和制作图表，也让同事能接着你的当前稿一起做。
+本项目是基于南京大学“核真录”实践衍生的**事实核查与数据新闻 AI 辅助工具箱**：帮你整理资料、核对来源、分析数据、修改稿件和制作图表，也让同事能接着你的当前稿一起做。
 
 可以直接阅读手册、使用模板，也可以把项目交给 Agent。**做图支持直接编写 SVG 和离线合成，不必先安装 Adobe。**
 
-[快速开始](#-快速开始) · [愿景](#-愿景) · [能做什么](#-能做什么) · [报道案例](#-报道案例) · [参与改进](#-参与改进) · [工作手册](handbook/README.md)
+[快速开始](#-快速开始) · [愿景](#-愿景) · [能做什么](#-能做什么) · [报道案例](#-报道案例) · [参与这个项目](#-参与这个项目) · [工作手册](handbook/README.md)
 
 ## 🚀 快速开始
 
@@ -120,7 +120,7 @@ python3 nr.py chart \
 
 点击图片查看大图。[制图规范](standards/visual-standard.md) · [Illustrator 制图流程](handbook/illustrator-and-mcp.md)
 
-## 🤝 参与改进
+## 🤝 参与这个项目
 
 欢迎修改说明、完善模板、补充虚构示例或改进工具。发现问题可提 [Issue](https://github.com/runzhengzhen/nuclear-record/issues)；改好后通过 **Fork → 分支 → PR** 交给大家审阅。
 
@@ -131,6 +131,6 @@ python3 nr.py chart \
 
 ---
 
-[核真录](https://jc.nju.edu.cn/info/1031/6471.htm)是南京大学新闻传播学院的教学实验媒体，开展事实核查与数据新闻实践。本项目整理了相关实践中形成的方法与工具，感谢南京大学的培养。
+[核真录](https://jc.nju.edu.cn/info/1031/6471.htm)是南京大学新闻传播学院的教学实验媒体，开展事实核查与数据新闻实践。本项目由相关实践衍生，整理其中形成的方法与工具，感谢南京大学的培养。
 
 本项目采用 [MIT 开源许可](LICENSE)，允许使用、修改、商用与再分发，请保留版权和许可声明。第三方字体、Logo、品牌素材及报道图片的权利说明见 [NOTICE](NOTICE)。
