@@ -2,6 +2,22 @@
   "scope": "project_handbook,standards,tools,blank_templates,fictional_examples_only,reviewed_homepage_display_image",
   "files": [
     {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
+      "sha256": "d531090064ed3327f4870a797c75838106401bdfc56315b0dc011eed73f823b2"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "sha256": "4c7bfe1ae5b4a527015ee67658de6a365b78c81c8d5c72710f12d35ce478f6b9"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/improvement.yml",
+      "sha256": "0a996b587bec96ff970453d649d735c70dfe9ddf37f2fa156bcdcf1cdb59e513"
+    },
+    {
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "sha256": "ec634d2105b4d53b16ec974c387776fce8e0200400eb9dba03a0d7578ceb8ccf"
+    },
+    {
       "path": ".gitignore",
       "sha256": "7e52716ad1044c408c7b9596d49f4697ed1b39cc60c5d4d44c50730b910c105f"
     },
@@ -10,8 +26,12 @@
       "sha256": "9eb19261ec7c40c04d5dc7137ef4efa63bb37fb8d04dfeac052ebe4ee7259c91"
     },
     {
+      "path": "CODE_OF_CONDUCT.md",
+      "sha256": "7b7952f10f32e4be3164b5ff7396e86b38e6ca93780d1d09487fb48c34efc68f"
+    },
+    {
       "path": "CONTRIBUTING.md",
-      "sha256": "5403b7ee30537f5533a73d820a270d3d9dd3820de3931c56af50f2f036d65ffb"
+      "sha256": "07d9acf16fee15aff72c36dd1e62cfe943fd1d79b890e92edc04b7d608b8462f"
     },
     {
       "path": "LICENSE",
@@ -23,7 +43,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "a871750012fbb93274b3fc424eeebfdc71639bea3f4eb1b9bda448b051686e31"
+      "sha256": "d490a6dbae4fb7cdde286c910cea17ab891206e6474728975acfeaa76b03f56d"
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "8e35519d34aa619c13dca7fcec58d6d6a95e894ac0144854a06f7f90d7915844"
     },
     {
       "path": "TOOLING.md",

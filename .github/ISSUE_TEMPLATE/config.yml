@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 安全与隐私问题（私密报告）
+    url: https://github.com/runzhengzhen/nuclear-record/security/advisories/new
+    about: 凭据泄露、私人材料意外公开或代码漏洞，请使用私密渠道。
+  - name: 让 Agent 带你开始
+    url: https://github.com/runzhengzhen/nuclear-record/blob/main/handbook/getting-started-with-ai.md
+    about: 第一次使用，先从手头的一件工作开始。

@@ -1,0 +1,33 @@
+name: 使用问题或错误
+description: 工具运行出错，或实际结果与说明不一致
+title: "[问题] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        不需要懂代码，描述你正在做的工作即可。请使用虚构或脱敏材料，不要上传真实信源、私人聊天、密钥或未发表稿件。
+        涉及安全或隐私泄露的问题，请使用 Security → Report a vulnerability。
+  - type: textarea
+    id: task
+    attributes:
+      label: 你原本想完成什么？
+      placeholder: 例如：想让 Agent 带我用示例数据做一张图。
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 在哪一步遇到了什么问题？
+      description: 写下操作顺序、预期结果和实际结果；报错请先检查并去掉敏感信息。
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 使用环境与版本（知道多少写多少）
+      placeholder: 系统、Agent、项目版本或提交；不知道可以留空。
+  - type: textarea
+    id: example
+    attributes:
+      label: 可复现的虚构示例（可选）
+      description: 只提供复现问题所需的最小材料。

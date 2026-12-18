@@ -1,0 +1,28 @@
+name: 文档与方法改进
+description: 哪句话不好懂、哪一步缺说明，或希望补充一种工作方法
+title: "[改进] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        不必先想好技术方案。告诉我们你在做什么、哪里不好用，或者直接给出修改建议。
+        不要贴出采访对象、私人信源、未发表稿件或其他敏感材料。
+  - type: textarea
+    id: context
+    attributes:
+      label: 你遇到的工作场景
+      placeholder: 例如：我是第一次使用 Agent 的记者，不知道查证任务该怎么开始。
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 希望改进什么？
+      description: 可以是文字修改、流程建议、模板、图表规范或新功能。
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: 相关页面或文件（可选）
+      placeholder: 粘贴仓库页面链接，或写下文件名。

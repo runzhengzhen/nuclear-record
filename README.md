@@ -207,7 +207,9 @@ python3 nr.py chart \
 
 公开仓库共同维护方法、模板和工具。具体稿件需要共同研究、写作或审阅时，先约定参与者与可见范围，在独立工作区中进行；未发表稿件、采访记录和私人资料不放进公开讨论。
 
-[贡献说明](CONTRIBUTING.md) · [协作方法](handbook/collaboration-playbook.md) · [全部工具](docs/code-map.md)
+[贡献说明](CONTRIBUTING.md) · [社区行为准则](CODE_OF_CONDUCT.md) · [安全政策](SECURITY.md) · [协作方法](handbook/collaboration-playbook.md) · [全部工具](docs/code-map.md)
+
+[查看项目动态](https://github.com/runzhengzhen/nuclear-record/activity) · [Stars](https://github.com/runzhengzhen/nuclear-record/stargazers) · [Watchers](https://github.com/runzhengzhen/nuclear-record/watchers) · [Forks](https://github.com/runzhengzhen/nuclear-record/forks)
 
 ## 愿景
 
