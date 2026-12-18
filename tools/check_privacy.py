@@ -25,6 +25,10 @@ TEXT_SUFFIXES = {".md", ".json", ".py", ".jsx", ".jsxinc", ".swift", ".sh", ".cj
 # another visual review; adding a PNG elsewhere does not bypass the text gate.
 REVIEWED_IMAGES = {
     "docs/assets/nuclear-record-hero.png": "683339df71fcc00840324e82389c68ddc933820db1790dc273ff09f9b69015ab",
+    "docs/assets/airport-public-transport.png": "bfb5d3deae2f8bdaebda355ce8176ffaeb39331d3b764e65e4fc72a6375d5dca",
+    "docs/assets/airport-taxi-fare.png": "6964e68a18d68506bfae5d26bd5e7b29eb288262dc4a8e54848cc96b4e2eef84",
+    "docs/assets/airport-transport-comparison.png": "35e0dcd75830435e3ca0a7fb8c13bef9395104c49eac9f83115dfb156e7495a9",
+    "docs/assets/example-chart-branded.png": "59b839b2dc187cfe99bc8ec4891317fb66f041b2f8dfbc1111556bb62987fcf7",
 }
 
 

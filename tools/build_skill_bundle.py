@@ -29,6 +29,8 @@ def build(output):
         shutil.copytree(ROOT / "toolkit" / name, output / name,
                         ignore=shutil.ignore_patterns("__pycache__", "*.pyc", "node_modules"))
     shutil.copytree(ROOT / "templates", output / "templates")
+    for name in ("LICENSE", "NOTICE"):
+        shutil.copy2(ROOT / name, output / name)
     return output
 
 

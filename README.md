@@ -9,7 +9,7 @@
   <a href="https://github.com/runzhengzhen/nuclear-record/blob/main/docs/cli.md"><img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python 3.10+"></a>
   <a href="https://github.com/runzhengzhen/nuclear-record/blob/main/handbook/README.md"><img src="https://img.shields.io/badge/docs-%E4%B8%AD%E6%96%87-5688B8?style=flat-square" alt="中文文档"></a>
   <a href="https://github.com/runzhengzhen/nuclear-record/blob/main/CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-64A58B?style=flat-square" alt="PRs welcome"></a>
-  <a href="https://github.com/runzhengzhen/nuclear-record/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Personal%20Noncommercial-8C92A0?style=flat-square" alt="License: Personal Noncommercial"></a>
+  <a href="https://github.com/runzhengzhen/nuclear-record/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-64A58B?style=flat-square" alt="License: MIT"></a>
 </p>
 
 核真录是一套用于**事实核查与数据新闻的 AI 辅助工具箱**。从[确定选题](templates/brief.md)、[查找和核对来源](handbook/data-and-evidence.md)，到[分析数据](handbook/research-methods.md)、[修改稿件](handbook/writing-and-review.md)、[制作图表](standards/visual-standard.md)，都能找到对应的方法、模板和工具。
@@ -18,39 +18,62 @@
 
 需要继续设计图表或处理图片时，可接入 [Illustrator](handbook/illustrator-and-mcp.md) 与 [Photoshop](handbook/photoshop-and-mcp.md)。来源核查、文字编辑、字体配色和交付要求，都在相应手册中说明。
 
-[快速开始](#快速开始) · [功能](#功能) · [文档导航](#文档导航) · [与-ai-助手一起用](#与-ai-助手一起用) · [报道案例](#报道案例) · [参与改进](#参与改进) · [使用许可](LICENSE)
+[快速开始](#快速开始) · [功能](#功能) · [文档导航](#文档导航) · [与-ai-助手一起用](#与-ai-助手一起用) · [报道案例](#报道案例) · [参与改进](#参与改进) · [愿景](#愿景) · [使用许可](LICENSE)
 
-## 获取项目
+## 快速开始
 
-只想查方法或用一张表格，可以直接打开[手册](handbook/README.md)与[模板目录](templates/)。需要在自己的电脑上运行工具，再下载项目：
+### 最快的方法：让 Agent 带你做一次
+
+打开你正在用的 **Codex、WorkBuddy 等 Agent**，把项目链接发给它，说一句：
+
+> 我想用一下这个，带我开始：https://github.com/runzhengzhen/nuclear-record
+
+也可以直接复制下面这段：
+
+```text
+我想用核真录：https://github.com/runzhengzhen/nuclear-record
+请先阅读项目说明和 handbook/getting-started-with-ai.md，
+像带新同事一样带我做一次。我不懂代码，先问我想查证、写稿还是做图，
+每次只带我完成一步。能由你完成的下载、配置和运行，请你帮我完成；
+需要我操作的地方，再告诉我具体怎么做。
+```
+
+你可以从手头的一件小事开始：“帮我核对这段话的出处”“帮我按批注改这段稿子”，或者“用示例数据带我做一张图”。Agent 先了解你想做什么，再带着你补材料、看结果、继续下一步。**不必先学会 Git、命令行或安装 Skill，再开始做报道。**
+
+项目给 Agent 准备了[新手引导](handbook/getting-started-with-ai.md)。你做一件事，它解释一步：这一步为什么要做、结果怎么看、下次可以怎么问。通过 AI 学会使用 AI，也逐渐学会整理资料、保留版本和协作。
+
+所用 Agent 需要能读取网页或项目文件；下载、运行工具和操作设计软件取决于它的权限与本机环境。它暂时做不了时，可以先带你查方法、看示例或改一小段文字，并说明接下来还需要什么。
+
+### 先看看能做出什么
+
+下面是一张按核真录规范完成的示例图：原版 Logo、独立水印、汉仪魏碑标题、思源黑体正文，以及共用数量刻度的玫瑰色与灰蓝色色阶。它使用仓库内四行**虚构数据**，机构名与数量均为虚构。
+
+![按核真录规范制作的虚构示例：原版 Logo、水印、汉仪魏碑标题和思源黑体正文](docs/assets/example-chart-branded.png)
+
+[查看示例大图](docs/assets/example-chart-branded.png) · [四行示例数据](toolkit/assets/chart-data.example.csv) · [可编辑的数据层 SVG](docs/assets/example-chart.svg) · [制图规范](standards/visual-standard.md)
+
+<details>
+<summary>想自己下载或运行命令？展开这里</summary>
+
+只想查方法或用一张表格，可以直接打开[工作手册](handbook/README.md)与[模板目录](templates/)。需要在自己的电脑上运行工具，再下载项目：
 
 ```bash
 git clone https://github.com/runzhengzhen/nuclear-record.git
 cd nuclear-record
 ```
 
-也可以[下载 ZIP](https://github.com/runzhengzhen/nuclear-record/archive/refs/heads/main.zip)，解压后进入项目文件夹。
+也可以[下载 ZIP](https://github.com/runzhengzhen/nuclear-record/archive/refs/heads/main.zip)，解压后进入项目文件夹。核心命令需要 **Python 3.10+**，使用 Python 标准库，无需先安装 Adobe 软件或配置 AI。
 
-核心命令需要 **Python 3.10 或更高版本**，使用 Python 标准库，无需先安装 Adobe 软件或配置 AI。其他功能的依赖见[运行环境](#运行环境)。
-
-## 快速开始
-
-### 建立一个选题
-
-在项目根目录运行：
+建立一个选题，并查看已记录的状态：
 
 ```bash
 python3 nr.py new ../my-story --title "我的选题"
 python3 nr.py status ../my-story
 ```
 
-这会在仓库旁边生成独立的 `my-story` 文件夹，放好资料、数据、稿件、图表和交付目录，以及选题与协作的空白模板。第二条命令显示已记录的阶段状态。接下来填写[选题简报](templates/brief.md)，把要查的问题和已有线索写下来。
+仓库旁会生成独立的 `my-story` 文件夹，放好资料、数据、稿件、图表和交付目录，以及空白模板。接下来填写[选题简报](templates/brief.md)，已有选题可以从[当前稿与交接记录](handbook/project-lifecycle.md)继续。
 
-已有选题可以从[当前稿与交接记录](handbook/project-lifecycle.md)继续。完整命令见[新建与接续](docs/cli.md#新建与接续)。
-
-### 先生成一张图
-
-仓库附带四行**虚构数据**，可以直接试做一张可编辑的 SVG 草图：
+用示例数据生成可编辑的 SVG 数据层：
 
 ```bash
 python3 nr.py chart \
@@ -60,11 +83,11 @@ python3 nr.py chart \
   --source-note "来源：仓库内虚构示例数据，仅用于演示工具。"
 ```
 
-![由仓库内四行虚构数据生成的可编辑 SVG 草图](docs/assets/example-chart.svg)
+输出位于仓库旁的 `first-chart.svg`。这是数据层草图；上面的完整展示图是在同一组数据基础上，在 Illustrator 中按规范完成的。换成自己的 CSV 后可沿用这一流程，已有输出不会被覆盖。
 
-输出文件是仓库旁边的 `first-chart.svg`。换成自己的 CSV 后可以继续生成图表；这里生成的是数据层草图，正式使用前还要检查数据和版式。已有输出不会被覆盖。
+[完整命令](docs/cli.md) · [制图流程](handbook/illustrator-and-mcp.md) · [运行环境](#运行环境)
 
-[查看示例数据](toolkit/assets/chart-data.example.csv) · [制图命令](docs/cli.md#研究与制图) · [制图规范](standards/visual-standard.md)
+</details>
 
 ## 功能
 
@@ -122,6 +145,8 @@ python3 nr.py chart \
 
 ## 与 AI 助手一起用
 
+第一次使用，可以直接把项目链接交给 Agent，按[快速开始](#快速开始)边做边学；不用先理解 Skill 的安装方式。下面是需要进一步接入时的说明。
+
 通过 `nuclear-record-workflow` Skill，支持这类接口的助手可以按任务读取研究、写作、制图和审阅手册，使用相应工具，依据本轮材料继续处理。
 
 手册、规范和模板来自同一个项目，既供人查阅，也供助手使用。AI 参与时同样需要保留来源、区分已核实内容和待核问题；事实判断、审稿和最终确认仍由参与者完成。Adobe 软件接口需另行配置。
@@ -155,21 +180,24 @@ python3 nr.py chart \
 
 ## 报道案例
 
-核真录源于南京大学新闻传播学院的教学实践，自 2017 年起开展事实核查与数据新闻报道。以下已发表作品展示了查证、数据整理和可视化的实际用途，供理解报道方法；它们的原始研究资料不包含在本仓库中。
+### 从家门口到登机口要花多少时间？25所机场便利度分析
 
-### 医学生不是研究生就“完蛋”？
+**甄润铮参与写作与制图。** 报道以 25 座机场为样本，从中心城区火车站出发，比较公共交通、打车与自驾的时间和费用，再看通过安检后走到登机口需要多久。
 
-报道查阅行业调查、学校就业质量报告和卫生健康统计年鉴，用图表呈现医学生的就业、收入与学制情况，核对网络上流传的就业判断。
+下面三张图均来自当时的报道，使用 AI 辅助分析、脚本制图与 Illustrator 编辑流程完成。这些制图方法、字体配色和 Logo／水印规范，已经整理进本项目，可以用于自己的选题。
 
-[阅读《不是研究生就“完蛋”？——数说医学生就业现状》](https://www.thepaper.cn/newsDetail_forward_29937140)
+<table>
+  <tr>
+    <td width="33%"><a href="docs/assets/airport-public-transport.png"><img src="docs/assets/airport-public-transport.png" alt="原报道图：从城市主要火车站到机场的公共交通耗时排名"></a></td>
+    <td width="33%"><a href="docs/assets/airport-taxi-fare.png"><img src="docs/assets/airport-taxi-fare.png" alt="原报道图：25座机场从主要火车站出发的出租车估价"></a></td>
+    <td width="33%"><a href="docs/assets/airport-transport-comparison.png"><img src="docs/assets/airport-transport-comparison.png" alt="原报道图：25座机场公共交通与驾车耗时对比"></a></td>
+  </tr>
+  <tr><td align="center">公共交通耗时</td><td align="center">出租车估价</td><td align="center">公共交通与驾车对比</td></tr>
+</table>
 
-### 从 510 篇裁判文书看代孕问题
+点击图片查看大图。[阅读完整报道](https://mp.weixin.qq.com/s?__biz=MzI5NTkwOTU0Ng==&mid=2247495251&idx=1&sn=df4c5ec61cb68ba2f5c4178b1671410c&chksm=ed3c248bfd719681baefa8555fd8c26f9ccb17d900a6f8a01577591137a679946cb8edcfa72b#rd) · [制图规范](standards/visual-standard.md) · [Illustrator 制图流程](handbook/illustrator-and-mcp.md)
 
-从裁判文书中的时间、地区、案件类型等信息入手，梳理代孕纠纷，再结合调查报道与相关资料讨论背后的问题。
-
-[阅读《510个案件揭露代孕真相》](https://www.huxiu.com/article/3895742.html)
-
-[学院对核真录的介绍](https://jc.nju.edu.cn/info/1031/6471.htm) · [更多报道与年度记录](https://jc.nju.edu.cn/sjpt/wlbjb/hzl.htm)
+原报道署名：文字｜万辉辉、甄润铮；制图｜甄润铮、万辉辉；编辑｜王新、蔡翌希；排版｜万辉辉。图片保留原貌，展示的是报道当时的数据与查询条件。
 
 ## 参与改进
 
@@ -181,6 +209,14 @@ python3 nr.py chart \
 
 [贡献说明](CONTRIBUTING.md) · [协作方法](handbook/collaboration-playbook.md) · [全部工具](docs/code-map.md)
 
+## 愿景
+
+我们希望有一天，媒体人、记者们也能够像工程师使用 GitHub 管理项目一样，管理自己的案头工作、管理自己的信源，和自己的同事协作。
+
+随着 Agent 的普及，我们相信这一天终会到来。我们终将见证媒体真正系统性变革的一天。
+
 ---
 
-本仓库整理相关工作方法和工具，非学院官方发行。个人非商业使用见 [LICENSE](LICENSE)；商用与再分发需书面授权。Logo、品牌素材及外部资料的权利见 [NOTICE](NOTICE)。
+[核真录](https://jc.nju.edu.cn/info/1031/6471.htm)是南京大学新闻传播学院的教学实验媒体，开展事实核查与数据新闻实践。本项目整理了相关实践中形成的方法与工具，感谢南京大学的培养。
+
+本项目采用 [MIT 开源许可](LICENSE)，允许使用、修改、商用与再分发，请保留版权和许可声明。项目非学院官方发行；第三方字体、Logo、品牌素材及报道图片的权利说明见 [NOTICE](NOTICE)。

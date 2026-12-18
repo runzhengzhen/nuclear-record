@@ -7,7 +7,7 @@
     },
     {
       "path": "AGENTS.md",
-      "sha256": "3486e600eee627fa2c79ecaccb253df5d31843023ee43e2dae37d7899daf056a"
+      "sha256": "9eb19261ec7c40c04d5dc7137ef4efa63bb37fb8d04dfeac052ebe4ee7259c91"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -15,15 +15,15 @@
     },
     {
       "path": "LICENSE",
-      "sha256": "c9ca92b59e7420088b56013bf1a8953bcc76ce68dcad6bc58f99bdbeb1a01216"
+      "sha256": "a50b1a0fc4ff8048c468f4e7e4e6012fad8d8de8b46aa70af959d72644ca6753"
     },
     {
       "path": "NOTICE",
-      "sha256": "6536a6580286ac47e2b7db78bec6462059291a5b3d18b5145fdf56bb5ecadecf"
+      "sha256": "f2808d21e9c46aff20eebd97903b2ef03741f4c1877879dc6c71a129faae86e5"
     },
     {
       "path": "README.md",
-      "sha256": "e043c82f7038d38008c0c5ded8e55079b9c8ce510e93cd43acfddba32cc6d07b"
+      "sha256": "a871750012fbb93274b3fc424eeebfdc71639bea3f4eb1b9bda448b051686e31"
     },
     {
       "path": "TOOLING.md",
@@ -31,7 +31,23 @@
     },
     {
       "path": "docs/assets/README.md",
-      "sha256": "20305198ab79e2819cd9f02bf60dd6f5dc1b1de4556599656f2df81daa834448"
+      "sha256": "1cb6d39ef637b4793ef3d7f397d3f00a8a9a6547143ae1ca5c8aab4687552fca"
+    },
+    {
+      "path": "docs/assets/airport-public-transport.png",
+      "sha256": "bfb5d3deae2f8bdaebda355ce8176ffaeb39331d3b764e65e4fc72a6375d5dca"
+    },
+    {
+      "path": "docs/assets/airport-taxi-fare.png",
+      "sha256": "6964e68a18d68506bfae5d26bd5e7b29eb288262dc4a8e54848cc96b4e2eef84"
+    },
+    {
+      "path": "docs/assets/airport-transport-comparison.png",
+      "sha256": "35e0dcd75830435e3ca0a7fb8c13bef9395104c49eac9f83115dfb156e7495a9"
+    },
+    {
+      "path": "docs/assets/example-chart-branded.png",
+      "sha256": "59b839b2dc187cfe99bc8ec4891317fb66f041b2f8dfbc1111556bb62987fcf7"
     },
     {
       "path": "docs/assets/example-chart.svg",
@@ -75,7 +91,7 @@
     },
     {
       "path": "docs/publication-scope.md",
-      "sha256": "af151e271709457cc8ca5c294e7a943a1b10feca0fdf6366f6eccc10343638dd"
+      "sha256": "5be460c9b48038c7bd1ce6cb97833fd858583f8bf4e8d047f417b48117c03a77"
     },
     {
       "path": "docs/requirements-map.md",
@@ -99,7 +115,7 @@
     },
     {
       "path": "handbook/README.md",
-      "sha256": "b215636f2f2b6c057f6fdcb516e14092396be3b8cd443d8005788cdce8af6ff1"
+      "sha256": "d21c9a84849dcf03e17e7a8954718fcdfc7878e9f355fef3df6c0e1093deb9e5"
     },
     {
       "path": "handbook/cases.md",
@@ -128,6 +144,10 @@
     {
       "path": "handbook/delivery.md",
       "sha256": "b9c77649e22ff72219cb26fcae28bfe91f4e0af4f435b067f1c5515388ce43d8"
+    },
+    {
+      "path": "handbook/getting-started-with-ai.md",
+      "sha256": "a077e3a809297532c10f353cfeca59eeb8844dc00b036477bcf75913fbe70012"
     },
     {
       "path": "handbook/handoff-template.md",
@@ -191,7 +211,7 @@
     },
     {
       "path": "skills/nuclear-record-workflow/SKILL.md",
-      "sha256": "4705ed20a6bdbc6bc996e93a35362b1e0a7cfe543ffaa81f84bb6794076ec6ac"
+      "sha256": "36dc02bbe076a0ca68ac28cb300364b1aae61a4ffdf4da6a21fa1c8e6f4fbe64"
     },
     {
       "path": "skills/nuclear-record-workflow/agents/openai.yaml",
@@ -271,7 +291,7 @@
     },
     {
       "path": "tests/test_bundle.py",
-      "sha256": "7658d6d6ed037d9a7c8c933952e36de0f06359ac58c34987e4eb494bda6232ab"
+      "sha256": "a628ecd7e04ca4c5d23b5a89c63fffd2537ee5012587623c502a35ad9c7d02dc"
     },
     {
       "path": "tests/test_contact_sheet.py",
@@ -519,11 +539,11 @@
     },
     {
       "path": "tools/build_skill_bundle.py",
-      "sha256": "e47b84ad04fc5aa6206ded3d4d4350a6bf15e5d3a3b686b59e41f3bcb785693b"
+      "sha256": "48f03eb4837d983a8c110191095c84e92e4f66a4fa4b36a4d214479a954483a0"
     },
     {
       "path": "tools/check_privacy.py",
-      "sha256": "bb585ba637a14b6082418ca2ca33e7e33bd42ce2b1c6373ea848eb961e33c45f"
+      "sha256": "22a203bd02c8ad13d86bd0330aeda85cc36e3c9e90334d8b75693ab5fa8009ef"
     },
     {
       "path": "tools/index_code.py",

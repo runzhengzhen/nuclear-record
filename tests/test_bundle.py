@@ -9,6 +9,10 @@ class BundleTests(unittest.TestCase):
     def test_bundle_carries_same_templates_and_resolves_new_guide_resources(self):
         with tempfile.TemporaryDirectory() as temp:
             output = build(Path(temp) / "skill")
+            for name in ("LICENSE", "NOTICE"):
+                self.assertEqual((ROOT / name).read_bytes(), (output / name).read_bytes())
+            self.assertTrue((output / "references/getting-started-with-ai.md").is_file())
+            self.assertIn("references/getting-started-with-ai.md", (output / "SKILL.md").read_text())
             originals = {p.relative_to(ROOT / "templates") for p in (ROOT / "templates").rglob("*") if p.is_file()}
             packaged = {p.relative_to(output / "templates") for p in (output / "templates").rglob("*") if p.is_file()}
             self.assertEqual(originals, packaged)

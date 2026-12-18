@@ -11,6 +11,8 @@ description: 核真录项目的助手接口：按当前稿与本轮目标复用�
 
 ## 按任务读取
 
+- 首次使用、没有代码基础或希望由 Agent 带着做：[新手引导](../../handbook/getting-started-with-ai.md)。先问眼前的工作，每次只完成一步，能代办的操作在已有权限内代办，用结果帮助用户学会向 AI 提问和核对。
+
 - 新选题、接续和范围判断：[项目生命周期](../../handbook/project-lifecycle.md)、[协作过程](../../handbook/collaboration-playbook.md)。
 - 采集、核验、面板和编码：[研究方法](../../handbook/research-methods.md)、[数据与来源](../../handbook/data-and-evidence.md)；具体选题再读 [口径](../../handbook/topic-methods.md)。
 - 接入旧工作簿或本地资料：[本地边界](../../handbook/research-materials.md)。
