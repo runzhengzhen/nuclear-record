@@ -7,3 +7,5 @@
 toolkit/history 仅保留不含真实项目记录的通用 OCR 和函数摘录，不包含原研究工程全量脚本。
 
 Photoshop 接入桥与合成脚本由本机调用代码参数化整理；第三方依赖 @alisaitteke/photoshop-mcp（https://github.com/alisaitteke/photoshop-mcp）使用其自身 MIT 许可，相关 SDK 与间接依赖各自许可继续适用。仓库只附依赖清单和锁文件，不复制其实现或 node_modules，不授予 Adobe Photoshop 的使用许可。
+
+README 头图中的小甄个人形象及核真录 Logo 仅用于本项目展示，不随代码许可授予再使用或再分发权；原画、品牌母版、PSD 与字体不随仓库分发。

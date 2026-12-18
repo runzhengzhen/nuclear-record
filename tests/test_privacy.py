@@ -30,6 +30,15 @@ class PrivacyTests(unittest.TestCase):
         key = "record" + "_sha256"
         self.assertEqual(scan_text('{"' + key + '": "fingerprint"}'), [{"rule": "private_inventory", "line": 1}])
 
+    def test_reviewed_image_path_does_not_allow_replacement_bytes(self):
+        with tempfile.TemporaryDirectory() as temp:
+            image = Path(temp) / "docs/assets/nuclear-record-hero.png"
+            image.parent.mkdir(parents=True)
+            image.write_bytes(b"different image needs review")
+            self.assertEqual(scan_tree(Path(temp)), [{
+                "path": "docs/assets/nuclear-record-hero.png", "rule": "image_requires_review",
+            }])
+
 
 if __name__ == "__main__":
     unittest.main()

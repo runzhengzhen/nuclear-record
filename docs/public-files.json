@@ -1,5 +1,5 @@
 {
-  "scope": "project_handbook,standards,tools,blank_templates,fictional_examples_only",
+  "scope": "project_handbook,standards,tools,blank_templates,fictional_examples_only,reviewed_homepage_display_image",
   "files": [
     {
       "path": ".gitignore",
@@ -19,15 +19,23 @@
     },
     {
       "path": "NOTICE",
-      "sha256": "f7c6d86b81aa0930ecf15bac30995fb2e13c7e727007a9b31e169b337b8324ba"
+      "sha256": "6536a6580286ac47e2b7db78bec6462059291a5b3d18b5145fdf56bb5ecadecf"
     },
     {
       "path": "README.md",
-      "sha256": "fb2ebaa50675b69e4b9da50778b49ef2b3a37d64cc7a5388fb51852b4b005f59"
+      "sha256": "6b62e3b8e0fdf0a1367675c7ff9a13ad654434bd8b1a8db897f356089d095428"
     },
     {
       "path": "TOOLING.md",
       "sha256": "7e2b02e5771e4bae76d24c0e3ca6e2cfd0e3f58babb7764daaa32694aa6a8c9e"
+    },
+    {
+      "path": "docs/assets/README.md",
+      "sha256": "d21c5ed0e45dcd73dd926c76377fe2c3f2788b55a8caccbe971fd8a50f01bf96"
+    },
+    {
+      "path": "docs/assets/nuclear-record-hero.png",
+      "sha256": "683339df71fcc00840324e82389c68ddc933820db1790dc273ff09f9b69015ab"
     },
     {
       "path": "docs/cli.md",
@@ -291,7 +299,7 @@
     },
     {
       "path": "tests/test_privacy.py",
-      "sha256": "e05f271aa22e75a6984d504c929bc22b09d3dbb8c8dd34c1d558c3038a2603a5"
+      "sha256": "2def9f31b79a36a0e07e83c353fb088335a13c3213eaaac6880dfc66bd82037a"
     },
     {
       "path": "tests/test_revision_excerpt.py",
@@ -511,7 +519,7 @@
     },
     {
       "path": "tools/check_privacy.py",
-      "sha256": "c451300253aff46d1b6a05608ebbe9cfd7d5b3d78290105c7e7768b51716fda0"
+      "sha256": "bb585ba637a14b6082418ca2ca33e7e33bd42ce2b1c6373ea848eb961e33c45f"
     },
     {
       "path": "tools/index_code.py",

@@ -4,6 +4,7 @@ This is a release aid, not proof that content or Git history is safe to publish.
 Run verify_public_files.py as well, then review meaning and historical exposure.
 """
 import argparse
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -19,6 +20,12 @@ RULES = {
     "private_chat_id": re.compile(r"\bwxid_[A-Za-z0-9_-]{6,}\b"),
 }
 TEXT_SUFFIXES = {".md", ".json", ".py", ".jsx", ".jsxinc", ".swift", ".sh", ".cjs", ".mjs", ".yaml", ".yml", ".csv", ".svg", ".txt"}
+# Visually reviewed, metadata-free display derivatives only. Original art and
+# editable brand masters stay outside the public tree. Changed bytes require
+# another visual review; adding a PNG elsewhere does not bypass the text gate.
+REVIEWED_IMAGES = {
+    "docs/assets/nuclear-record-hero.png": "683339df71fcc00840324e82389c68ddc933820db1790dc273ff09f9b69015ab",
+}
 
 
 def scan_text(text):
@@ -44,6 +51,10 @@ def scan_tree(root):
             findings.append({"path": relative.as_posix(), "rule": "symlink_requires_review"})
             continue
         if not path.is_file():
+            continue
+        if relative.as_posix() in REVIEWED_IMAGES:
+            if hashlib.sha256(path.read_bytes()).hexdigest() != REVIEWED_IMAGES[relative.as_posix()]:
+                findings.append({"path": relative.as_posix(), "rule": "image_requires_review"})
             continue
         if path.suffix not in TEXT_SUFFIXES and path.name not in {"LICENSE", "NOTICE", ".gitignore"}:
             findings.append({"path": relative.as_posix(), "rule": "unreviewed_file_type"})
