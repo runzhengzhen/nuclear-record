@@ -91,7 +91,7 @@ python3 nr.py chart \
 
 | 工作 | 方法与工具 |
 |---|---|
-| 查证与整理资料 | 保存指定来源，定位原文，记录证据与缺口：[资料与分析](handbook/research-methods.md) |
+| 采集一手资料与查证 | 按网址清单批量下载官方网页、PDF 等原始资料，记录访问时间与文件校验值；定位原文，整理证据与缺口：[采集方法](handbook/data-and-evidence.md) · [采集命令](docs/cli.md#研究与制图) |
 | 检查与分析数据 | 核对来源引用、缺失值、单位、分母和分类，提供三级编码、六表协作与面板缺口记录：[编码方法](handbook/coding-and-collaboration.md) · [数据工具](docs/code-map.md#核心工具) |
 | 写稿与审阅 | 组织大纲、修改正文、逐条落实批注，保留版本：[写作与审阅](handbook/writing-and-review.md) |
 | 做图与处理图片 | 直接编写 SVG、离线合成，或使用 Illustrator／Photoshop：[制图方法](handbook/svg-and-code-charts.md) |

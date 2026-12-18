@@ -89,7 +89,7 @@ As AI agents become more widely used, I believe that day will come. We will witn
 
 | Task | Methods and tools |
 |---|---|
-| Research and fact-checking | Save specified sources, locate original passages and record evidence and gaps: [research methods](handbook/research-methods.md). |
+| Collect primary sources and fact-check | Batch-download official pages, PDFs and other source files from a URL list; record access times and file hashes, locate original passages, and track evidence and gaps: [collection methods](handbook/data-and-evidence.md) · [collection commands](docs/cli.en.md#-research-and-charts). |
 | Data checks and analysis | Check source references, missing values, units, denominators and categories. Use three-level coding, a six-table collaboration structure and panel-coverage records: [coding guide](handbook/coding-and-collaboration.md) · [data tools](docs/code-map.md#核心工具). |
 | Writing and editing | Build outlines, revise drafts, resolve comments individually and keep versions: [writing and review](handbook/writing-and-review.md). |
 | Charts and image editing | Write SVG directly, compose images locally, or work with Illustrator and Photoshop: [chart-making methods](handbook/svg-and-code-charts.md). |
