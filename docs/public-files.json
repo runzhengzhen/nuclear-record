@@ -43,7 +43,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "be83c4b275ed7dd72063ea46aded32aeaea89c64e0cc0ddd81eb1e49d8ca7b97"
+      "sha256": "a5cfb11a80a950f884aff9c380697db5e39c04b90863df07c1c28339a4492674"
     },
     {
       "path": "SECURITY.md",
@@ -99,7 +99,7 @@
     },
     {
       "path": "docs/palette-evidence.json",
-      "sha256": "226696e5294395bda6eeb85d722bc197d354d524759bf5bad411f3e088e2ad88"
+      "sha256": "1a42cb00d2d2eeae3e579c8d626c446e7e771a672fe61bddb3c66f191dfee689"
     },
     {
       "path": "docs/publication-scope.md",
@@ -223,7 +223,7 @@
     },
     {
       "path": "standards/README.md",
-      "sha256": "abaa7dbc3e2cb2eff58b54e8fe04cc08062f3ce27305f782631fdc515ed287bd"
+      "sha256": "5e2ef2d72ce7a5edf71595ad66567e003f4ea8c1edb64423ad08a67e27e692c0"
     },
     {
       "path": "standards/approved-preferences.md",
@@ -239,7 +239,7 @@
     },
     {
       "path": "standards/palette-library.md",
-      "sha256": "cac2a96895e2994e76bbfd0b7ea828d5a56ac1ad83df6b4fdabb6963b2e26265"
+      "sha256": "057afef0f8cf9a35e62004f478b3e5ca85c6d1de77e353e8437ae08b4e619997"
     },
     {
       "path": "standards/visual-standard.md",
@@ -391,11 +391,11 @@
     },
     {
       "path": "toolkit/assets/palette-atlas.svg",
-      "sha256": "c718f3385139071ac010c7e45592559c5fcd289c75a0a3110197d909f7f5bd1c"
+      "sha256": "4375c3fbc3c5f2dabe6ac36f6a3bbd5914a6d3cb9472f4ca22a8d5f2c307ac89"
     },
     {
       "path": "toolkit/assets/palette-library.json",
-      "sha256": "de2c0d735cc48cbc6478ca4abb7ca526efd04a0911701d073d27445a8c3dbbe4"
+      "sha256": "6387dc48068940550645234045bbd58fd8589d6d67d123fcecca4b81d9c25635"
     },
     {
       "path": "toolkit/assets/palettes.json",

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "count": 22,
-  "counting_rule": "22 条按用途收录的配色方案；相同色集的重复使用不另计。",
+  "count": 21,
+  "counting_rule": "21 条按用途收录的配色方案；相同色集的重复使用不另计。",
   "default_policy": "按当前图例语义与任务要求选用，库中顺序不代表默认类别映射。",
   "palettes": [
     {
@@ -45,37 +45,6 @@
       "auxiliary_colors": {
         "other": "#D8DCE2"
       }
-    },
-    {
-      "id": "native-cmyk-pair",
-      "name": "成熟样图原始 CMYK 蓝粉",
-      "color_space": "CMYK",
-      "colors": [
-        {
-          "role": "blue",
-          "cmyk": [
-            87.5120163,
-            69.2561209,
-            25.8060575,
-            0
-          ]
-        },
-        {
-          "role": "pink",
-          "cmyk": [
-            4.19317894,
-            43.5767144,
-            18.1490794,
-            0
-          ]
-        }
-      ],
-      "status": "optional_layout_palette",
-      "scope": "文博比较图的蓝粉比较色。",
-      "evidence": [
-        "native-cmyk-pair"
-      ],
-      "note": "不以无 ICC 的公式换算冒充精确 RGB；与 RGB 蓝粉版本分别保存。"
     },
     {
       "id": "redesign-blue-pink",

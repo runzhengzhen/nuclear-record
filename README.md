@@ -86,7 +86,7 @@ python3 nr.py chart \
 | 做图与处理图片 | 直接编写 SVG、离线合成，或使用 Illustrator／Photoshop：[制图方法](handbook/svg-and-code-charts.md) |
 | 和同事一起推进 | 管理当前稿、分工、修改记录与交付，通过 Fork 和 PR 改进项目：[协作与交付](handbook/collaboration-playbook.md) |
 
-详细手册保留[不同选题的统计口径](handbook/topic-methods.md)、[22 条配色方案](standards/palette-library.md)、[版式调整](standards/color-and-layout.md)与[交付检查](handbook/delivery.md)，需要时可以继续深入。
+详细手册保留[不同选题的统计口径](handbook/topic-methods.md)、[21 条配色方案](standards/palette-library.md)、[版式调整](standards/color-and-layout.md)与[交付检查](handbook/delivery.md)，需要时可以继续深入。
 
 正式图使用规定字体、原版 Logo 和水印。仓库的 CSV 制图命令专用于两组 1–5 项数量色阶；其他图表可以让 Agent 直接编写 SVG。字体与品牌素材由使用者合法提供。
 

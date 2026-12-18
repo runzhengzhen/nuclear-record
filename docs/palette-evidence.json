@@ -16,11 +16,6 @@
       "label": "六个类别色与独立浅灰的配色方案。"
     },
     {
-      "id": "native-cmyk-pair",
-      "kind": "palette_parameters",
-      "label": "成熟样图中保留原色彩空间的 CMYK 蓝粉。"
-    },
-    {
       "id": "comparison-layout",
       "kind": "palette_parameters",
       "label": "比较图、地图分段及类型结构的可选配色。"
