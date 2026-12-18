@@ -40,7 +40,8 @@
 
 [示例数据](toolkit/assets/chart-data.example.csv) · [可编辑 SVG 数据层](docs/assets/example-chart.svg) · [视觉规范](standards/visual-standard.md)
 
-### 💻 自行下载与运行
+<details>
+<summary><strong>💻 自行下载与运行（点击展开）</strong></summary>
 
 只想查方法或用一张表格，可以直接打开[工作手册](handbook/README.md)与[模板目录](templates/)。需要在自己的电脑上运行工具，再下载项目：
 
@@ -77,6 +78,8 @@ python3 nr.py chart \
 输出位于仓库旁的 `first-chart.svg`。这是数据层草图；上面的完整展示图是在同一组数据基础上按规范完成的。该命令支持“常设展／专题展”两组、1–5 的整数。其他图形可让 Agent 直接编写 SVG；要做规范成图，还需准备字体、原版 Logo 与水印。已有输出不会被覆盖。
 
 [完整命令](docs/cli.md) · [SVG 与代码制图](handbook/svg-and-code-charts.md) · [运行条件](docs/code-map.md) · [Skill 接口](skills/nuclear-record-workflow/SKILL.md)
+
+</details>
 
 ## 🌱 愿景
 

@@ -42,7 +42,8 @@ This chart uses four rows of **fictional data** to demonstrate Nuclear Record's 
 
 [Sample data](toolkit/assets/chart-data.example.csv) · [Editable SVG data layer](docs/assets/example-chart.svg) · [Visual standards](standards/visual-standard.md)
 
-### 💻 Download and run it yourself
+<details>
+<summary><strong>💻 Download and run it yourself (click to expand)</strong></summary>
 
 If you only need a method or a blank worksheet, open the [handbook](handbook/README.md) or [templates](templates/). To run the tools on your computer, download the repository:
 
@@ -75,6 +76,8 @@ python3 nr.py chart \
 The output is `first-chart.svg`, next to the repository. It is an editable data-layer draft; the finished example above uses the same data with the full visual treatment. This command supports two groups—`常设展` (permanent exhibitions) and `专题展` (thematic exhibitions)—with integer segment counts from 1 to 5. Keep those group labels in input CSVs. For other charts, ask your agent to write SVG directly. Finished charts also need the required fonts, original logo and watermark. Existing output files are not overwritten.
 
 [CLI guide](docs/cli.en.md) · [SVG and code-based charts](handbook/svg-and-code-charts.md) · [Tools and requirements](docs/code-map.md) · [Agent skill](skills/nuclear-record-workflow/SKILL.md)
+
+</details>
 
 ## 🌱 Vision
 
