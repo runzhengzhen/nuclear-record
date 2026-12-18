@@ -95,7 +95,7 @@ python3 nr.py chart \
 | 检查与分析数据 | 核对来源引用、缺失值、单位、分母和分类，提供三级编码、六表协作与面板缺口记录：[编码方法](handbook/coding-and-collaboration.md) · [数据工具](docs/code-map.md#核心工具) |
 | 写稿与审阅 | 组织大纲、修改正文、逐条落实批注，保留版本：[写作与审阅](handbook/writing-and-review.md) |
 | 做图与处理图片 | 直接编写 SVG、离线合成，或使用 Illustrator／Photoshop：[制图方法](handbook/svg-and-code-charts.md) |
-| 和同事一起推进 | 管理当前稿、分工、修改记录与交付，通过 Fork 和 PR 改进项目：[协作与交付](handbook/collaboration-playbook.md) |
+| 协作审阅与返修 | 老师、编辑或同事提出修改意见后，把当前稿和反馈交给 Agent，逐条修改、保留批注与版本，再交回审阅：[批注返修](handbook/writing-and-review.md) · [协作与交接](handbook/collaboration-playbook.md) |
 
 详细手册保留[不同选题的统计口径](handbook/topic-methods.md)、[21 条配色方案](standards/palette-library.md)、[版式调整](standards/color-and-layout.md)与[交付检查](handbook/delivery.md)，需要时可以继续深入。
 

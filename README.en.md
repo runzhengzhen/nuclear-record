@@ -93,7 +93,7 @@ As AI agents become more widely used, I believe that day will come. We will witn
 | Data checks and analysis | Check source references, missing values, units, denominators and categories. Use three-level coding, a six-table collaboration structure and panel-coverage records: [coding guide](handbook/coding-and-collaboration.md) · [data tools](docs/code-map.md#核心工具). |
 | Writing and editing | Build outlines, revise drafts, resolve comments individually and keep versions: [writing and review](handbook/writing-and-review.md). |
 | Charts and image editing | Write SVG directly, compose images locally, or work with Illustrator and Photoshop: [chart-making methods](handbook/svg-and-code-charts.md). |
-| Working with colleagues | Keep track of the current draft, responsibilities, revisions and deliverables. Improve the toolkit through forks and pull requests: [collaboration and handoff](handbook/collaboration-playbook.md). |
+| Collaborative review and revision | Give your agent the current draft and feedback from a teacher, editor or colleague. Work through comments, keep annotations and versions, then return the revised draft for review: [revising from comments](handbook/writing-and-review.md) · [collaboration and handoff](handbook/collaboration-playbook.md). |
 
 Go deeper with [topic-specific measurement rules](handbook/topic-methods.md), [21 color palettes](standards/palette-library.en.md), [layout guidance](standards/color-and-layout.md) and [delivery checks](handbook/delivery.md).
 
