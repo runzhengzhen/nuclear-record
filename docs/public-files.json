@@ -59,7 +59,7 @@
     },
     {
       "path": "docs/assets/README.md",
-      "sha256": "8e75d6e85976263a5a93643feb84967d04a0e04c69beccf31e933c557a10c34f"
+      "sha256": "23494a52b5b83252bb1a225d467bd32d88a0fbe2ad0697d57fe5d8c555814b7c"
     },
     {
       "path": "docs/assets/airport-public-transport.png",
@@ -87,7 +87,7 @@
     },
     {
       "path": "docs/assets/nuclear-record-features-zh.png",
-      "sha256": "9803dd142efa56a19689f11bcd66233e2770f447a9f0ba92b2f78f1f53763054"
+      "sha256": "f5a0ba5e2884696deb7de147b96eb59ab120748c21b57fce96230de7489a11f6"
     },
     {
       "path": "docs/assets/nuclear-record-hero.png",
@@ -567,7 +567,7 @@
     },
     {
       "path": "tools/check_privacy.py",
-      "sha256": "cb03add0306f7aaf7f380ba8dec69aa5ea4818e035f829d538538b949c5c5b33"
+      "sha256": "b39fa1af2361855b50d1f37ff48f9ab4eac612dfe32028e5b209e5b294b5e3fa"
     },
     {
       "path": "tools/index_code.py",
