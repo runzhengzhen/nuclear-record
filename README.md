@@ -56,10 +56,12 @@ python3 nr.py new ../my-story --title "我的选题"
 | 工作 | 方法与工具 |
 |---|---|
 | 查证与整理资料 | 保存指定来源，定位原文，记录证据与缺口：[资料与分析](handbook/research-methods.md) |
-| 检查与分析数据 | 核对来源引用、缺失值、单位、分母和分类，使用编码与协作表：[数据工具](docs/code-map.md#核心工具) |
+| 检查与分析数据 | 核对来源引用、缺失值、单位、分母和分类，提供三级编码、六表协作与面板缺口记录：[编码方法](handbook/coding-and-collaboration.md) · [数据工具](docs/code-map.md#核心工具) |
 | 写稿与审阅 | 组织大纲、修改正文、逐条落实批注，保留版本：[写作与审阅](handbook/writing-and-review.md) |
 | 做图与处理图片 | 直接编写 SVG、离线合成，或使用 Illustrator／Photoshop：[制图方法](handbook/svg-and-code-charts.md) |
 | 和同事一起推进 | 管理当前稿、分工、修改记录与交付，通过 Fork 和 PR 改进项目：[协作与交付](handbook/collaboration-playbook.md) |
+
+详细手册保留[不同选题的统计口径](handbook/topic-methods.md)、[22 条配色方案](standards/palette-library.md)、[版式调整](standards/color-and-layout.md)与[交付检查](handbook/delivery.md)，需要时可以继续深入。
 
 正式图使用规定字体、原版 Logo 和水印。仓库的 CSV 制图命令专用于两组 1–5 项数量色阶；其他图表可以让 Agent 直接编写 SVG。字体与品牌素材由使用者合法提供。
 

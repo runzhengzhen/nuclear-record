@@ -11,12 +11,13 @@ description: 核真录的 AI 助手接口。用于查证、资料整理、数据
 
 | 任务 | 说明 |
 |---|---|
-| 查证、采集、数据分析 | [资料与分析](../../handbook/research-methods.md) |
+| 查证、采集、数据分析 | [资料与分析](../../handbook/research-methods.md) · [来源与数据](../../handbook/data-and-evidence.md) · [选题口径](../../handbook/topic-methods.md) |
+| 编码、面板与协作表 | [编码与协作结构](../../handbook/coding-and-collaboration.md) |
 | 写稿、改稿、批注 | [写作与审阅](../../handbook/writing-and-review.md) · [文字规范](../../standards/editorial-style.md) |
 | 直接画 SVG、离线合成 | [SVG 与离线制图](../../handbook/svg-and-code-charts.md) |
-| 字体、配色、Logo、水印 | [视觉规范](../../standards/visual-standard.md) |
+| 字体、配色、Logo、水印 | [视觉规范](../../standards/visual-standard.md) · [色卡](../../standards/palette-library.md) · [配色与布局](../../standards/color-and-layout.md) |
 | Adobe 编辑 | [Illustrator](../../handbook/illustrator-and-mcp.md) · [Photoshop](../../handbook/photoshop-and-mcp.md) |
-| 版本、多人协作与交付 | [协作与交付](../../handbook/collaboration-playbook.md) |
+| 版本、多人协作与交付 | [协作与交付](../../handbook/collaboration-playbook.md) · [交付检查](../../handbook/delivery.md) · [交接模板](../../handbook/handoff-template.md) |
 
 ## 执行原则
 

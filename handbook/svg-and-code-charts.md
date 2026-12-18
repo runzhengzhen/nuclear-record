@@ -32,7 +32,7 @@ python3 nr.py chart \
 
 > 按核真录视觉规范，用这份数据制作 SVG。保留原生文字和可编辑图形，标明单位、范围与来源，先给我预览，再按反馈修改。输出另存新版本。
 
-先确定比较数量、比例、变化还是关系，再选择图形、坐标和标签。将整张 PNG 嵌入 SVG 不会让数据变得可编辑。字体与品牌素材按[视觉规范](../standards/visual-standard.md)准备；缺素材时先做草图并说明。
+先确定比较数量、比例、变化还是关系，再选择图形、坐标和标签。将整张 PNG 嵌入 SVG 不会让数据变得可编辑。字体与品牌素材按[视觉规范](../standards/visual-standard.md)准备，颜色和留白可参考[色卡库](../standards/palette-library.md)与[配色方法](../standards/color-and-layout.md)；缺素材时先做草图并说明。
 
 ## 离线合成图片与文字
 

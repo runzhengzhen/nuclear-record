@@ -28,3 +28,9 @@
 每节明确一个问题、相应指标、比较对象、图表和仍缺的证据。图表不必多，只保留能推进理解的结果。已有资料不足以支持强结论时，收窄结论或补关键证据。
 
 `validate_dataset.py` 检查来源引用、缺失标记和有限数值；它不能判断原始来源是否正确。工具用法见[命令行](https://github.com/runzhengzhen/nuclear-record/blob/main/docs/cli.md)。
+
+## 按需要继续
+
+- [来源与数据](data-and-evidence.md)：来源定位、网页快照、OCR 复核与清洗规则。
+- [选题口径](topic-methods.md)：机场交通、展览、出版产业等比较中容易混淆的单位与范围。
+- [编码与协作表](coding-and-collaboration.md)：三级编码、九类主题方案、六表结构、面板缺口与逐项复核。

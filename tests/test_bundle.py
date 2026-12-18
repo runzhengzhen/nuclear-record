@@ -18,7 +18,7 @@ class BundleTests(unittest.TestCase):
             self.assertEqual(originals, packaged)
             for name in originals:
                 self.assertEqual((ROOT / "templates" / name).read_bytes(), (output / "templates" / name).read_bytes())
-            for name in ("collaboration-workbook-schema.json",):
+            for name in ("collaboration-workbook-schema.json", "three-level-codebook.json", "design-profiles.json", "palette-library.json"):
                 self.assertEqual((ROOT / "toolkit/assets" / name).read_bytes(), (output / "assets" / name).read_bytes())
             for name in ("photoshop_mcp.mjs", "photoshop_probe.jsx", "photoshop_compose.jsx", "photoshop_patches.py", "layered_artwork.py",
                          "inspect_illustrator.jsx", "replace_illustrator_fonts.jsx", "contact_sheet.py"):
@@ -33,6 +33,11 @@ class BundleTests(unittest.TestCase):
             guide = (output / "references/research-methods.md").read_text()
             self.assertIn("../assets/collaboration-workbook-schema.json", guide)
             self.assertIn("../templates/project-coding.csv", guide)
+            helpers = list((ROOT / "toolkit/helpers").rglob("*"))
+            for helper in helpers:
+                if helper.is_file() and "__pycache__" not in helper.parts:
+                    self.assertEqual(helper.read_bytes(), (output / "helpers" / helper.relative_to(ROOT / "toolkit/helpers")).read_bytes())
+            self.assertIn("../helpers/", (output / "references/writing-and-review.md").read_text())
             before = (output / "SKILL.md").read_bytes()
             with self.assertRaises(FileExistsError):
                 build(output)

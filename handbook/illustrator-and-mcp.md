@@ -26,6 +26,8 @@
 
 Windows 与其他桥接方式需自行适配和验证。离线测试不代表目标应用已完成验收。
 
+保留可编辑文字时，可用[文字对齐辅助函数](../toolkit/helpers/chart-helpers/branding_helpers_excerpt.jsxinc)：临时副本转曲量取字形边界，再移动原文字。辅助函数不自动打开或保存文档。
+
 ## 对象检查与字体副本
 
 分别复制 [检查配置](../toolkit/assets/illustrator-inspect.example.json) 或 [字体映射配置](../toolkit/assets/illustrator-font-map.example.json) 到本地，按当前任务填写路径；这两种作业不使用导入／导出的 `preflight_chart_job.py` 配置结构。

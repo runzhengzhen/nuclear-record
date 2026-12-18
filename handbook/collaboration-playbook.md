@@ -35,3 +35,5 @@ python3 nr.py handoff ../my-story --done "已核对来源" --next "从当前稿�
 ```
 
 `nr.py delivery` 可给选定文件生成哈希清单，用于确认交付的是哪一版；它不代替事实或视觉审阅。完整参数见[命令行](https://github.com/runzhengzhen/nuclear-record/blob/main/docs/cli.md)。
+
+需要更完整的过程说明时，使用[选题与接续](project-lifecycle.md)、[版本与图集](versions-and-delivery.md)、[交付检查](delivery.md)和[交接模板](handoff-template.md)。这些是按任务选用的工具，不要求每次全部填写。

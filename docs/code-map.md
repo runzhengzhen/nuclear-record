@@ -38,3 +38,14 @@
 | 供体纹理补片 | [photoshop_patches.py](../toolkit/scripts/photoshop_patches.py) | Pillow；裁切、镜像、蒙版和羽化，输出透明 PNG |
 
 安装与命令见[Illustrator](../handbook/illustrator-and-mcp.md)和[Photoshop](../handbook/photoshop-and-mcp.md)。商业应用、第三方依赖、字体与品牌母版不随仓库分发。工具运行成功不代表事实或视觉检查完成。
+
+## 可复用辅助函数
+
+| 工具 | 用途与边界 |
+|---|---|
+| [颜色与亮度](../toolkit/helpers/chart-helpers/color_helpers_excerpt.py) | HEX → RGB、相对亮度；纯 Python 函数，无文件读写 |
+| [布局对象检查](../toolkit/helpers/chart-helpers/layout_helpers_excerpt.jsxinc) | 比较文字、样式、条宽及辅助定位；可发现部分误改，不代替视觉检查 |
+| [可编辑文字对齐](../toolkit/helpers/chart-helpers/branding_helpers_excerpt.jsxinc) | 用临时转曲副本量取边界，移动原文字，保留可编辑性 |
+| [Word 修订](../toolkit/helpers/document-review/revision_helpers_excerpt.py) | 构造纯文本段落的修订标记；需要 `lxml` 与 DOCX 适配，见[限制与检查](../handbook/writing-and-review.md#用代码处理-word-修订) |
+
+函数片段由调用者提供输入和上下文，不会自动扫描材料或改写文件。安装独立 Skill 包时，辅助代码一同保留。
