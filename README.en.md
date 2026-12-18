@@ -34,7 +34,7 @@ Start with something you already need: “Find the original source for this clai
 
 [Getting started with an agent](handbook/getting-started-with-ai.en.md)
 
-### A sample chart
+### 👀 A sample chart!
 
 This chart uses four rows of **fictional data** to demonstrate Nuclear Record's typography, colors, original logo and separate watermark.
 

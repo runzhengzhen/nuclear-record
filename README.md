@@ -32,7 +32,7 @@
 
 [给 Agent 的新手引导](handbook/getting-started-with-ai.md)
 
-### 先看一张示例图
+### 👀先看一张示例图！
 
 这张图使用四行**虚构数据**，展示核真录的字体、配色、原版 Logo 和独立水印。
 
