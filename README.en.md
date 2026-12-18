@@ -83,7 +83,7 @@ The output is `first-chart.svg`, next to the repository. It is an editable data-
 
 I hope that one day, journalists and other media professionals will use GitHub to organize their research, manage their sources and collaborate with colleagues, just as engineers use it to manage projects.
 
-As AI agents become more widely used, I believe that day will come. We will witness the day when systemic change in journalism becomes a reality.
+As AI agents become more widely used, I believe that day will come. We will witness the day when systemic change in XX media becomes a reality.
 
 ## 🧰 What you can do
 
