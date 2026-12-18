@@ -41,7 +41,7 @@
 [示例数据](toolkit/assets/chart-data.example.csv) · [可编辑 SVG 数据层](docs/assets/example-chart.svg) · [视觉规范](standards/visual-standard.md)
 
 <details>
-<summary><strong>💻 自行下载与运行（点击展开）</strong></summary>
+<summary><strong>💻 自行下载与运行</strong></summary>
 
 只想查方法或用一张表格，可以直接打开[工作手册](handbook/README.md)与[模板目录](templates/)。需要在自己的电脑上运行工具，再下载项目：
 
@@ -52,7 +52,7 @@ cd nuclear-record
 
 也可以[下载 ZIP](https://github.com/runzhengzhen/nuclear-record/archive/refs/heads/main.zip)，解压后进入项目文件夹。核心命令需要 **Python 3.10+**，使用 Python 标准库，无需先安装 Adobe 软件或配置 AI。
 
-### 📂 新建选题并查看进度
+#### 📂 新建选题并查看进度
 
 建立一个选题，并查看已记录的状态：
 
@@ -63,7 +63,7 @@ python3 nr.py status ../my-story
 
 仓库旁会生成独立的 `my-story` 文件夹，放好资料、数据、稿件、图表和交付目录，以及空白模板。接下来填写[选题简报](templates/brief.md)，已有选题可以从[当前稿与交接记录](handbook/project-lifecycle.md)继续。
 
-### 🎨 用示例数据生成 SVG
+#### 🎨 用示例数据生成 SVG
 
 用示例数据生成可编辑的 SVG 数据层：
 

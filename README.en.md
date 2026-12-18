@@ -43,7 +43,7 @@ This chart uses four rows of **fictional data** to demonstrate Nuclear Record's 
 [Sample data](toolkit/assets/chart-data.example.csv) · [Editable SVG data layer](docs/assets/example-chart.svg) · [Visual standards](standards/visual-standard.md)
 
 <details>
-<summary><strong>💻 Download and run it yourself (click to expand)</strong></summary>
+<summary><strong>💻 Download and run it yourself</strong></summary>
 
 If you only need a method or a blank worksheet, open the [handbook](handbook/README.md) or [templates](templates/). To run the tools on your computer, download the repository:
 
@@ -54,7 +54,7 @@ cd nuclear-record
 
 You can also [download a ZIP](https://github.com/runzhengzhen/nuclear-record/archive/refs/heads/main.zip), extract it and open the project folder. Core commands require **Python 3.10+** and use only its standard library. Adobe software and AI configuration are not prerequisites.
 
-### 📂 Create a reporting project and check its status
+#### 📂 Create a reporting project and check its status
 
 ```bash
 python3 nr.py new ../my-story --title "My story"
@@ -63,7 +63,7 @@ python3 nr.py status ../my-story
 
 This creates a separate `my-story` folder next to the repository, with directories for research, data, drafts, charts and deliverables, plus blank templates. Fill in the [story brief](templates/brief.md), or use the [current draft and handoff notes](handbook/project-lifecycle.md) to resume existing work.
 
-### 🎨 Generate an SVG from sample data
+#### 🎨 Generate an SVG from sample data
 
 ```bash
 python3 nr.py chart \
